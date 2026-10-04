@@ -3,7 +3,19 @@ import { BRANDS, BRAND_ITEMS } from "./kct-sealants-brands-data.js";
 
 const LIB_PATH = "/projects/kct/sealants/brand";
 
-const BRAND_STYLE = `
+const LIGHT_THEME_OVERRIDE = `
+  :root{
+    --bg:#f7f5f0;--surface:#ffffff;--border:rgba(20,16,10,.10);--border-strong:rgba(20,16,10,.20);
+    --text:#201a10;--muted:#6b6257;--accent:#e85d2a;--accent2:#a8690f;
+  }
+  html{color-scheme:light;}
+  body{background:var(--bg);color:var(--text);}
+  article code{background:rgba(20,16,10,.06);}
+  .cta-card{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,107,53,.08));}
+  ::selection{background:var(--accent);color:#ffffff;}
+`;
+
+const BRAND_STYLE = LIGHT_THEME_OVERRIDE + `
   .br-crumb{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-bottom:1.2rem;}
   .br-crumb a{color:var(--muted);}
   .br-crumb a:hover{color:var(--accent);}
@@ -41,9 +53,9 @@ const BRAND_STYLE = `
   .brp-table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:1100px;}
   .brp-table th,.brp-table td{border-bottom:1px solid var(--border);padding:.65rem .8rem;text-align:left;vertical-align:top;white-space:nowrap;}
   .brp-table td.wrap-cell{white-space:normal;max-width:220px;}
-  .brp-table th{background:rgba(255,255,255,.03);color:var(--accent2);font-family:var(--mono);font-size:.7rem;
+  .brp-table th{background:rgba(10,8,5,.035);color:var(--accent2);font-family:var(--mono);font-size:.7rem;
     letter-spacing:.03em;position:sticky;top:0;text-transform:uppercase;}
-  .brp-table tr:hover td{background:rgba(255,255,255,.025);}
+  .brp-table tr:hover td{background:rgba(10,8,5,.025);}
   .brp-table td.empty-cell{color:var(--muted);opacity:.4;}
   .brp-table td a{color:var(--text);font-weight:600;}
 `;

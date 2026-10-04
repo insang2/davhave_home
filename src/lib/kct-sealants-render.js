@@ -3,7 +3,19 @@ import { CATEGORIES, PRODUCTS } from "./kct-sealants-data.js";
 
 const HUB_PATH = "/projects/kct/sealants";
 
-const SEALANT_STYLE = `
+const LIGHT_THEME_OVERRIDE = `
+  :root{
+    --bg:#f7f5f0;--surface:#ffffff;--border:rgba(20,16,10,.10);--border-strong:rgba(20,16,10,.20);
+    --text:#201a10;--muted:#6b6257;--accent:#e85d2a;--accent2:#a8690f;
+  }
+  html{color-scheme:light;}
+  body{background:var(--bg);color:var(--text);}
+  article code{background:rgba(20,16,10,.06);}
+  .cta-card{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,107,53,.08));}
+  ::selection{background:var(--accent);color:#ffffff;}
+`;
+
+const SEALANT_STYLE = LIGHT_THEME_OVERRIDE + `
   .sl-hero{margin-bottom:2rem;}
   .sl-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin:1.2rem 0 2rem;font-family:var(--mono);font-size:.82rem;color:var(--muted);}
   .sl-stats b{color:var(--accent2);font-size:1.1rem;display:block;font-family:var(--font);}
@@ -35,9 +47,9 @@ const SEALANT_STYLE = `
   .sl-table-wrap{display:none;overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);}
   .sl-table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:960px;}
   .sl-table th,.sl-table td{border-bottom:1px solid var(--border);padding:.7rem .9rem;text-align:left;vertical-align:top;}
-  .sl-table th{background:rgba(255,255,255,.03);color:var(--accent2);font-family:var(--mono);font-size:.74rem;
+  .sl-table th{background:rgba(10,8,5,.035);color:var(--accent2);font-family:var(--mono);font-size:.74rem;
     letter-spacing:.04em;position:sticky;top:0;}
-  .sl-table tr:hover td{background:rgba(255,255,255,.025);}
+  .sl-table tr:hover td{background:rgba(10,8,5,.025);}
   .sl-table td a{color:var(--text);font-weight:600;}
   .sl-table td a:hover{color:var(--accent);}
   .sl-cat-section{margin:2.4rem 0 1rem;}
