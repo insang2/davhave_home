@@ -43,6 +43,10 @@ import { renderKctColorPage } from "./lib/kct-color-render.js";
 import { renderKctSpecimenPage } from "./lib/kct-specimen-render.js";
 import { renderKctPermitsPage } from "./lib/kct-permits-render.js";
 import { renderKctCatalogPage } from "./lib/kct-catalog-render.js";
+import { renderSealantsHub, renderSealantDetail } from "./lib/kct-sealants-render.js";
+import { PRODUCTS as SEALANT_PRODUCTS } from "./lib/kct-sealants-data.js";
+import { SEALANT_REFS_BY_ID } from "./lib/kct-sealants-refs.js";
+import { renderBrandsHub, renderBrandDetail } from "./lib/kct-sealants-brands-render.js";
 import { renderProjectsHub } from "./lib/projects-hub-render.js";
 import { renderMacOsPage } from "./lib/macos-render.js";
 import { INDEXNOW_KEY, submitUrls, urlsForPost } from "./lib/indexnow.js";
@@ -118,6 +122,11 @@ const CANONICAL_ALIASES = {
   "/projects/kct/digital-catalog": "/projects/kct/catalog",
   "/pjt/kct/digital-catalog": "/projects/kct/catalog",
   "/projects/kct/brochure": "/projects/kct/catalog",
+  "/pjt/kct/sealants": "/projects/kct/sealants",
+  "/projects/kct/sealant": "/projects/kct/sealants",
+  "/projects/kct/silicone": "/projects/kct/sealants",
+  "/projects/kct/silicone-sealant": "/projects/kct/sealants",
+  "/projects/kct/recommend": "/projects/kct/sealants",
 };
 
 function json(data, status = 200) {
@@ -531,6 +540,46 @@ export default {
         headers: { "content-type": "text/html; charset=utf-8" },
       });
       return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+    }
+
+    if (pathname === "/projects/kct/sealants") {
+      const raw = new Response(renderSealantsHub(), {
+        headers: { "content-type": "text/html; charset=utf-8" },
+      });
+      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+    }
+
+    if (pathname === "/projects/kct/sealants/brand") {
+      const raw = new Response(renderBrandsHub(), {
+        headers: { "content-type": "text/html; charset=utf-8" },
+      });
+      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+    }
+
+    if (pathname.startsWith("/projects/kct/sealants/brand/")) {
+      const brandSlug = pathname.slice("/projects/kct/sealants/brand/".length).replace(/\/$/, "");
+      const html = renderBrandDetail(brandSlug);
+      if (html) {
+        const raw = new Response(html, {
+          headers: { "content-type": "text/html; charset=utf-8" },
+        });
+        return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      }
+    }
+
+    if (pathname.startsWith("/projects/kct/sealants/")) {
+      const slug = pathname.slice("/projects/kct/sealants/".length).replace(/\/$/, "");
+      const idx = SEALANT_PRODUCTS.findIndex((p) => p.slug === slug);
+      if (idx !== -1) {
+        const product = SEALANT_PRODUCTS[idx];
+        const prev = idx > 0 ? SEALANT_PRODUCTS[idx - 1] : null;
+        const next = idx < SEALANT_PRODUCTS.length - 1 ? SEALANT_PRODUCTS[idx + 1] : null;
+        const refs = SEALANT_REFS_BY_ID[product.id] || [];
+        const raw = new Response(renderSealantDetail({ product, refs, prev, next }), {
+          headers: { "content-type": "text/html; charset=utf-8" },
+        });
+        return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      }
     }
 
     if (pathname === "/projects/kct") {

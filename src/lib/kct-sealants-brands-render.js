@@ -1,0 +1,150 @@
+import { escapeHtml, head, navBar, renderFooter } from "./render.js";
+import { BRANDS, BRAND_ITEMS } from "./kct-sealants-brands-data.js";
+
+const LIB_PATH = "/projects/kct/sealants/brand";
+
+const BRAND_STYLE = `
+  .br-crumb{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-bottom:1.2rem;}
+  .br-crumb a{color:var(--muted);}
+  .br-crumb a:hover{color:var(--accent);}
+  .br-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem;margin-top:1.8rem;}
+  .br-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:1.4rem;text-decoration:none;transition:transform .2s,border-color .2s;}
+  .br-card:hover{transform:translateY(-3px);border-color:var(--accent);}
+  .br-card h3{font-family:var(--font);font-size:1.1rem;color:var(--text);margin-bottom:.4rem;}
+  .br-card p{font-size:.85rem;color:var(--muted);line-height:1.55;margin-bottom:.8rem;}
+  .br-card .br-count{font-family:var(--mono);font-size:.78rem;color:var(--accent2);}
+  .brp-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.7rem;margin-bottom:1.3rem;}
+  .brp-item .brp-line{font-family:var(--mono);font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;}
+  .brp-item h3{font-family:var(--font);font-size:1.12rem;margin:.3rem 0 .7rem;color:var(--text);}
+  .brp-item p{color:var(--text);font-size:.9rem;line-height:1.65;margin-bottom:.9rem;}
+  .brp-specs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.6rem;margin-bottom:.9rem;}
+  .brp-spec{font-size:.82rem;}
+  .brp-spec b{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);text-transform:uppercase;margin-bottom:.15rem;}
+  .brp-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem;}
+  .brp-tag{font-family:var(--mono);font-size:.7rem;color:var(--muted);border:1px solid var(--border);border-radius:100px;padding:.15rem .6rem;}
+  .brp-tag.std{color:var(--accent2);border-color:rgba(242,200,121,.35);}
+  .brp-notes{font-size:.82rem;color:var(--muted);border-top:1px dashed var(--border);padding-top:.7rem;margin-top:.5rem;}
+  .brp-jump{position:sticky;top:5.2rem;z-index:5;display:flex;flex-wrap:wrap;gap:.5rem;background:rgba(10,9,8,.85);
+    backdrop-filter:blur(10px);padding:.8rem 0;margin-bottom:1rem;border-bottom:1px solid var(--border);}
+  .brp-jump a{font-family:var(--mono);font-size:.76rem;color:var(--muted);border:1px solid var(--border);border-radius:100px;padding:.3rem .8rem;}
+  .brp-jump a:hover{color:var(--accent);border-color:var(--accent);}
+  .brp-section h2{font-family:var(--font);font-size:1.2rem;margin:2.2rem 0 1rem;scroll-margin-top:7rem;}
+`;
+
+export function brandPath(slug) {
+  return `${LIB_PATH}/${slug}`;
+}
+
+function groupBySeries(items) {
+  const groups = {};
+  for (const it of items) {
+    const key = it.line_or_series || "기타";
+    (groups[key] = groups[key] || []).push(it);
+  }
+  return groups;
+}
+
+function renderSpecItem(it) {
+  const specEntries = Object.entries(it.specs || {}).filter(([, v]) => v);
+  const specsHtml = specEntries.length
+    ? `<div class="brp-specs">${specEntries
+        .map(([k, v]) => `<div class="brp-spec"><b>${escapeHtml(k)}</b>${escapeHtml(String(v))}</div>`)
+        .join("")}</div>`
+    : "";
+  const stdTags = (it.standards || []).map((s) => `<span class="brp-tag std">${escapeHtml(s)}</span>`).join("");
+  const appTags = (it.applications || []).map((s) => `<span class="brp-tag">${escapeHtml(s)}</span>`).join("");
+  return `<div class="brp-item">
+    ${it.line_or_series ? `<span class="brp-line">${escapeHtml(it.line_or_series)}</span>` : ""}
+    <h3>${escapeHtml(it.product_name)}</h3>
+    <p>${escapeHtml(it.description || "")}</p>
+    ${specsHtml}
+    ${stdTags || appTags ? `<div class="brp-tags">${stdTags}${appTags}</div>` : ""}
+    ${it.notes ? `<div class="brp-notes">${escapeHtml(it.notes)}</div>` : ""}
+  </div>`;
+}
+
+export function renderBrandsHub() {
+  const title = "제조사 원문 데이터시트 라이브러리 | Dow·Sika·KCC·Shin-Etsu 외 9개사";
+  const description =
+    "Dow, Sika, KCC실리콘, Shin-Etsu, Wacker, 수달코리아, 대우실, ARDEX, TOPLA 등 9개 제조사의 실리콘·실란트 카탈로그 원문을 제품별로 전수 정리했습니다.";
+  const canonical = `https://davhave.com${LIB_PATH}`;
+  const total = Object.values(BRAND_ITEMS).reduce((a, b) => a + b.length, 0);
+
+  const cards = Object.entries(BRANDS)
+    .map(
+      ([slug, b]) => `<a class="br-card" href="${brandPath(slug)}">
+        <h3>${escapeHtml(b.name)}</h3>
+        <p>${escapeHtml(b.desc)}</p>
+        <span class="br-count">${(BRAND_ITEMS[slug] || []).length}개 제품 수록</span>
+      </a>`
+    )
+    .join("");
+
+  return `<!DOCTYPE html>
+<html lang="ko">
+<head>${head({ title, description, canonical, ogType: "website" })}<style>${BRAND_STYLE}</style></head>
+<body>
+  ${navBar("/projects/kct/sealants", "← 추천 허브")}
+  <div class="wrap">
+    <div class="br-crumb"><a href="/">홈</a> / <a href="/projects/kct">KCT</a> / <a href="/projects/kct/sealants">실리콘 실란트 추천 허브</a> / 제조사 데이터시트 라이브러리</div>
+    <span class="eyebrow">// manufacturer datasheet library</span>
+    <h1>제조사 원문 데이터시트 라이브러리</h1>
+    <p class="desc">${escapeHtml(description)} 총 <strong>${total}개</strong> 제품의 규격·인증·용도를 카탈로그 원문 그대로 수록했습니다.</p>
+    <div class="br-grid">${cards}</div>
+  </div>
+  ${renderFooter()}
+</body>
+</html>`;
+}
+
+export function renderBrandDetail(slug) {
+  const brand = BRANDS[slug];
+  if (!brand) return null;
+  const items = BRAND_ITEMS[slug] || [];
+  const title = `${brand.name} 실리콘 실란트 전체 제품 ${items.length}종 | 데이터시트 원문`;
+  const description = `${brand.desc} — ${items.length}개 제품의 스펙, 인증 규격, 적용 용도를 카탈로그 원문 그대로 정리했습니다.`;
+  const canonical = `https://davhave.com${brandPath(slug)}`;
+
+  const groups = groupBySeries(items);
+  const jump = Object.keys(groups)
+    .map((g, i) => `<a href="#g${i}">${escapeHtml(g)} (${groups[g].length})</a>`)
+    .join("");
+  const sections = Object.entries(groups)
+    .map(
+      ([g, list], i) => `<div class="brp-section" id="g${i}">
+        <h2>${escapeHtml(g)}</h2>
+        ${list.map(renderSpecItem).join("")}
+      </div>`
+    )
+    .join("");
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: title,
+    description,
+    url: canonical,
+  };
+
+  return `<!DOCTYPE html>
+<html lang="ko">
+<head>${head({ title, description, canonical, ogType: "website", extraJsonLd: jsonLd })}<style>${BRAND_STYLE}</style></head>
+<body>
+  ${navBar(LIB_PATH, "← 제조사 라이브러리")}
+  <div class="wrap">
+    <div class="br-crumb"><a href="/">홈</a> / <a href="/projects/kct">KCT</a> / <a href="/projects/kct/sealants">추천 허브</a> / <a href="${LIB_PATH}">제조사 라이브러리</a> / ${escapeHtml(brand.name)}</div>
+    <span class="eyebrow">// brand datasheet</span>
+    <h1>${escapeHtml(brand.name)}</h1>
+    <p class="desc">${escapeHtml(description)}</p>
+    <div class="brp-jump">${jump}</div>
+    ${sections}
+  </div>
+  ${renderFooter()}
+</body>
+</html>`;
+}
+
+export function brandSlugs() {
+  return Object.keys(BRANDS);
+}

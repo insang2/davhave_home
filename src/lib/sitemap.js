@@ -2,6 +2,9 @@ import { STACK_DATA } from "./stack-data.js";
 import { PHILOSOPHY_DATA } from "./philosophy-data.js";
 import { SERVICES_DATA } from "./services-data.js";
 import { eduLessonPath } from "./education-render.js";
+import { sealantPath } from "./kct-sealants-render.js";
+import { PRODUCTS as SEALANT_PRODUCTS } from "./kct-sealants-data.js";
+import { brandPath, brandSlugs } from "./kct-sealants-brands-render.js";
 
 function escapeXml(str = "") {
   return String(str)
@@ -46,6 +49,10 @@ export function renderSitemap({ blogPosts = [], projects = [], educationPosts = 
     urlEntry("https://davhave.com/projects/kct/technical", { lastmod: today, changefreq: "weekly", priority: "0.8" }),
     urlEntry("https://davhave.com/projects/kct/permits", { lastmod: today, changefreq: "daily", priority: "0.8" }),
     urlEntry("https://davhave.com/projects/kct/catalog", { lastmod: today, changefreq: "weekly", priority: "0.8" }),
+    urlEntry("https://davhave.com/projects/kct/sealants", { lastmod: today, changefreq: "weekly", priority: "0.9" }),
+    ...SEALANT_PRODUCTS.map((p) => urlEntry(`https://davhave.com${sealantPath(p)}`, { lastmod: today, changefreq: "monthly", priority: "0.7" })),
+    urlEntry("https://davhave.com/projects/kct/sealants/brand", { lastmod: today, changefreq: "weekly", priority: "0.8" }),
+    ...brandSlugs().map((s) => urlEntry(`https://davhave.com${brandPath(s)}`, { lastmod: today, changefreq: "monthly", priority: "0.7" })),
     urlEntry("https://davhave.com/portfolio", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
     urlEntry("https://davhave.com/services", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
     urlEntry("https://davhave.com/stack", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
