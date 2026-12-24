@@ -7,7 +7,7 @@ const POLICY_STYLE = `
   .policy-article h3{font-family:var(--font);font-size:1.1rem;font-weight:600;color:var(--text);margin:1.4rem 0 .6rem;}
   .policy-article p,.policy-article li{color:var(--text);font-size:.95rem;line-height:1.75;margin-bottom:.8rem;}
   .policy-article ul,.policy-article ol{padding-left:1.5rem;margin-bottom:1.2rem;}
-  .policy-meta-box{background:rgba(255,107,53,.06);border:1px solid rgba(255,107,53,.2);border-radius:12px;padding:1rem 1.4rem;margin-bottom:2rem;font-family:var(--mono);font-size:.82rem;color:var(--accent);}
+  .policy-meta-box{background:var(--surface);border:1px solid var(--border-strong);border-radius:12px;padding:1rem 1.4rem;margin-bottom:2rem;font-family:var(--mono);font-size:.82rem;color:var(--accent);}
 `;
 
 export function renderTermsPage() {
@@ -21,7 +21,7 @@ export function renderTermsPage() {
 <body>
   ${navBar("/", "← 메인으로")}
   <div class="wrap">
-    <span class="eyebrow">// Legal & Terms</span>
+    <span class="eyebrow">Legal & Terms</span>
     <h1>서비스 이용약관</h1>
     <p class="desc">${escapeHtml(description)}</p>
 
@@ -96,7 +96,7 @@ export function renderPrivacyPage() {
 <body>
   ${navBar("/", "← 메인으로")}
   <div class="wrap">
-    <span class="eyebrow">// Legal & Privacy</span>
+    <span class="eyebrow">Legal & Privacy</span>
     <h1>개인정보 처리방침</h1>
     <p class="desc">${escapeHtml(description)}</p>
 
@@ -173,21 +173,21 @@ export function renderRetroBoyPrivacyPage() {
   const RETROBOY_STYLE = `
     ${POLICY_STYLE}
     .lang-switcher{display:flex;gap:.5rem;margin:1.5rem 0 2rem;}
-    .lang-btn{background:rgba(255,107,53,.1);border:1px solid rgba(255,107,53,.3);color:var(--text);font-family:var(--mono);font-size:.85rem;font-weight:700;padding:.5rem 1.1rem;border-radius:100px;cursor:pointer;transition:all .2s;}
-    .lang-btn.active{background:var(--accent);color:#17110a;border-color:var(--accent);}
-    .data-safety-box{background:rgba(22,19,15,.95);border:2px solid var(--accent);border-radius:16px;padding:1.8rem;margin:2rem 0;box-shadow:0 12px 35px rgba(0,0,0,.4);}
+    .lang-btn{background:var(--border-strong);border:1px solid var(--border-strong);color:var(--text);font-family:var(--mono);font-size:.85rem;font-weight:700;padding:.5rem 1.1rem;border-radius:100px;cursor:pointer;transition:all .2s;}
+    .lang-btn.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+    .data-safety-box{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:1.8rem;margin:2rem 0;box-shadow:0 12px 35px rgba(0,0,0,.08);}
     .data-safety-box h3{font-family:var(--font);font-size:1.25rem;color:var(--accent2);margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem;}
     .data-safety-table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.88rem;}
     .data-safety-table th,.data-safety-table td{padding:.75rem .9rem;border:1px solid var(--border);text-align:left;}
-    .data-safety-table th{background:rgba(255,255,255,.04);color:var(--accent2);font-family:var(--mono);font-size:.82rem;}
+    .data-safety-table th{background:var(--surface);color:var(--accent2);font-family:var(--mono);font-size:.82rem;}
     .badge-check{display:inline-block;padding:.2rem .55rem;border-radius:4px;font-size:.75rem;font-weight:700;font-family:var(--mono);}
-    .badge-ondevice{background:rgba(34,197,94,.15);color:#4ade80;border:1px solid rgba(34,197,94,.3);}
-    .badge-noserver{background:rgba(59,130,246,.15);color:#60a5fa;border:1px solid rgba(59,130,246,.3);}
-    .badge-noshare{background:rgba(249,115,22,.15);color:#fb923c;border:1px solid rgba(249,115,22,.3);}
-    .badge-opt{background:rgba(168,85,247,.15);color:#c084fc;border:1px solid rgba(168,85,247,.3);}
+    .badge-ondevice{background:rgba(34,197,94,.15);color:#15803d;border:1px solid rgba(34,197,94,.3);}
+    .badge-noserver{background:rgba(59,130,246,.15);color:#1d4ed8;border:1px solid rgba(59,130,246,.3);}
+    .badge-noshare{background:rgba(249,115,22,.15);color:#b45309;border:1px solid rgba(249,115,22,.3);}
+    .badge-opt{background:rgba(168,85,247,.15);color:#7e22ce;border:1px solid rgba(168,85,247,.3);}
     .lang-content{display:none;}
     .lang-content.active{display:block;}
-    .guide-accordion{margin-top:2rem;background:rgba(242,200,121,.05);border:1px solid rgba(242,200,121,.25);border-radius:12px;padding:1.2rem;}
+    .guide-accordion{margin-top:2rem;background:var(--surface);border:1px solid var(--border-strong);border-radius:12px;padding:1.2rem;}
     .guide-accordion summary{font-weight:700;color:var(--accent2);cursor:pointer;font-family:var(--mono);font-size:.92rem;display:flex;align-items:center;gap:.5rem;}
     .guide-accordion-content{margin-top:1rem;font-size:.88rem;color:var(--text);line-height:1.7;}
   `;
@@ -201,7 +201,7 @@ export function renderRetroBoyPrivacyPage() {
 <body>
   ${navBar("/", "← 메인으로")}
   <div class="wrap">
-    <span class="eyebrow">// RetroBoy Application Privacy Policy</span>
+    <span class="eyebrow">RetroBoy Application Privacy Policy</span>
     <h1>RetroBoy 개인정보 처리방침</h1>
     <p class="desc">${escapeHtml(description)}</p>
 

@@ -1,4 +1,4 @@
-import { escapeHtml, head, navBar, renderFooter, formatDate } from "./render.js";
+import { escapeHtml, head, navBar, renderFooter, formatDate, localNav } from "./render.js";
 
 export const CATEGORIES = {
   ai: { label: "AI", desc: "프롬프트 엔지니어링, LLM 연동, 에이전트 개발" },
@@ -36,53 +36,154 @@ export function eduLessonPath(post) {
   return `/education/${post.category}/${post.slug}`;
 }
 
+const eduNav = (current) =>
+  localNav("교육", Object.entries(CATEGORIES).map(([key, cat]) => [`/education/${key}`, cat.label]), current);
+
 const EDU_STYLE = `
-  .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;margin-top:2rem;}
-  .cat-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
-    padding:1.6rem;transition:transform .25s,border-color .25s;text-decoration:none;}
-  .cat-card:hover{transform:translateY(-4px);border-color:var(--border-strong);}
-  .cat-card h3{font-size:1.15rem;margin-bottom:.5rem;color:var(--text);}
-  .cat-card p{font-size:.86rem;color:var(--muted);margin-bottom:1rem;}
-  .cat-count{font-family:var(--mono);font-size:.75rem;color:var(--accent);}
-  .breadcrumb{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-bottom:1rem;}
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px;margin-top:24px;}
+  .cat-card{display:flex;flex-direction:column;background:var(--surface);border-radius:var(--radius);padding:32px 30px;min-height:220px;color:var(--text);}
+  .cat-card h3{font-size:21px;line-height:1.3;margin-bottom:8px;}
+  .cat-card p{font-size:15px;line-height:1.5;color:var(--muted);margin-bottom:18px;}
+  .cat-count{font-size:15px;color:var(--accent);margin-top:auto;}
+  .cat-card:hover .cat-count{text-decoration:underline;}
+  .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:1rem;}
   .breadcrumb a{color:var(--muted);}
   .breadcrumb a:hover{color:var(--accent);}
   .lesson-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border);}
-  .lesson-nav a{font-size:.85rem;color:var(--muted);max-width:45%;}
-  .lesson-nav a:hover{color:var(--accent);}
-  .lesson-nav .dir{display:block;font-family:var(--mono);font-size:.7rem;color:var(--faint,var(--muted));margin-bottom:.2rem;}
-  .search-box{display:flex;gap:.5rem;margin:1.5rem 0;align-items:center;}
-  .search-box input{flex:1;max-width:300px;font-family:inherit;font-size:.9rem;padding:.5rem .8rem;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:var(--radius);}
-  .search-box button{font-family:inherit;font-size:.9rem;padding:.5rem 1rem;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:var(--radius);cursor:pointer;}
-  .search-box button:hover{background:rgba(79,209,197,.1);}
+  .lesson-nav a{font-size:15px;max-width:45%;}
+  .lesson-nav .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:.2rem;}
+  /* 홈·교육 허브: 전폭 타일 구성 */
+  .hub{padding-top:48px;}
+  .tile{background:var(--surface);text-align:center;padding:clamp(56px,8vw,104px) 22px;}
+  .tile h1{font-size:clamp(36px,6.4vw,64px);max-width:14em;margin:0 auto 18px;}
+  .tile .lead{font-size:clamp(18px,2.2vw,24px);line-height:1.45;max-width:36em;margin:0 auto;text-wrap:balance;}
+  .tile .lead strong{font-weight:600;}
+  .pills{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:28px;}
+  .pill{font-size:17px;line-height:1;padding:13px 22px;border-radius:var(--pill);border:1px solid var(--accent);color:var(--accent);}
+  .pill.fill{background:var(--accent-fill);border-color:var(--accent-fill);color:#fff;}
+  .pill.fill:hover{background:#0077ed;}
+  .promo{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;}
+  .promo .tile{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(48px,6vw,80px) 24px;}
+  .promo h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;line-height:1.2;margin-bottom:10px;}
+  .promo p{max-width:30em;line-height:1.5;text-wrap:balance;}
+  .promo .wide{grid-column:1/-1;background:#000;color:#f5f5f7;}
+  .promo .wide .pill:not(.fill){color:#2997ff;border-color:#2997ff;}
+  .shade{background:var(--surface);padding-bottom:88px;scroll-margin-top:100px;}
+  .shade .cat-card{background:#fff;}
+  .band{max-width:1068px;margin:0 auto;padding:72px 22px 0;}
+  .contact{padding-bottom:88px;}
+  .band-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px 24px;}
+  .band h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;line-height:1.2;}
+  .band-head span,.band-head p{font-size:15px;color:var(--muted);}
+  .search-box{display:flex;gap:8px;margin:24px 0;}
+  .search-box input{flex:1;min-width:0;width:100%;font:inherit;font-size:17px;padding:12px 20px;border:1px solid var(--border-strong);border-radius:var(--pill);background:#fff;color:var(--text);}
+  .search-box button{font:inherit;font-size:15px;flex:none;padding:12px 22px;border:0;border-radius:var(--pill);background:var(--accent-fill);color:#fff;cursor:pointer;}
+  .search-box form{display:flex;gap:8px;width:100%;}
+  .contact .cat-count{overflow-wrap:anywhere;}
+  @media(max-width:734px){.promo{grid-template-columns:1fr;gap:8px;padding:8px 0;}}
 `;
 
-export function renderEducationHub(counts) {
-  const title = "교육 | DAVHAVE";
-  const description = "AI, Python, Java, 모바일 개발 — DAVHAVE가 정리한 실전 학습 콘텐츠.";
+export function renderEducationHub(counts, options = {}) {
+  const isMainPage = options.isMainPage || false;
+  const title = isMainPage ? "DAVHAVE — 실전 AI · 소프트웨어 공학 프로그래밍 교육 플랫폼" : "교육 | DAVHAVE";
+  const description = "AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 12개 전문 분야의 실전 개발자 학습 콘텐츠.";
+  const canonical = isMainPage ? "https://davhave.com/" : "https://davhave.com/education";
+
+  const totalLessons = Object.values(counts || {}).reduce((acc, c) => acc + (Number(c) || 0), 0);
+
   const cards = Object.entries(CATEGORIES)
     .map(
       ([key, cat]) => `
-      <a class="cat-card" href="/education/${key}">
+      <a class="cat-card edu-item-card" href="/education/${key}" data-title="${escapeHtml(cat.label)}" data-desc="${escapeHtml(cat.desc)}">
         <h3>${escapeHtml(cat.label)}</h3>
         <p>${escapeHtml(cat.desc)}</p>
-        <span class="cat-count">${counts[key] || 0}개 레슨</span>
+        <span class="cat-count">${counts[key] || 0}개 레슨 수록 ›</span>
       </a>`
     )
     .join("");
 
+  const aiTiles = Object.entries(AI_SUBCATEGORIES).map(([key, sub]) => `
+      <div class="tile${key === "claude" ? " wide" : ""}">
+        <h2>${escapeHtml(sub.label)}</h2>
+        <p>${escapeHtml(sub.desc)}</p>
+        <div class="pills"><a class="pill${key === "claude" ? " fill" : ""}" href="/education/ai/${key}">AI 레슨 바로가기</a></div>
+      </div>`).join("");
+
+  const heroSection = `
+    <header class="tile">
+      ${isMainPage ? `
+      <h1>실전 소프트웨어 공학 &amp; AI 프로그래밍 아카데미</h1>
+      <p class="lead">현업 실무에서 바로 활용할 수 있는 <strong>12대 개발 도메인 전문 커리큘럼</strong>과 <strong>${totalLessons || 350}개 실전 레슨</strong>을 체계적으로 제공합니다.</p>` : `
+      <h1>교육</h1>
+      <p class="lead">${escapeHtml(description)}</p>`}
+      <div class="pills">
+        <a class="pill fill" href="#curriculum">커리큘럼 보기</a>
+        <a class="pill" href="/education/ai">AI 전체 레슨</a>
+      </div>
+    </header>`;
+
+  const contacts = [
+    ["dev@davhave.com", "소프트웨어 &amp; AI 개발 문의", "웹·모바일 플랫폼 구축, 엣지 인프라, B2B 엔지니어링 계산기, AI 에이전트 외주 개발 및 협업"],
+    ["edu@davhave.com", "기업·대학·개인 코딩 교육 문의", "AI 프롬프트 실무, Python, Java, C언어, CS 전산 이론, 맞춤형 사내 임직원 부트캠프 출강"],
+    ["contact@davhave.com", "일반 문의 &amp; 비즈니스 제휴", "DAVHAVE 플랫폼 서비스 이용, 파트너십 제안, 기고 및 기타 일반 문의"],
+  ].map(([mail, label, text]) => `
+        <a class="cat-card" href="mailto:${mail}">
+          <h3>${label}</h3>
+          <p>${text}</p>
+          <span class="cat-count">${mail}</span>
+        </a>`).join("");
+
   return `<!DOCTYPE html>
 <html lang="ko">
-<head>${head({ title, description, canonical: "https://davhave.com/education", ogType: "website" })}<style>${EDU_STYLE}</style></head>
+<head>${head({ title, description, canonical, ogType: "website" })}<style>${EDU_STYLE}</style></head>
 <body>
-  ${navBar("/", "← 홈")}
-  <div class="wrap">
-    <span class="eyebrow">// education</span>
-    <h1>교육</h1>
-    <p class="desc">${escapeHtml(description)}</p>
-    <div class="cat-grid">${cards}</div>
-  </div>
+  ${navBar(isMainPage ? "/education" : "/", isMainPage ? "전체 커리큘럼" : "← 홈")}
+  ${eduNav("")}
+  <main class="hub">
+    ${heroSection}
+
+    <section class="promo" aria-label="AI 집중 탐구">
+      ${aiTiles}
+    </section>
+
+    <section class="shade" id="curriculum"><div class="band">
+      <div class="band-head">
+        <h2>12대 정규 교육 커리큘럼</h2>
+        <span id="edu-card-count">총 12개 카테고리</span>
+      </div>
+      <div class="search-box">
+        <input type="search" id="edu-filter-input" aria-label="커리큘럼 검색" placeholder="과목 검색 (예: 파이썬, 알고리즘, DB)" oninput="filterEduCards(this.value)" />
+      </div>
+      <div class="cat-grid" id="edu-cards-grid">${cards}</div>
+    </div></section>
+
+    ${isMainPage ? `
+    <section class="band contact">
+      <div class="band-head">
+        <h2>프로젝트 개발 및 교육 문의</h2>
+        <p>수신된 메일은 전담 엔지니어에게 실시간 전달되어 신속히 검토 및 회신드립니다.</p>
+      </div>
+      <div class="cat-grid">${contacts}
+      </div>
+    </section>` : `<div class="band"></div>`}
+  </main>
   ${renderFooter()}
+  <script>
+    function filterEduCards(q) {
+      q = (q || '').toLowerCase().trim();
+      var cards = document.querySelectorAll('.edu-item-card');
+      var visible = 0;
+      cards.forEach(function(c) {
+        var t = (c.getAttribute('data-title') || '').toLowerCase();
+        var d = (c.getAttribute('data-desc') || '').toLowerCase();
+        var hit = !q || t.includes(q) || d.includes(q);
+        c.style.display = hit ? '' : 'none';
+        if (hit) visible++;
+      });
+      var cntEl = document.getElementById('edu-card-count');
+      if (cntEl) cntEl.textContent = q ? visible + '개 카테고리 표시됨' : '총 12개 카테고리';
+    }
+  </script>
 </body>
 </html>`;
 }
@@ -112,15 +213,14 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
   if (category === "ai") {
     subcatSection = `
       <div style="margin: 1.8rem 0 2.5rem;">
-        <h3 style="font-size:1.05rem; color:var(--accent2); margin-bottom:.9rem; font-family:var(--mono);">📁 AI 하위 전문 폴더 (Sub-Directories)</h3>
+        <h3 style="font-size:1.05rem; color:var(--accent2); margin-bottom:.9rem; font-family:var(--mono);">AI 하위 전문 폴더 (Sub-Directories)</h3>
         <div class="cat-grid" style="margin-top:0; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
           ${Object.entries(AI_SUBCATEGORIES).map(([key, sub]) => {
             const isSelected = subcat === key;
             const count = posts.filter(p => classifyAiPost(p) === key).length;
             return `
-              <a class="cat-card" href="/education/ai/${key}" style="${isSelected ? 'border-color:var(--accent); background:rgba(255,107,53,.08);' : ''}">
-                <div style="font-size:1.4rem; margin-bottom:.4rem;">${sub.icon}</div>
-                <h3 style="font-size:1.1rem; margin-bottom:.3rem;">${escapeHtml(sub.label)}</h3>
+              <a class="cat-card" href="/education/ai/${key}" style="${isSelected ? 'border-color:var(--accent); background:var(--surface);' : ''}">
+                                <h3 style="font-size:1.1rem; margin-bottom:.3rem;">${escapeHtml(sub.label)}</h3>
                 <p style="font-size:.82rem; margin-bottom:.8rem;">${escapeHtml(sub.desc)}</p>
                 <div class="cat-count">${count}개 레슨 전문 수록 →</div>
               </a>
@@ -167,13 +267,14 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
   })}<style>${EDU_STYLE}</style></head>
 <body>
   ${navBar("/education", "← 교육 메인")}
+  ${eduNav(typeof category === "string" ? `/education/${category}` : "")}
   <div class="wrap">
     <div class="breadcrumb">
       <a href="/education">교육</a> / 
       <a href="/education/${category}">${escapeHtml(cat.label)}</a>
       ${subcat && AI_SUBCATEGORIES[subcat] ? ` / <a href="/education/ai/${subcat}">${escapeHtml(AI_SUBCATEGORIES[subcat].label)}</a>` : ""}
     </div>
-    <span class="eyebrow">// education & ai</span>
+    <span class="eyebrow">education & ai</span>
     <h1>${escapeHtml(displayTitle)}</h1>
     <p class="desc">${escapeHtml(description)}</p>
 
@@ -263,13 +364,14 @@ export function renderLesson({ post, prev, next }) {
 <head>${head({ title, description, canonical: url, ogImage: post.cover_image_url, extraJsonLd: jsonLd })}<style>${EDU_STYLE}</style></head>
 <body>
   ${navBar(backUrl, `← ${escapeHtml(backLabel)}`)}
+  ${eduNav(typeof category === "string" ? `/education/${category}` : "")}
   <div class="wrap">
     <div class="breadcrumb">
       <a href="/education">교육</a> / 
       <a href="/education/${post.category}">${escapeHtml(cat.label)}</a>
       ${subcat && AI_SUBCATEGORIES[subcat] ? ` / <a href="/education/ai/${subcat}">${escapeHtml(AI_SUBCATEGORIES[subcat].label)}</a>` : ""}
     </div>
-    <span class="eyebrow">// education & ai</span>
+    <span class="eyebrow">education & ai</span>
     <h1>${escapeHtml(post.title)}</h1>
     ${post.cover_image_url ? `<img class="cover" src="${escapeHtml(post.cover_image_url)}" alt="${escapeHtml(post.title)}" />` : ""}
     <div id="toc-placeholder"></div>

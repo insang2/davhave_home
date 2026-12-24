@@ -1,4 +1,4 @@
-import { escapeHtml, head, navBar, renderFooter } from "./render.js";
+import { escapeHtml, head, navBar, renderFooter, localNav, STUDIO_NAV } from "./render.js";
 
 const PROJECTS_HUB_STYLE = `
   .hub-head { margin: 2rem 0 3.5rem; text-align: left; }
@@ -17,12 +17,12 @@ const PROJECTS_HUB_STYLE = `
   }
   .pjt-card:hover {
     transform: translateY(-6px);
-    border-color: rgba(255,107,53,.45);
-    box-shadow: 0 20px 50px rgba(0,0,0,.5), 0 0 30px rgba(255,107,53,.12);
+    border-color: var(--border-strong);
+    box-shadow: 0 20px 50px rgba(0,0,0,.08), 0 0 30px var(--border-strong);
   }
   .pjt-card.featured {
-    border-color: rgba(255,107,53,.3);
-    background: linear-gradient(180deg, rgba(255,107,53,.04) 0%, var(--surface) 100%);
+    border-color: var(--border-strong);
+    background: linear-gradient(180deg, var(--surface) 0%, var(--surface) 100%);
   }
 
   .pjt-banner {
@@ -49,10 +49,10 @@ const PROJECTS_HUB_STYLE = `
     position: absolute;
     top: 1rem;
     left: 1rem;
-    background: rgba(15,13,10,.85);
+    background: var(--surface);
     backdrop-filter: blur(8px);
-    color: #4fd1c5;
-    border: 1px solid rgba(79,209,197,.3);
+    color: var(--accent);
+    border: 1px solid var(--border-strong);
     font-family: var(--mono);
     font-size: .72rem;
     font-weight: 600;
@@ -66,8 +66,8 @@ const PROJECTS_HUB_STYLE = `
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #4fd1c5;
-    box-shadow: 0 0 8px #4fd1c5;
+    background: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
   }
 
   .pjt-body {
@@ -143,8 +143,8 @@ const PROJECTS_HUB_STYLE = `
     font-family: var(--mono);
     font-size: .72rem;
     color: var(--accent2);
-    background: rgba(242,200,121,.08);
-    border: 1px solid rgba(242,200,121,.2);
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
     padding: .25rem .65rem;
     border-radius: 100px;
   }
@@ -160,8 +160,8 @@ const PROJECTS_HUB_STYLE = `
     align-items: center;
     justify-content: center;
     gap: .5rem;
-    background: linear-gradient(135deg, var(--accent), var(--accent2));
-    color: #17110a;
+    background: var(--accent-fill);
+    color: #fff;
     font-family: var(--mono);
     font-weight: 700;
     font-size: .88rem;
@@ -172,14 +172,14 @@ const PROJECTS_HUB_STYLE = `
   }
   .btn-pjt-main:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(255,107,53,.35);
+    box-shadow: 0 8px 25px var(--border-strong);
   }
   .btn-pjt-sub {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     padding: .75rem 1.1rem;
-    background: rgba(242,237,228,.06);
+    background: var(--border);
     border: 1px solid var(--border-strong);
     color: var(--text);
     border-radius: 100px;
@@ -189,7 +189,7 @@ const PROJECTS_HUB_STYLE = `
     transition: background .2s;
   }
   .btn-pjt-sub:hover {
-    background: rgba(242,237,228,.12);
+    background: var(--border);
   }
 
   /* Filter category bar */
@@ -240,9 +240,9 @@ export function renderProjectsHub() {
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "KCT 한국건설트레이딩 실리콘 B2B 플랫폼",
+            "name": "KCT DAvHAvE 실리콘 B2B 플랫폼",
             "url": "https://davhave.com/projects/kct",
-            "description": "Dow Chemical 실리콘 6대 공학 계산기 허브, 색상칩 시편관, TDS/MSDS 기술자료 센터"
+            "description": "Dav Chemical 실리콘 6대 공학 계산기 허브, 색상칩 시편관, TDS/MSDS 기술자료 센터"
           },
           {
             "@type": "ListItem",
@@ -290,7 +290,7 @@ export function renderProjectsHub() {
             "name": "DAVHAVE Projects 허브는 어떤 프로젝트들을 다루나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "B2B 엔지니어링 플랫폼(한국건설트레이딩 KCT), 세무 상담 웹서비스(TAX103), Flutter/React Native 모바일 앱(Daily Positive, Smart Assistant), 에듀테크 플랫폼 등 실제 라이브 운영 중인 제품들을 쇼케이스합니다."
+              "text": "B2B 엔지니어링 플랫폼(DAvHAvE KCT), 세무 상담 웹서비스(TAX103), Flutter/React Native 모바일 앱(Daily Positive, Smart Assistant), 에듀테크 플랫폼 등 실제 라이브 운영 중인 제품들을 쇼케이스합니다."
             }
           },
           {
@@ -298,7 +298,7 @@ export function renderProjectsHub() {
             "name": "KCT 실리콘 플랫폼의 공학 계산기는 어떤 기술로 구현되었나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Dow Chemical 글로벌 표준 및 ASTM C1401, ASTM C1472 공학 기준을 바탕으로 실란트/프라이머 소요량, 풍하중 구조 바이트, 자중 지지, 글루라인 두께 및 열팽창 변위를 실시간 산출하는 클라이언트 엔진으로 구축되었습니다."
+              "text": "Dav Chemical 글로벌 표준 및 ASTM C1401, ASTM C1472 공학 기준을 바탕으로 실란트/프라이머 소요량, 풍하중 구조 바이트, 자중 지지, 글루라인 두께 및 열팽창 변위를 실시간 산출하는 클라이언트 엔진으로 구축되었습니다."
             }
           }
         ]
@@ -317,14 +317,17 @@ export function renderProjectsHub() {
     extraJsonLd,
   })}
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-  <style>${PROJECTS_HUB_STYLE}</style>
+  <style>${PROJECTS_HUB_STYLE}  .pjt-badge-live{background:rgba(0,0,0,.55)!important;border-color:rgba(255,255,255,.25)!important;}
+  .pjt-badge-live:not([style]){color:#fff;}
+</style>
 </head>
 <body>
   ${navBar("/", "← 홈으로")}
+  ${localNav("스튜디오", STUDIO_NAV, "/projects")}
   
   <div class="wrap" style="padding-top: 7rem; padding-bottom: 6rem;">
     <div class="hub-head">
-      <span class="eyebrow"><span class="dot"></span> // live projects hub</span>
+      <span class="eyebrow"><span class="dot"></span> live projects hub</span>
       <h1 class="h2" style="margin-top: 1rem;">DAVHAVE <span class="ink">Projects</span></h1>
       <p class="section-desc">
         DAVHAVE에서 직접 기획, 아키텍처 설계, 풀스택 개발 및 Cloudflare 글로벌 엣지 인프라로 서빙 중인 라이브 프로덕트 모음입니다.
@@ -344,18 +347,18 @@ export function renderProjectsHub() {
       
       <!-- 1. KCT (Featured B2B Platform) -->
       <article class="pjt-card featured" data-cat="b2b">
-        <div class="pjt-banner" style="background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%);">
+        <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 2.2rem; font-weight: 800; letter-spacing: -.02em;">KCT</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #38BDF8; letter-spacing: .08em; margin-top: .3rem;">GLOBAL SILICONE PLATFORM</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; letter-spacing: .08em; margin-top: .3rem;">GLOBAL SILICONE PLATFORM</div>
           </div>
           <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
         </div>
         <div class="pjt-body">
-          <div class="pjt-title">한국건설트레이딩 (KCT)</div>
+          <div class="pjt-title">DAvHAvE (KCT)</div>
           <div class="pjt-tagline">프리미엄 인테리어·특수실란트·배터리 B2B 플랫폼</div>
           <p class="pjt-desc">
-            Dow Chemical 및 ARDEX SN+급 인테리어 타일 하이진 실란트, 조선 MED, 철도 EN45545, EV 배터리 난연 등 17대 산업군 52개 분야를 포괄하는 종합 B2B 플랫폼.
+            Dav Chemical 및 ARDEX SN+급 인테리어 타일 하이진 실란트, 조선 MED, 철도 EN45545, EV 배터리 난연 등 17대 산업군 52개 분야를 포괄하는 종합 B2B 플랫폼.
           </p>
 
           <!-- Sub Features Fast Access -->
@@ -377,7 +380,7 @@ export function renderProjectsHub() {
               <i class="bi bi-grid-3x3-gap-fill"></i> 아이패드 최적화 디지털 제품 카탈로그 →
             </a>
             <a href="/projects/kct#calculator" class="sublink-item">
-              <i class="bi bi-calculator-fill"></i> Dow 기준 6대 실리콘 공학 계산기 허브 →
+              <i class="bi bi-calculator-fill"></i> Dav 기준 6대 실리콘 공학 계산기 허브 →
             </a>
           </div>
 
@@ -400,10 +403,10 @@ export function renderProjectsHub() {
 
       <!-- 2. TAX103 -->
       <article class="pjt-card" data-cat="b2b">
-        <div class="pjt-banner" style="background: linear-gradient(135deg, #1C1917 0%, #44403C 100%);">
+        <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 2rem; font-weight: 800;">TAX103</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #F59E0B; margin-top: .3rem;">일공삼택스 · 권지현 세무사</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">일공삼택스 · 권지현 세무사</div>
           </div>
           <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
         </div>
@@ -431,12 +434,12 @@ export function renderProjectsHub() {
 
       <!-- 3. Daily Positive -->
       <article class="pjt-card" data-cat="mobile">
-        <div class="pjt-banner" style="background: linear-gradient(135deg, #431407 0%, #9A3412 100%);">
+        <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 1.9rem; font-weight: 800;">Daily Positive</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #FDBA74; margin-top: .3rem;">AI LIFESTYLE APP</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">AI LIFESTYLE APP</div>
           </div>
-          <span class="pjt-badge-live" style="color:#FDBA74; border-color:rgba(251,146,60,.3);"><span class="live-dot" style="background:#FDBA74;"></span> MOBILE APP</span>
+          <span class="pjt-badge-live" style="color:#a1a1a6; border-color:rgba(255,255,255,.25);"><span class="live-dot" style="background:#a1a1a6;"></span> MOBILE APP</span>
         </div>
         <div class="pjt-body">
           <div class="pjt-title">Daily Positive (데일리 포지티브)</div>
@@ -462,12 +465,12 @@ export function renderProjectsHub() {
 
       <!-- 4. Smart Assistant -->
       <article class="pjt-card" data-cat="mobile">
-        <div class="pjt-banner" style="background: linear-gradient(135deg, #1E1B4B 0%, #4338CA 100%);">
+        <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 1.9rem; font-weight: 800;">Smart Assistant</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #A5B4FC; margin-top: .3rem;">AI WORKFLOW AGENT</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">AI WORKFLOW AGENT</div>
           </div>
-          <span class="pjt-badge-live" style="color:#A5B4FC; border-color:rgba(165,180,252,.3);"><span class="live-dot" style="background:#A5B4FC;"></span> AI SOLUTION</span>
+          <span class="pjt-badge-live" style="color:#a1a1a6; border-color:rgba(255,255,255,.25);"><span class="live-dot" style="background:#a1a1a6;"></span> AI SOLUTION</span>
         </div>
         <div class="pjt-body">
           <div class="pjt-title">Smart Assistant (스마트 어시스턴트)</div>
@@ -492,10 +495,10 @@ export function renderProjectsHub() {
 
       <!-- 5. Education Hub -->
       <article class="pjt-card" data-cat="edutech">
-        <div class="pjt-banner" style="background: linear-gradient(135deg, #064E3B 0%, #047857 100%);">
+        <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 2rem; font-weight: 800;">Education Hub</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #6EE7B7; margin-top: .3rem;">283+ FREE DEV LESSONS</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">283+ FREE DEV LESSONS</div>
           </div>
           <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
         </div>
@@ -524,12 +527,12 @@ export function renderProjectsHub() {
 
       <!-- 6. Community Hub -->
       <article class="pjt-card" data-cat="edutech">
-        <div class="pjt-banner" style="background: linear-gradient(135deg, #312E81 0%, #1E1B4B 100%);">
+        <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 1.9rem; font-weight: 800;">Community Hub</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #C7D2FE; margin-top: .3rem;">EDGE WEB COMMUNITY</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">EDGE WEB COMMUNITY</div>
           </div>
-          <span class="pjt-badge-live" style="color:#C7D2FE;"><span class="live-dot" style="background:#C7D2FE;"></span> WEB APP</span>
+          <span class="pjt-badge-live" style="color:#a1a1a6;"><span class="live-dot" style="background:#a1a1a6;"></span> WEB APP</span>
         </div>
         <div class="pjt-body">
           <div class="pjt-title">Community Hub (커뮤니티 허브)</div>

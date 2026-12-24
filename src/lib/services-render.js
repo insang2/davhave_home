@@ -1,15 +1,15 @@
-import { head, navBar, escapeHtml, renderFooter } from "./render.js";
+import { head, navBar, escapeHtml, renderFooter, localNav, STUDIO_NAV } from "./render.js";
 import { SERVICES_DATA } from "./services-data.js";
 
 const SERVICES_STYLE = `
   .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.8rem;margin-top:2.5rem;}
   .svc-card{display:flex;flex-direction:column;justify-content:space-between;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:2.2rem;transition:transform .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease);text-decoration:none;position:relative;overflow:hidden;}
-  .svc-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(255,107,53,.08),transparent 70%);opacity:0;transition:opacity .35s var(--ease);pointer-events:none;}
-  .svc-card:hover{transform:translateY(-6px);border-color:rgba(255,107,53,.4);box-shadow:0 20px 45px rgba(0,0,0,.45);}
+  .svc-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top right,var(--surface),transparent 70%);opacity:0;transition:opacity .35s var(--ease);pointer-events:none;}
+  .svc-card:hover{transform:translateY(-6px);border-color:var(--border-strong);box-shadow:0 20px 45px rgba(0,0,0,.08);}
   .svc-card:hover::before{opacity:1;}
 
   .svc-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;}
-  .svc-icon-box{width:3rem;height:3rem;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(255,107,53,.08);border:1px solid rgba(255,107,53,.2);flex:none;}
+  .svc-icon-box{display:none;width:3rem;height:3rem;border-radius:14px;align-items:center;justify-content:center;background:var(--surface);border:1px solid var(--border-strong);flex:none;}
   .svc-icon-box .icon{width:22px;height:22px;stroke:var(--accent);fill:none;}
 
   .svc-card h3{font-family:var(--font);font-size:1.35rem;font-weight:800;color:var(--text);margin-bottom:.35rem;}
@@ -22,7 +22,7 @@ const SERVICES_STYLE = `
 
   /* Detail View */
   .svc-detail-hero{margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--border);}
-  .svc-badge-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;padding:.25rem .75rem;border-radius:100px;border:1px solid rgba(255,107,53,.3);background:rgba(255,107,53,.1);color:var(--accent);font-weight:600;display:inline-block;margin-bottom:.8rem;}
+  .svc-badge-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;padding:.25rem .75rem;border-radius:100px;border:1px solid var(--border-strong);background:var(--border-strong);color:var(--accent);font-weight:600;display:inline-block;margin-bottom:.8rem;}
 
   .feature-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin:2.5rem 0;}
   .feature-box h3{font-family:var(--font);font-size:1.3rem;margin-bottom:1.2rem;color:var(--accent2);}
@@ -30,8 +30,8 @@ const SERVICES_STYLE = `
   .feature-list li{position:relative;padding-left:1.8rem;margin-bottom:1rem;color:var(--text);font-size:1rem;line-height:1.65;}
   .feature-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:bold;font-size:1.1rem;}
 
-  .target-box{background:rgba(79,209,197,.05);border:1px solid rgba(79,209,197,.2);border-radius:var(--radius);padding:1.5rem 1.8rem;margin:2rem 0;}
-  .target-box h4{font-family:var(--mono);font-size:.82rem;color:#4fd1c5;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.5rem;}
+  .target-box{background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--radius);padding:1.5rem 1.8rem;margin:2rem 0;}
+  .target-box h4{font-family:var(--mono);font-size:.82rem;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.5rem;}
   .target-box p{color:var(--text);font-size:.98rem;margin:0;}
 `;
 
@@ -58,7 +58,7 @@ export function renderServicesHub() {
           </div>
           <div class="svc-card-link">
             <span>자세히 보기</span>
-            <span>→</span>
+            <span>›</span>
           </div>
         </div>
       </a>
@@ -70,8 +70,9 @@ export function renderServicesHub() {
 <head>${head({ title, description, canonical })}<style>${SERVICES_STYLE}</style></head>
 <body>
   ${navBar("/", "← 메인으로")}
+  ${localNav("스튜디오", STUDIO_NAV, "/services")}
   <div class="wrap">
-    <span class="eyebrow">// services & education</span>
+    <span class="eyebrow">services & education</span>
     <h1>무엇을 <span style="color:var(--accent);">만들고 나누나요</span></h1>
     <p class="desc">${escapeHtml(description)}</p>
     <div class="svc-grid">
@@ -102,6 +103,7 @@ export function renderServicesDetail(item) {
 <head>${head({ title, description, canonical: url, extraJsonLd: jsonLd })}<style>${SERVICES_STYLE}</style></head>
 <body>
   ${navBar("/services", "← 전체 서비스 목록")}
+  ${localNav("스튜디오", STUDIO_NAV, "/services")}
   <div class="wrap">
     <div class="svc-detail-hero">
       <span class="svc-badge-tag">${escapeHtml(item.category)}</span>

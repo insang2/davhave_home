@@ -7,8 +7,8 @@ const STYLE = `
   .breadcrumb a{color:var(--muted);}
   .breadcrumb a:hover{color:var(--accent);}
   .hub-toc{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 3rem;padding:0;list-style:none;}
-  .hub-toc a{font-family:var(--mono);font-size:.8rem;color:var(--accent2);border:1px solid rgba(242,200,121,.3);
-    background:rgba(242,200,121,.08);padding:.4rem 1rem;border-radius:100px;}
+  .hub-toc a{font-family:var(--mono);font-size:.8rem;color:var(--accent2);border:1px solid var(--border-strong);
+    background:var(--surface);padding:.4rem 1rem;border-radius:100px;}
   .site-section{margin-bottom:3.5rem;padding-top:1rem;border-top:1px solid var(--border);}
   .site-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.6rem;margin-bottom:.6rem;}
   .site-head h2{font-family:var(--font);font-size:1.4rem;}
@@ -111,7 +111,7 @@ export function renderContentHub() {
   ${navBar("/", "← 홈")}
   <div class="wrap">
     <nav class="breadcrumb" aria-label="breadcrumb"><a href="/">홈</a> / 콘텐츠</nav>
-    <span class="eyebrow">// content hub</span>
+    <span class="eyebrow">content hub</span>
     <h1>콘텐츠 허브</h1>
     <p class="desc">${escapeHtml(description)}</p>
     <ul class="hub-toc">${toc}</ul>

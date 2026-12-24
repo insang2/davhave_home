@@ -1,14 +1,14 @@
-import { head, navBar, escapeHtml, renderFooter } from "./render.js";
+import { head, navBar, escapeHtml, renderFooter, localNav, STUDIO_NAV } from "./render.js";
 import { PHILOSOPHY_DATA } from "./philosophy-data.js";
 
 const PHILOSOPHY_STYLE = `
   .phil-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.8rem;margin-top:2.8rem;}
   .phil-card{display:flex;flex-direction:column;justify-space-between;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:2.2rem;transition:transform .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease);text-decoration:none;position:relative;overflow:hidden;}
-  .phil-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(255,107,53,.08),transparent 70%);opacity:0;transition:opacity .35s var(--ease);pointer-events:none;}
-  .phil-card:hover{transform:translateY(-6px);border-color:rgba(255,107,53,.4);box-shadow:0 20px 45px rgba(0,0,0,.45);}
+  .phil-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top right,var(--surface),transparent 70%);opacity:0;transition:opacity .35s var(--ease);pointer-events:none;}
+  .phil-card:hover{transform:translateY(-6px);border-color:var(--border-strong);box-shadow:0 20px 45px rgba(0,0,0,.08);}
   .phil-card:hover::before{opacity:1;}
 
-  .phil-icon-ring{width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid rgba(255,107,53,.25);background:rgba(255,107,53,.06);display:flex;align-items:center;justify-content:center;margin-bottom:1.4rem;}
+  .phil-icon-ring{width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid var(--border-strong);background:var(--surface);display:flex;align-items:center;justify-content:center;margin-bottom:1.4rem;}
   .phil-icon-ring .icon{width:22px;height:22px;stroke:var(--accent);fill:none;}
 
   .phil-card h3{font-family:var(--font);font-size:1.35rem;font-weight:800;color:var(--text);margin-bottom:.4rem;}
@@ -19,7 +19,7 @@ const PHILOSOPHY_STYLE = `
 
   /* Detail View */
   .phil-detail-hero{margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--border);}
-  .phil-quote{background:rgba(255,107,53,.05);border-left:3px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:1.4rem 1.8rem;margin:2rem 0;font-size:1.1rem;line-height:1.75;color:var(--text);font-style:italic;}
+  .phil-quote{background:var(--surface);border-left:3px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:1.4rem 1.8rem;margin:2rem 0;font-size:1.1rem;line-height:1.75;color:var(--text);font-style:italic;}
 
   .principles-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;margin:2.5rem 0;}
   .principles-box h3{font-family:var(--font);font-size:1.3rem;margin-bottom:1.2rem;color:var(--accent2);}
@@ -50,7 +50,7 @@ export function renderPhilosophyHub() {
         </div>
         <div class="phil-card-link">
           <span>상세 철학 읽어보기</span>
-          <span>→</span>
+          <span>›</span>
         </div>
       </a>
     `;
@@ -61,8 +61,9 @@ export function renderPhilosophyHub() {
 <head>${head({ title, description, canonical })}<style>${PHILOSOPHY_STYLE}</style></head>
 <body>
   ${navBar("/", "← 메인으로")}
+  ${localNav("스튜디오", STUDIO_NAV, "/philosophy")}
   <div class="wrap">
-    <span class="eyebrow">// philosophy & values</span>
+    <span class="eyebrow">philosophy & values</span>
     <h1>개발 <span style="color:var(--accent);">철학</span></h1>
     <p class="desc">${escapeHtml(description)}</p>
     <div class="phil-grid">
@@ -93,6 +94,7 @@ export function renderPhilosophyDetail(item) {
 <head>${head({ title, description, canonical: url, extraJsonLd: jsonLd })}<style>${PHILOSOPHY_STYLE}</style></head>
 <body>
   ${navBar("/philosophy", "← 전체 철학 목록")}
+  ${localNav("스튜디오", STUDIO_NAV, "/philosophy")}
   <div class="wrap">
     <div class="phil-detail-hero">
       <div class="phil-icon-ring" style="width:4rem; height:4rem;">
