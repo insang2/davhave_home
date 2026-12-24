@@ -20,7 +20,7 @@ export function renderTermsPage() {
 <head>${head({ title, description, canonical })}<style>${POLICY_STYLE}</style></head>
 <body>
   ${navBar("/", "← 메인으로")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">Legal & Terms</span>
     <h1>서비스 이용약관</h1>
     <p class="desc">${escapeHtml(description)}</p>
@@ -79,7 +79,7 @@ export function renderTermsPage() {
         <li>회사와 이용자 간 발생한 분쟁에 관한 소송은 민사소송법상의 관할법원에 제기합니다.</li>
       </ul>
     </article>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -95,7 +95,7 @@ export function renderPrivacyPage() {
 <head>${head({ title, description, canonical })}<style>${POLICY_STYLE}</style></head>
 <body>
   ${navBar("/", "← 메인으로")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">Legal & Privacy</span>
     <h1>개인정보 처리방침</h1>
     <p class="desc">${escapeHtml(description)}</p>
@@ -159,7 +159,7 @@ export function renderPrivacyPage() {
         <li><strong>이메일 문의</strong>: <a href="mailto:useapp.davhave@gmail.com">useapp.davhave@gmail.com</a></li>
       </ul>
     </article>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -200,7 +200,7 @@ export function renderRetroBoyPrivacyPage() {
 </head>
 <body>
   ${navBar("/", "← 메인으로")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">RetroBoy Application Privacy Policy</span>
     <h1>RetroBoy 개인정보 처리방침</h1>
     <p class="desc">${escapeHtml(description)}</p>
@@ -485,7 +485,7 @@ export function renderRetroBoyPrivacyPage() {
       </div>
     </details>
 
-  </div>
+  </main>
 
   <script>
     function switchLanguage(lang) {

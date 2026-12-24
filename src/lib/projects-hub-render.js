@@ -325,7 +325,7 @@ export function renderProjectsHub() {
   ${navBar("/", "← 홈으로")}
   ${localNav("스튜디오", STUDIO_NAV, "/projects")}
   
-  <div class="wrap" style="padding-top: 7rem; padding-bottom: 6rem;">
+  <main class="wrap" style="padding-top: 7rem; padding-bottom: 6rem;">
     <div class="hub-head">
       <span class="eyebrow"><span class="dot"></span> live projects hub</span>
       <h1 class="h2" style="margin-top: 1rem;">DAVHAVE <span class="ink">Projects</span></h1>
@@ -556,7 +556,7 @@ export function renderProjectsHub() {
       </article>
 
     </div>
-  </div>
+  </main>
 
   ${renderFooter()}
 

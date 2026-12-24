@@ -302,13 +302,13 @@ export function renderBlogList({ posts, page, pageSize, total, tag, basePath = "
 <head>${head({ title, description, canonical, ogType: "website" })}</head>
 <body>
   ${navBar()}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">${tag ? "tag" : "community"}</span>
     <h1>${tag ? `#${escapeHtml(tag)}` : "커뮤니티"}</h1>
     <p class="desc">${escapeHtml(description)}</p>
     ${items}
     ${pagination}
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -346,7 +346,7 @@ export function renderBlogPost(post) {
 <head>${head({ title, description, canonical: url, ogImage: post.cover_image_url, extraJsonLd: jsonLd })}</head>
 <body>
   ${navBar()}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">community</span>
     <h1>${escapeHtml(post.title)}</h1>
     <div class="post-meta">${formatDate(post.published_at)} 발행 · 수정 ${formatDate(post.updated_at)}</div>
@@ -397,7 +397,7 @@ export function renderBlogPost(post) {
         </a>
       </div>
     </section>
-  </div>
+  </main>
   ${renderFooter()}
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -496,7 +496,7 @@ export function renderNotFoundPage() {
 <head>${head({ title, description, noindex: true, ogType: "website" })}</head>
 <body>
   ${navBar("/", "← 홈으로")}
-  <div class="wrap" style="text-align:center;padding:10rem 1.5rem 6rem;">
+  <main class="wrap" style="text-align:center;padding:10rem 1.5rem 6rem;">
     <span class="eyebrow">404 error</span>
     <h1 style="margin-bottom:1rem;">페이지를 찾을 수 없습니다</h1>
     <p class="desc" style="max-width:560px;margin:0 auto 2.5rem;">요청하신 페이지의 주소가 변경되었거나 삭제되었습니다.<br />아래 주요 허브 또는 검색을 통해 원하는 콘텐츠를 확인하실 수 있습니다.</p>
@@ -507,7 +507,7 @@ export function renderNotFoundPage() {
       <a class="cta-btn" style="background:rgba(255,255,255,.08);color:var(--text);box-shadow:none;border:1px solid var(--border);" href="/blog">기술 블로그</a>
       <a class="cta-btn" style="background:rgba(255,255,255,.08);color:var(--text);box-shadow:none;border:1px solid var(--border);" href="/services">엔지니어링 서비스</a>
     </div>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;

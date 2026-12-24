@@ -50,12 +50,12 @@ export function renderPortfolioHub() {
 <body>
   ${navBar("/", "← 홈")}
   ${localNav("스튜디오", STUDIO_NAV, "/portfolio")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">portfolio</span>
     <h1>포트폴리오</h1>
     <p class="desc">${escapeHtml(description)}</p>
     <div class="case-grid">${cards}</div>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -88,7 +88,7 @@ export function renderPortfolioDetail(project) {
 <body>
   ${navBar("/portfolio", "← 포트폴리오")}
   ${localNav("스튜디오", STUDIO_NAV, "/portfolio")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">portfolio</span>
     <h1>${escapeHtml(project.clientName)}</h1>
     <p class="desc">${escapeHtml(project.tagline)}</p>
@@ -99,7 +99,7 @@ export function renderPortfolioDetail(project) {
     <ul class="feature-list">${project.features.map((f) => `<li>${escapeHtml(f)}</li>`).join("")}</ul>
     <a class="visit-btn" href="${escapeHtml(project.siteUrl)}" target="_blank" rel="noopener">사이트 방문하기 →</a>
     <div class="verify-note">${escapeHtml(project.verifiedNote)}</div>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;

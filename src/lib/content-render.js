@@ -109,14 +109,14 @@ export function renderContentHub() {
   })}<style>${STYLE}</style></head>
 <body>
   ${navBar("/", "← 홈")}
-  <div class="wrap">
+  <main class="wrap">
     <nav class="breadcrumb" aria-label="breadcrumb"><a href="/">홈</a> / 콘텐츠</nav>
     <span class="eyebrow">content hub</span>
     <h1>콘텐츠 허브</h1>
     <p class="desc">${escapeHtml(description)}</p>
     <ul class="hub-toc">${toc}</ul>
     ${sections}
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;

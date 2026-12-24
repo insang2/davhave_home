@@ -71,14 +71,14 @@ export function renderServicesHub() {
 <body>
   ${navBar("/", "← 메인으로")}
   ${localNav("스튜디오", STUDIO_NAV, "/services")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">services & education</span>
     <h1>무엇을 <span style="color:var(--accent);">만들고 나누나요</span></h1>
     <p class="desc">${escapeHtml(description)}</p>
     <div class="svc-grid">
       ${cards}
     </div>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -104,7 +104,7 @@ export function renderServicesDetail(item) {
 <body>
   ${navBar("/services", "← 전체 서비스 목록")}
   ${localNav("스튜디오", STUDIO_NAV, "/services")}
-  <div class="wrap">
+  <main class="wrap">
     <div class="svc-detail-hero">
       <span class="svc-badge-tag">${escapeHtml(item.category)}</span>
       <h1 style="margin-bottom:.4rem;">${escapeHtml(item.title)}</h1>
@@ -148,7 +148,7 @@ export function renderServicesDetail(item) {
         <a class="cta-btn" href="mailto:useapp.davhave@gmail.com">프로젝트 상담 & 견적 문의하기 →</a>
       </div>
     </article>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;

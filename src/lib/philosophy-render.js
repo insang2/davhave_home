@@ -62,14 +62,14 @@ export function renderPhilosophyHub() {
 <body>
   ${navBar("/", "← 메인으로")}
   ${localNav("스튜디오", STUDIO_NAV, "/philosophy")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">philosophy & values</span>
     <h1>개발 <span style="color:var(--accent);">철학</span></h1>
     <p class="desc">${escapeHtml(description)}</p>
     <div class="phil-grid">
       ${cards}
     </div>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -95,7 +95,7 @@ export function renderPhilosophyDetail(item) {
 <body>
   ${navBar("/philosophy", "← 전체 철학 목록")}
   ${localNav("스튜디오", STUDIO_NAV, "/philosophy")}
-  <div class="wrap">
+  <main class="wrap">
     <div class="phil-detail-hero">
       <div class="phil-icon-ring" style="width:4rem; height:4rem;">
         <svg class="icon" style="width:28px; height:28px;"><use href="${item.icon}"/></svg>
@@ -125,7 +125,7 @@ export function renderPhilosophyDetail(item) {
         <a class="cta-btn" href="mailto:useapp.davhave@gmail.com">프로젝트 & 협업 문의하기 →</a>
       </div>
     </article>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;

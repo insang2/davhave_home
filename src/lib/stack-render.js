@@ -70,14 +70,14 @@ export function renderStackHub() {
 <body>
   ${navBar("/", "← 메인으로")}
   ${localNav("스튜디오", STUDIO_NAV, "/stack")}
-  <div class="wrap">
+  <main class="wrap">
     <span class="eyebrow">tech stack</span>
     <h1>쓰는 <span style="color:var(--accent);">기술</span></h1>
     <p class="desc">${escapeHtml(description)}</p>
     <div class="stack-hub-grid">
       ${items}
     </div>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -109,7 +109,7 @@ export function renderStackDetail(item) {
 <body>
   ${navBar("/stack", "← 전체 기술 스택")}
   ${localNav("스튜디오", STUDIO_NAV, "/stack")}
-  <div class="wrap">
+  <main class="wrap">
     <div class="stack-detail-hero">
       <span class="stack-badge ${badgeClass}" style="display:inline-block; margin-bottom:.8rem;">${item.category}</span>
       <h1 style="margin-bottom:.5rem;">${escapeHtml(item.name)}</h1>
@@ -147,7 +147,7 @@ export function renderStackDetail(item) {
         <a class="cta-btn" href="mailto:useapp.davhave@gmail.com">기술 상담 & 프로젝트 문의 →</a>
       </div>
     </article>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;

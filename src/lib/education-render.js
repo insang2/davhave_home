@@ -286,7 +286,7 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
 <body>
   ${navBar("/education", "← 교육 메인")}
   ${eduNav(typeof category === "string" ? `/education/${category}` : "")}
-  <div class="wrap">
+  <main class="wrap">
     <div class="breadcrumb">
       <a href="/education">교육</a> / 
       <a href="/education/${category}">${escapeHtml(cat.label)}</a>
@@ -337,7 +337,7 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
       searchBtn.addEventListener('click', search);
       searchInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') search(); });
     </script>
-  </div>
+  </main>
   ${renderFooter()}
 </body>
 </html>`;
@@ -383,7 +383,7 @@ export function renderLesson({ post, prev, next }) {
 <body>
   ${navBar(backUrl, `← ${escapeHtml(backLabel)}`)}
   ${eduNav(`/education/${post.category}`)}
-  <div class="wrap">
+  <main class="wrap">
     <div class="breadcrumb">
       <a href="/education">교육</a> / 
       <a href="/education/${post.category}">${escapeHtml(cat.label)}</a>
@@ -440,7 +440,7 @@ export function renderLesson({ post, prev, next }) {
         <span class="dir">다음 레슨 →</span>${next ? escapeHtml(next.title) : ""}
       </a>
     </div>
-  </div>
+  </main>
   ${renderFooter()}
   <script>
     document.addEventListener('DOMContentLoaded', () => {
