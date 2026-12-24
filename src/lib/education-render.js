@@ -16,9 +16,9 @@ export const CATEGORIES = {
 };
 
 export const AI_SUBCATEGORIES = {
-  claude: { label: "Claude 사용법", desc: "Anthropic Claude 3.5 API, Claude Code CLI, 프롬프트 엔지니어링, 에이전트 구축 가이드", icon: "⚡" },
+  claude: { label: "Claude 사용법", desc: "Claude API, Claude Code CLI, 프롬프트 엔지니어링, 에이전트 구축 가이드", icon: "⚡" },
   codex: { label: "Codex & OpenAI", desc: "OpenAI Codex, ChatGPT API, 데이터 파싱, AI 임베딩 & RAG 파이프라인", icon: "🧠" },
-  gemini: { label: "Gemini & Google AI", desc: "Google Gemini 1.5 Pro/Flash API, Google AI Studio, 200만 토큰 멀티모달 가이드", icon: "💎" }
+  gemini: { label: "Gemini & Google AI", desc: "Google Gemini API, Google AI Studio, 긴 컨텍스트·멀티모달 가이드", icon: "💎" }
 };
 
 export function classifyAiPost(post) {
@@ -52,6 +52,14 @@ const EDU_STYLE = `
   .lesson-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border);}
   .lesson-nav a{font-size:15px;max-width:45%;}
   .lesson-nav .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:.2rem;}
+  .stage-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 48px;}
+  .stage-nav a{display:flex;flex-direction:column;gap:4px;background:var(--surface);border-radius:var(--radius);padding:24px;color:var(--text);}
+  .stage-nav strong{font-size:19px;}
+  .stage-nav span{font-size:14px;color:var(--muted);line-height:1.45;}
+  .stage-nav em{font-style:normal;font-size:14px;color:var(--accent);margin-top:8px;}
+  .stage{margin-top:48px;scroll-margin-top:112px;}
+  .stage h2{font-size:28px;letter-spacing:-.015em;}
+  .board-sub{display:block;font-size:14px;font-weight:400;color:var(--muted);line-height:1.5;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   /* 홈·교육 허브: 전폭 타일 구성 */
   .hub{padding-top:48px;}
   .tile{background:var(--surface);text-align:center;padding:clamp(56px,8vw,104px) 22px;}
@@ -231,31 +239,38 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
     `;
   }
 
-  const items = filteredPosts.length
-    ? `<div class="board">
-        <div class="board-head">
-          <span class="board-num">번호</span>
-          <span style="flex:1;">제목</span>
-          <span class="board-meta"><span>날짜</span><span>조회</span></span>
-        </div>
-        ${filteredPosts
-          .map((p, i) => {
-            const sub = category === "ai" ? classifyAiPost(p) : "";
-            return `
+  const row = (p, i) => {
+    const sub = category === "ai" ? classifyAiPost(p) : "";
+    return `
         <a class="board-row" href="${eduLessonPath(p)}">
           <span class="board-num">${String(i + 1).padStart(2, "0")}</span>
-          <span class="board-title">${
-            sub ? `<span class="tag-inline">${sub.toUpperCase()}</span>` : ""
-          }${escapeHtml(p.title)}</span>
-          <span class="board-meta">
-            <span>${formatDate(p.published_at)}</span>
-            <span class="board-views">${p.views || 0}</span>
-          </span>
+          <span class="board-title">${sub ? `<span class="tag-inline">${sub.toUpperCase()}</span>` : ""}${escapeHtml(p.title)}${p.excerpt ? `<small class="board-sub">${escapeHtml(p.excerpt)}</small>` : ""}</span>
         </a>`;
-          })
-          .join("")}
-      </div>`
-    : `<div class="empty">아직 등록된 레슨이 없습니다.</div>`;
+  };
+
+  // 레슨 순서(order_index)를 그대로 세 단계로 나눈다.
+  const size = Math.ceil(filteredPosts.length / 3);
+  const stages = [
+    ["입문", "개념과 용어를 잡는 단계"],
+    ["핵심", "원리를 이해하고 직접 적용하는 단계"],
+    ["실전", "설계·문제 해결·프로젝트 단계"],
+  ]
+    .map(([name, goal], n) => ({ name, goal, list: filteredPosts.slice(n * size, (n + 1) * size), start: n * size }))
+    .filter((st) => st.list.length);
+
+  const items = filteredPosts.length
+    ? `<nav class="stage-nav" aria-label="학습 단계">${stages
+        .map((st, n) => `<a href="#stage-${n + 1}"><strong>${n + 1}단계 · ${st.name}</strong><span>${st.goal}</span><em>${st.list.length}개 레슨</em></a>`)
+        .join("")}</nav>${stages
+        .map(
+          (st, n) => `
+      <section class="stage" id="stage-${n + 1}">
+        <h2>${n + 1}단계 · ${st.name}</h2>
+        <div class="board">${st.list.map((p, i) => row(p, st.start + i)).join("")}</div>
+      </section>`
+        )
+        .join("")}`
+    : `<div class="empty">레슨을 준비 중입니다.</div>`;
 
   return `<!DOCTYPE html>
 <html lang="ko">
@@ -364,7 +379,7 @@ export function renderLesson({ post, prev, next }) {
 <head>${head({ title, description, canonical: url, ogImage: post.cover_image_url, extraJsonLd: jsonLd })}<style>${EDU_STYLE}</style></head>
 <body>
   ${navBar(backUrl, `← ${escapeHtml(backLabel)}`)}
-  ${eduNav(typeof category === "string" ? `/education/${category}` : "")}
+  ${eduNav(`/education/${post.category}`)}
   <div class="wrap">
     <div class="breadcrumb">
       <a href="/education">교육</a> / 
