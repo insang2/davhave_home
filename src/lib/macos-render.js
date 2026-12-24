@@ -30,7 +30,10 @@ export function renderMacOsPage() {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>macOS 27 (DAVHAVE Edition) — High-Fidelity Web OS</title>
-  <meta name="description" content="macOS 27 — a pixel-faithful Liquid Glass macOS simulation with Safari, Photos, Photo Booth, Calculator, Code Studio, File System, Notes, Mission Control, Control Center & Engineering Suite." />
+  <link rel="canonical" href="https://davhave.com/macos" />
+  <meta property="og:title" content="macOS 27 (DAVHAVE Edition)" />
+  <meta property="og:image" content="https://davhave.com/apple-touch-icon.png" />
+  <meta name="description" content="브라우저에서 실행하는 macOS 스타일 웹 OS 데모. Safari, 사진, 계산기, 코드 편집기 등의 앱을 창으로 열어 볼 수 있습니다." />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

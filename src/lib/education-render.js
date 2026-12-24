@@ -143,7 +143,10 @@ export function renderEducationHub(counts, options = {}) {
 
   return `<!DOCTYPE html>
 <html lang="ko">
-<head>${head({ title, description, canonical, ogType: "website" })}<style>${EDU_STYLE}</style></head>
+<head>${head({ title, description: isMainPage ? description : "DAVHAVE 교육 커리큘럼 — 12개 과목의 레슨을 입문·핵심·실전 3단계 순서로 학습합니다.", canonical, ogType: "website", extraJsonLd: isMainPage ? { "@context": "https://schema.org", "@graph": [
+  { "@type": "Organization", "@id": "https://davhave.com/#org", name: "DAVHAVE", url: "https://davhave.com/", logo: "https://davhave.com/apple-touch-icon.png" },
+  { "@type": "WebSite", "@id": "https://davhave.com/#website", name: "DAVHAVE", url: "https://davhave.com/", inLanguage: "ko", publisher: { "@id": "https://davhave.com/#org" } },
+] } : undefined })}<style>${EDU_STYLE}</style></head>
 <body>
   ${navBar(isMainPage ? "/education" : "/", isMainPage ? "전체 커리큘럼" : "← 홈")}
   ${eduNav("")}
@@ -215,7 +218,7 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
   }
 
   const title = `${displayTitle} | DAVHAVE 교육`;
-  const description = displayDesc;
+  const description = displayDesc.length >= 50 ? displayDesc : `${displayDesc.replace(/\.$/, "")}. ${filteredPosts.length}개 레슨을 입문·핵심·실전 3단계 순서로 학습합니다.`;
 
   let subcatSection = "";
   if (category === "ai") {

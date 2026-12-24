@@ -67,7 +67,7 @@ export function renderServicesHub() {
 
   return `<!DOCTYPE html>
 <html lang="ko">
-<head>${head({ title, description, canonical })}<style>${SERVICES_STYLE}</style></head>
+<head>${head({ title, description, canonical, extraJsonLd: { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "홈", item: "https://davhave.com/" }, { "@type": "ListItem", position: 2, name: "서비스", item: "https://davhave.com/services" }] } })}<style>${SERVICES_STYLE}</style></head>
 <body>
   ${navBar("/", "← 메인으로")}
   ${localNav("스튜디오", STUDIO_NAV, "/services")}

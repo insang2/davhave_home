@@ -336,6 +336,7 @@ async function handleMedia(request, env, key) {
 function withSecurityHeaders(res, customHeaders = {}) {
   if (!res) return res;
   const newHeaders = new Headers(res.headers);
+  newHeaders.set("Strict-Transport-Security", "max-age=31536000");
   newHeaders.set("X-Content-Type-Options", "nosniff");
   newHeaders.set("X-Frame-Options", "DENY");
   newHeaders.set("Referrer-Policy", "strict-origin-when-cross-origin");
@@ -469,7 +470,8 @@ async function handlePortfolio(parts) {
   if (parts.length === 2) {
     const slug = decodeURIComponent(parts[1]);
     if (slug === "kct" || slug === "kconstrade") {
-      return Response.redirect("https://davhave.com/projects/kct", 301);
+      // KCT 접속 차단 중: 403 대신 프로젝트 허브로 임시 이동
+        return Response.redirect("https://davhave.com/projects", 302);
     }
     const project = getProject(slug);
     if (!project) return Response.redirect("https://davhave.com/portfolio", 301);
@@ -712,7 +714,9 @@ export default {
       return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
     }
 
-    if (pathname === "/" || pathname === "/index.html") {
+    if (pathname === "/index.html") return Response.redirect(`https://${url.hostname}/${url.search}`, 301);
+
+    if (pathname === "/") {
       const counts = await getEducationCategoryCounts(env.DB);
       let html = renderEducationHub(counts, { isMainPage: true });
       if (!html.includes("kct-sec-interceptor-js")) {

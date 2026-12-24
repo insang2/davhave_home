@@ -46,7 +46,7 @@ export function renderPortfolioHub() {
 
   return `<!DOCTYPE html>
 <html lang="ko">
-<head>${head({ title, description, canonical: "https://davhave.com/portfolio", ogType: "website" })}<style>${PORTFOLIO_STYLE}</style></head>
+<head>${head({ title, description, canonical: "https://davhave.com/portfolio", ogType: "website", extraJsonLd: { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "홈", item: "https://davhave.com/" }, { "@type": "ListItem", position: 2, name: "포트폴리오", item: "https://davhave.com/portfolio" }] } })}<style>${PORTFOLIO_STYLE}</style></head>
 <body>
   ${navBar("/", "← 홈")}
   ${localNav("스튜디오", STUDIO_NAV, "/portfolio")}

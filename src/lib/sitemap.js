@@ -85,7 +85,9 @@ export function renderSitemap({ blogPosts = [], projects = [], educationPosts = 
         priority: "0.7",
       })
     ),
-  ];
+  ]
+    // /projects/kct 는 접속 차단(403) 중이라 제외. 차단을 해제하면 이 필터를 지운다.
+    .filter((e) => !e.includes("/projects/kct"));
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
