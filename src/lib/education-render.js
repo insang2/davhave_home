@@ -88,8 +88,12 @@ const EDU_STYLE = `
   .search-box button{font:inherit;font-size:15px;flex:none;padding:12px 22px;border:0;border-radius:var(--pill);background:var(--accent-fill);color:#fff;cursor:pointer;}
   .search-box form{display:flex;gap:8px;width:100%;}
   .contact .cat-count{overflow-wrap:anywhere;}
+  .post-meta{margin:4px 0 24px;font-size:14px;color:var(--muted);}
   @media(max-width:734px){.promo{grid-template-columns:1fr;gap:8px;padding:8px 0;}}
 `;
+
+// D1의 "YYYY-MM-DD HH:MM:SS" 문자열에서 날짜만 쓴다
+const isoDate = (s) => String(s).slice(0, 10);
 
 export function renderEducationHub(counts, options = {}) {
   const isMainPage = options.isMainPage || false;
@@ -370,6 +374,9 @@ export function renderLesson({ post, prev, next }) {
       learningResourceType: "lesson",
       about: cat.label,
       provider: { "@type": "Organization", name: "DAVHAVE", url: "https://davhave.com/" },
+      author: { "@type": "Person", name: "Oscar Lee", url: "https://davhave.com/" },
+      ...(post.published_at ? { datePublished: isoDate(post.published_at) } : {}),
+      ...(post.updated_at ? { dateModified: isoDate(post.updated_at) } : {}),
     },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs },
   ];
@@ -391,6 +398,7 @@ export function renderLesson({ post, prev, next }) {
     </div>
     <span class="eyebrow">education & ai</span>
     <h1>${escapeHtml(post.title)}</h1>
+    <p class="post-meta">작성 Oscar Lee${post.updated_at ? ` · 수정 <time datetime="${isoDate(post.updated_at)}">${isoDate(post.updated_at)}</time>` : ""}</p>
     ${post.cover_image_url ? `<img class="cover" src="${escapeHtml(post.cover_image_url)}" alt="${escapeHtml(post.title)}" />` : ""}
     <div id="toc-placeholder"></div>
     <article id="article-body">${(post.content_html || post.content_md || "").replace(/<h1(\s[^>]*)?>/gi, "<h2$1>").replace(/<\/h1>/gi, "</h2>")}</article>

@@ -349,7 +349,7 @@ export function renderBlogPost(post) {
   <main class="wrap">
     <span class="eyebrow">community</span>
     <h1>${escapeHtml(post.title)}</h1>
-    <div class="post-meta">${formatDate(post.published_at)} 발행 · 수정 ${formatDate(post.updated_at)}</div>
+    <div class="post-meta">작성 Oscar Lee · ${formatDate(post.published_at)} 발행 · 수정 ${formatDate(post.updated_at)}</div>
     ${post.cover_image_url ? `<img class="cover" src="${escapeHtml(post.cover_image_url)}" alt="${escapeHtml(post.title)}" />` : ""}
     <div id="toc-placeholder"></div>
     <article id="article-body">${(post.content_html || post.content_md || "").replace(/<h1(\s[^>]*)?>/gi, "<h2$1>").replace(/<\/h1>/gi, "</h2>")}</article>
