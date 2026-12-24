@@ -44,6 +44,7 @@ export function renderSitemap({ blogPosts = [], projects = [], educationPosts = 
     urlEntry("https://davhave.com/macos", { lastmod: today, changefreq: "weekly", priority: "0.8" }),
     urlEntry("https://davhave.com/projects", { lastmod: today, changefreq: "weekly", priority: "0.9" }),
     urlEntry("https://davhave.com/projects/kct", { lastmod: today, changefreq: "weekly", priority: "0.9" }),
+    urlEntry("https://davhave.com/projects/kct/partner", { lastmod: today, changefreq: "daily", priority: "0.9" }),
     urlEntry("https://davhave.com/projects/kct/specimens", { lastmod: today, changefreq: "weekly", priority: "0.9" }),
     urlEntry("https://davhave.com/projects/kct/color-samples", { lastmod: today, changefreq: "weekly", priority: "0.8" }),
     urlEntry("https://davhave.com/projects/kct/technical", { lastmod: today, changefreq: "weekly", priority: "0.8" }),

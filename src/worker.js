@@ -50,6 +50,22 @@ import { renderBrandsHub, renderBrandDetail } from "./lib/kct-sealants-brands-re
 import { renderProjectsHub } from "./lib/projects-hub-render.js";
 import { renderMacOsPage } from "./lib/macos-render.js";
 import { INDEXNOW_KEY, submitUrls, urlsForPost } from "./lib/indexnow.js";
+import { renderKctPartnerPage } from "./lib/kct-partner/render.js";
+import { renderKctPartnerClientJs } from "./lib/kct-partner/client-app.js";
+import { handlePartnerApi } from "./lib/kct-partner/api.js";
+import { renderKctSalesPortalPage } from "./lib/kct-partner/sales-render.js";
+import { renderKctAcademyPortalPage } from "./lib/kct-partner/academy-render.js";
+import { handleSalesPortalApi } from "./lib/kct-partner/sales-portal.js";
+import { handleBusinessLookupApi } from "./lib/kct-partner/business-lookup.js";
+import { injectKctSecurityGate, GLOBAL_LINK_INTERCEPTOR_SCRIPT } from "./lib/kct-security-gate.js";
+import {
+  isKctBlocked,
+  renderKctAccessBlockedPage,
+  renderSecretUnlockPage,
+  handleSecretUnlockApi,
+  handleSecretLock,
+  SECRET_USER
+} from "./lib/kct-blocked-render.js";
 
 const TEMPLATE_SLUG_REDIRECTS = {
   // c-basics 10 duplicate template posts -> canonical English lessons
@@ -127,6 +143,16 @@ const CANONICAL_ALIASES = {
   "/projects/kct/silicone": "/projects/kct/sealants",
   "/projects/kct/silicone-sealant": "/projects/kct/sealants",
   "/projects/kct/recommend": "/projects/kct/sealants",
+  "/projects/kct/sealants/brand/dow": "/projects/kct/sealants/brand/dav",
+  "/projects/kct/sealants/brand/Dow": "/projects/kct/sealants/brand/dav",
+  "/projects/kct/sealants/brand/Dav": "/projects/kct/sealants/brand/dav",
+  "/pjt/kct/sealants/brand/dow": "/projects/kct/sealants/brand/dav",
+  "/pjt/kct/sealants/brand/Dow": "/projects/kct/sealants/brand/dav",
+  "/pjt/kct/sealants/brand/dav": "/projects/kct/sealants/brand/dav",
+  "/pjt/kct/sealants/brand/Dav": "/projects/kct/sealants/brand/dav",
+  "/pjt/kct/partner": "/projects/kct/partner",
+  "/projects/kct/smartpartner": "/projects/kct/partner",
+  "/pjt/kct/smartpartner": "/projects/kct/partner",
 };
 
 function json(data, status = 200) {
@@ -507,63 +533,144 @@ export default {
       }), { "Cache-Control": "no-cache, no-store, must-revalidate" });
     }
 
-    if (pathname === "/projects/kct/specimens") {
-      const raw = new Response(renderKctSpecimenPage(), {
+    // Secret Bypass & Unlock Handlers
+    if (pathname === "/api/kct/secret/unlock") {
+      return handleSecretUnlockApi(request, env, url);
+    }
+
+    if (pathname === "/projects/kct/unlock" || pathname === "/projects/kct/secret") {
+      if (request.method === "POST" || (url.searchParams.get("u") && url.searchParams.get("p"))) {
+        return handleSecretUnlockApi(request, env, url);
+      }
+      return withSecurityHeaders(new Response(renderSecretUnlockPage(url.searchParams.get("redirect") || "/projects/kct"), {
+        headers: { "content-type": "text/html; charset=utf-8" },
+      }), { "Cache-Control": "no-store, no-cache, must-revalidate" });
+    }
+
+    if (pathname === "/projects/kct/lock") {
+      return handleSecretLock(request, url);
+    }
+
+    // Direct secret query param bypass
+    const directU = url.searchParams.get("u");
+    const directP = url.searchParams.get("p");
+    const directAuth = url.searchParams.get("kct_auth");
+    const bypass = env.KCT_BYPASS_PASS;
+    if (bypass && ((directU === SECRET_USER && directP === bypass) || directAuth === `${SECRET_USER}:${bypass}`)) {
+      return handleSecretUnlockApi(request, env, url);
+    }
+
+    // Enterprise Intelligence API (국세청 사업자조회 & 금융감독원 OPEN DART)
+    if (
+      pathname.startsWith("/api/lookup/") ||
+      pathname === "/api/lookup" ||
+      pathname.startsWith("/api/business/") ||
+      pathname.startsWith("/api/kct/lookup/") ||
+      pathname === "/api/kct/lookup"
+    ) {
+      return handleBusinessLookupApi(request, env, url);
+    }
+
+    const isKctPath = pathname === "/projects/kct" || pathname.startsWith("/projects/kct/");
+    const isKctApi = pathname.startsWith("/api/partner/") || pathname.startsWith("/api/kct/");
+
+    if (await isKctBlocked(request, url, env)) {
+      if (isKctApi) {
+        return new Response(JSON.stringify({
+          error: "오늘 16:00부터 서비스 접속이 제한되었습니다. 접속을 위해서는 DAvHAvE에 문의 바랍니다.",
+          contact: "contact@davhave.com"
+        }), {
+          status: 403,
+          headers: {
+            "content-type": "application/json; charset=utf-8",
+            "cache-control": "no-store, no-cache, must-revalidate"
+          }
+        });
+      }
+      if (isKctPath) {
+        const raw = new Response(renderKctAccessBlockedPage(pathname), {
+          status: 403,
+          headers: { "content-type": "text/html; charset=utf-8" },
+        });
+        return withSecurityHeaders(raw, { "Cache-Control": "no-store, no-cache, must-revalidate" });
+      }
+    }
+
+    if (pathname.startsWith("/api/partner/sales")) {
+      return handleSalesPortalApi(request, env, url);
+    }
+
+    if (pathname.startsWith("/api/partner/")) {
+      return handlePartnerApi(request, env, url);
+    }
+
+    function makeKctResponse(html, cacheControl = "no-store, no-cache, must-revalidate") {
+      const gatedHtml = injectKctSecurityGate(html);
+      const raw = new Response(gatedHtml, {
         headers: { "content-type": "text/html; charset=utf-8" },
       });
-      return withSecurityHeaders(raw, { "Cache-Control": "no-cache, no-store, must-revalidate" });
+      return withSecurityHeaders(raw, { "Cache-Control": cacheControl });
+    }
+
+    if (
+      pathname === "/projects/kct/partner/sales" ||
+      pathname === "/projects/kct/partner/master" ||
+      pathname === "/projects/kct/partner/crm"
+    ) {
+      return makeKctResponse(renderKctSalesPortalPage(), "no-cache, no-store, must-revalidate");
+    }
+
+    if (
+      pathname === "/projects/kct/partner/sales/academy" ||
+      pathname === "/projects/kct/partner/academy"
+    ) {
+      return makeKctResponse(renderKctAcademyPortalPage(), "no-cache, no-store, must-revalidate");
+    }
+
+    if (pathname === "/projects/kct/partner") {
+      return makeKctResponse(renderKctPartnerPage());
+    }
+
+    if (pathname === "/projects/kct/partner-app.js") {
+      const raw = new Response(renderKctPartnerClientJs(), {
+        headers: { "content-type": "application/javascript; charset=utf-8" },
+      });
+      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=300, stale-while-revalidate=86400" });
+    }
+
+    if (pathname === "/projects/kct/specimens") {
+      return makeKctResponse(renderKctSpecimenPage());
     }
 
     if (pathname === "/projects/kct/color-samples") {
-      const raw = new Response(renderKctColorPage(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return makeKctResponse(renderKctColorPage());
     }
 
     if (pathname === "/projects/kct/technical") {
-      const raw = new Response(renderKctTechPage(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return makeKctResponse(renderKctTechPage());
     }
 
     if (pathname === "/projects/kct/permits") {
-      const raw = new Response(renderKctPermitsPage(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return Response.redirect("https://davhave.com/", 302);
     }
 
     if (pathname === "/projects/kct/catalog") {
-      const raw = new Response(renderKctCatalogPage(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return makeKctResponse(renderKctCatalogPage());
     }
 
     if (pathname === "/projects/kct/sealants") {
-      const raw = new Response(renderSealantsHub(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return makeKctResponse(renderSealantsHub());
     }
 
     if (pathname === "/projects/kct/sealants/brand") {
-      const raw = new Response(renderBrandsHub(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return makeKctResponse(renderBrandsHub());
     }
 
     if (pathname.startsWith("/projects/kct/sealants/brand/")) {
       const brandSlug = pathname.slice("/projects/kct/sealants/brand/".length).replace(/\/$/, "");
       const html = renderBrandDetail(brandSlug);
       if (html) {
-        const raw = new Response(html, {
-          headers: { "content-type": "text/html; charset=utf-8" },
-        });
-        return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+        return makeKctResponse(html);
       }
     }
 
@@ -575,37 +682,46 @@ export default {
         const prev = idx > 0 ? SEALANT_PRODUCTS[idx - 1] : null;
         const next = idx < SEALANT_PRODUCTS.length - 1 ? SEALANT_PRODUCTS[idx + 1] : null;
         const refs = SEALANT_REFS_BY_ID[product.id] || [];
-        const raw = new Response(renderSealantDetail({ product, refs, prev, next }), {
-          headers: { "content-type": "text/html; charset=utf-8" },
-        });
-        return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+        return makeKctResponse(renderSealantDetail({ product, refs, prev, next }));
       }
     }
 
     if (pathname === "/projects/kct") {
-      const raw = new Response(renderKctPage(), {
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
+      return makeKctResponse(renderKctPage());
     }
 
     if (pathname === "/projects") {
-      const raw = new Response(renderProjectsHub(), {
+      let html = renderProjectsHub();
+      if (!html.includes("kct-sec-interceptor-js")) {
+        html = html.replace("</body>", `${GLOBAL_LINK_INTERCEPTOR_SCRIPT}\n</body>`);
+      }
+      const raw = new Response(html, {
         headers: { "content-type": "text/html; charset=utf-8" },
       });
       return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
     }
 
     if (pathname === "/macos") {
-      const raw = new Response(renderMacOsPage(), {
+      let html = renderMacOsPage();
+      if (!html.includes("kct-sec-interceptor-js")) {
+        html = html.replace("</body>", `${GLOBAL_LINK_INTERCEPTOR_SCRIPT}\n</body>`);
+      }
+      const raw = new Response(html, {
         headers: { "content-type": "text/html; charset=utf-8" },
       });
       return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=3600, s-maxage=86400" });
     }
 
     if (pathname === "/" || pathname === "/index.html") {
-      const assetRes = await env.ASSETS.fetch(request);
-      return withSecurityHeaders(assetRes, { "Cache-Control": "no-cache" });
+      const counts = await getEducationCategoryCounts(env.DB);
+      let html = renderEducationHub(counts, { isMainPage: true });
+      if (!html.includes("kct-sec-interceptor-js")) {
+        html = html.replace("</body>", `${GLOBAL_LINK_INTERCEPTOR_SCRIPT}\n</body>`);
+      }
+      const raw = new Response(html, {
+        headers: { "content-type": "text/html; charset=utf-8" },
+      });
+      return withSecurityHeaders(raw, { "Cache-Control": "public, max-age=300, stale-while-revalidate=86400" });
     }
 
     if (pathname.startsWith("/api/")) {
