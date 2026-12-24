@@ -1,1158 +1,35 @@
 <!DOCTYPE html>
-<html lang="ko" prefix="og: https://ogp.me/ns#">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- ─── Primary SEO ─── -->
-  <title>DAVHAVE | Oscar Lee — 고성능 엣지 시스템 & 산업 공학 연산 플랫폼</title>
-  <meta name="description" content="DAVHAVE는 Oscar Lee가 이끄는 고성능 엣지 소프트웨어 및 산업 도메인 공학 연산 플랫폼 스튜디오입니다. Cloudflare Workers 0ms 엣지 인프라, Dow Chemical 기준 실리콘 구조계산 엔진, ASTM D638 시편제작 센터를 설계·구축합니다." />
-  <meta name="keywords" content="DAVHAVE, Oscar Lee, 엣지소프트웨어, 산업공학계산기, 모바일앱개발, AI프로그래밍, Cloudflare Workers, 실리콘계산기, ASTM D638, KCT" />
-  <meta name="author" content="Oscar Lee" />
+  <title>DAVHAVE — 실전 AI · 소프트웨어 공학 프로그래밍 교육 플랫폼</title>
+  <meta name="description" content="AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 12개 전문 분야의 실전 개발자 학습 콘텐츠." />
+  
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="googlebot" content="index, follow" />
-  <meta name="naver-site-verification" content="e177abaf93813d011430a3dfac5631344cedde96" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://davhave.com/" />
-
-  <!-- ─── Open Graph ─── -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="DAVHAVE" />
-  <meta property="og:title" content="DAVHAVE | Oscar Lee — 고성능 엣지 시스템 & 산업 공학 연산 플랫폼" />
-  <meta property="og:description" content="0ms 지연시간 엣지 서버리스 인프라와 Dow Chemical 기준 6대 실리콘 공학 연산 엔진, ASTM 물리 시편 가공을 설계·구축하는 테크니컬 엔지니어링 스튜디오." />
-  <meta property="og:url" content="https://davhave.com/" />
-  <meta property="og:locale" content="ko_KR" />
-  <meta property="og:locale:alternate" content="en_US" />
-
-  <!-- ─── Twitter Card ─── -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="DAVHAVE | Oscar Lee — 고성능 엣지 시스템 & 산업 공학 연산 플랫폼" />
-  <meta name="twitter:description" content="0ms 지연시간 엣지 서버리스 인프라와 Dow Chemical 기준 6대 실리콘 공학 연산 엔진, ASTM 물리 시편 가공을 설계·구축하는 테크니컬 엔지니어링 스튜디오." />
-  <meta name="twitter:creator" content="@davhave" />
-
-  <!-- ─── Favicons ─── -->
+  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/jetbrains-mono-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-  <!-- ─── Web App Manifest ─── -->
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#0a0908" />
-  <meta name="color-scheme" content="dark" />
-
-  <!-- ─── JSON-LD Structured Data (AEO/GEO Optimized) ─── -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://davhave.com/#website",
-        "url": "https://davhave.com/",
-        "name": "DAVHAVE",
-        "description": "고성능 엣지 시스템 및 산업 도메인 공학 연산 플랫폼 스튜디오",
-        "inLanguage": "ko-KR",
-        "publisher": {
-          "@id": "https://davhave.com/#person"
-        }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://davhave.com/#person",
-        "name": "Oscar Lee",
-        "alternateName": "OscarLee",
-        "url": "https://davhave.com/",
-        "email": "useapp.davhave@gmail.com",
-        "jobTitle": "Lead Systems Architect & Software Engineer",
-        "description": "Cloudflare Workers 기반 0ms 글로벌 엣지 인프라, B2B 공학 계산 플랫폼, 크로스플랫폼 모바일 앱 및 AI 시스템 아키텍처를 전문으로 하는 엔지니어.",
-        "knowsAbout": [
-          "Edge Infrastructure",
-          "Cloudflare Workers",
-          "B2B Engineering Platforms",
-          "Industrial Silicone Calculations",
-          "ASTM Standards Modeling",
-          "Mobile App Development",
-          "AI Programming",
-          "TypeScript",
-          "High-Performance Architecture"
-        ],
-        "sameAs": [
-          "https://github.com/davhave",
-          "https://davhave.com/projects"
-        ],
-        "worksFor": {
-          "@id": "https://davhave.com/#org"
-        }
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://davhave.com/#org",
-        "name": "DAVHAVE",
-        "url": "https://davhave.com/",
-        "email": "useapp.davhave@gmail.com",
-        "description": "Oscar Lee가 이끄는 고성능 모바일 앱·웹·AI 및 산업 공학 솔루션 엔지니어링 스튜디오",
-        "foundingDate": "2024",
-        "founder": {
-          "@id": "https://davhave.com/#person"
-        },
-        "areaServed": "KR",
-        "serviceType": [
-          "B2B Engineering Platform",
-          "Edge Infrastructure Architecture",
-          "Industrial Computing & Calculators",
-          "Mobile App Development",
-          "AI Programming & LLM Solution"
-        ]
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://davhave.com/#webpage",
-        "url": "https://davhave.com/",
-        "name": "DAVHAVE | Oscar Lee — 고성능 엣지 시스템 & 산업 공학 연산 플랫폼",
-        "isPartOf": { "@id": "https://davhave.com/#website" },
-        "about": { "@id": "https://davhave.com/#person" },
-        "description": "Oscar Lee의 엔지니어링 스튜디오. 고성능 엣지 인프라, Dow Chemical 기준 실리콘 공학 계산기, ASTM 시편제작 센터 및 모바일/AI 프로덕트를 소개합니다.",
-        "inLanguage": "ko-KR"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://davhave.com/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "DAVHAVE(Oscar Lee)의 핵심 전문 분야와 엔지니어링 역량은 무엇인가요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "DAVHAVE는 Cloudflare Workers 기반의 0ms 콜드스타트 글로벌 엣지 아키텍처, Dow Chemical 기준 6대 실리콘 공학 계산기 및 ASTM D638/C1401 물리 물성 시편 가공 솔루션, 그리고 Flutter/React Native 기반 고성능 온디바이스 모바일 앱 구축을 전문으로 합니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "B2B 산업 공학 플랫폼(예: KCT 실리콘 계산기 및 시편 센터)의 실제 구축 사례는 무엇인가요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "한국건설트레이딩(KCT)의 6대 실리콘 공학 계산기(풍하중 구조 바이트, 자중지지 접착 연장, 글루라인 두께, ASTM C1472 열팽창 변위, 실란트/프라이머 소요량), 17대 산업군 52종 스펙 DB, ASTM D638 Type I~V 시편 제작 센터를 성공적으로 구축하여 실무 현장에서 운영 중입니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "프로젝트 개발 의뢰 및 진행 절차는 어떻게 되나요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "엔지니어링 요구사항 접수 후 24시간 이내에 상세 기술 명세서와 견적을 회신합니다. 아키텍처 설계, 프로토타이핑, 엣지 인프라 구축, QA 검증을 거쳐 통상 2~4주 이내에 프로덕션 배포를 완료합니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "엣지 서버리스 인프라를 도입하면 어떤 이점이 있나요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Cloudflare Workers 글로벌 엣지 네트워크를 활용하여 TTFB 10~30ms 수준의 초저지연을 실현하며, 콜드 스타트 지연을 0ms로 최소화합니다. 또한 기존 가상 서버 호스팅 대비 인프라 유지비용을 90% 이상 절감할 수 있습니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "모바일 앱과 AI 솔루션의 데이터 프라이버시 정책은 어떻게 보장되나요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "RetroBoy 등 모바일 앱 제품군은 불필요한 원격 전송 없이 로컬 온디바이스 처리를 원칙으로 하며, Google Play Data Safety 정책을 엄격히 준수합니다. AI 연동 시에도 고객의 도메인 지식 베이스가 외부 학습 데이터로 오염되지 않도록 격리 파이프라인을 적용합니다."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
-
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin />
-
-  <style>
-    /* ─── Type: Bricolage Grotesque (display) + JetBrains Mono (labels/code/data) ─── */
-    @font-face { font-family:'DH Display'; font-weight:500; font-style:normal; font-display:swap; src:url('/fonts/bricolage-grotesque-500.woff2') format('woff2'); }
-    @font-face { font-family:'DH Display'; font-weight:800; font-style:normal; font-display:swap; src:url('/fonts/bricolage-grotesque-800.woff2') format('woff2'); }
-    @font-face { font-family:'DH Mono'; font-weight:400; font-style:normal; font-display:swap; src:url('/fonts/jetbrains-mono-400.woff2') format('woff2'); }
-    @font-face { font-family:'DH Mono'; font-weight:500; font-style:normal; font-display:swap; src:url('/fonts/jetbrains-mono-500.woff2') format('woff2'); }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      /* DESIGN.md 100% Strict Tokens */
-      --bg:             #0a0908;
-      --surface:        #16130f;
-      --surface-card:   #191510;
-      --text:           #f2ede4;
-      --muted:          #9a8f80;
-      --muted2:         #9a8f80;
-      --accent:         #ff6b35;
-      --accent2:        #f2c879;
-      --border:         rgba(242, 237, 228, 0.12);
-      --border-strong:  rgba(242, 237, 228, 0.22);
-      --radius-sm:      4px;
-      --radius-md:      6px;
-      --radius-full:    100px;
-      --shadow-hard:    3px 3px 0px #0f172a;
-      --shadow-hover:   5px 5px 0px #0f172a;
-      --font-display:   'DH Display', 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
-      --font-mono:      'DH Mono', 'JetBrains Mono', ui-monospace, monospace;
-      --font-kr:        -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
-      --ease:           cubic-bezier(.16, 1, .3, 1);
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-kr);
-      line-height: 1.8;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--radius-sm); }
-    ::selection { background: var(--accent); color: #0a0908; }
-
-    /* Background structural texture */
-    body::before {
-      content: '';
-      position: fixed; inset: 0;
-      background:
-        radial-gradient(ellipse 70% 40% at 20% 0%, rgba(255,107,53,.10), transparent 70%),
-        radial-gradient(ellipse 60% 40% at 85% 15%, rgba(242,200,121,.07), transparent 65%);
-      pointer-events: none;
-      z-index: 0;
-    }
-    body::after {
-      content: '';
-      position: fixed; inset: 0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    main, section, nav, footer { position: relative; z-index: 1; }
-    .wrap { max-width: 1200px; margin: 0 auto; padding-inline: 1.5rem; }
-
-    /* ─── Typography (DESIGN.md Exact Type Ramp) ─── */
-    h1, h2, h3 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; text-wrap: balance; }
-    .display-title { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin-bottom: 1.2rem; color: #ffffff; }
-    .section-title { font-size: clamp(1.4rem, 3.5vw, 1.95rem); line-height: 1.3; margin-bottom: 0.8rem; color: #ffffff; font-weight: 900; }
-    .card-title { font-size: 1.25rem; font-weight: 900; line-height: 1.4; color: #ffffff; }
-
-    .section-desc {
-      color: var(--muted);
-      font-size: 0.98rem;
-      line-height: 1.8;
-      max-width: 44em;
-    }
-    .section-head { margin-bottom: 2.8rem; }
-
-    .tech-badge {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      padding: 0.25rem 0.65rem;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-strong);
-      color: var(--muted);
-      background: rgba(242, 237, 228, 0.04);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-    .tech-badge.active {
-      color: var(--accent);
-      border-color: rgba(255, 107, 53, 0.4);
-      background: rgba(255, 107, 53, 0.08);
-    }
-    .tech-badge.amber {
-      color: var(--accent2);
-      border-color: rgba(242, 200, 121, 0.35);
-      background: rgba(242, 200, 121, 0.08);
-    }
-
-    /* ─── Navigation Bar ─── */
-    nav.island {
-      position: fixed;
-      top: 1rem;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 200;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.4rem;
-      padding: 0.55rem 0.8rem 0.55rem 1.4rem;
-      width: min(94vw, 1080px);
-      background: rgba(14, 12, 9, 0.92);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-full);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
-      transition: padding 0.3s var(--ease), border-color 0.3s var(--ease);
-    }
-    nav.island.shrink { padding: 0.45rem 0.7rem 0.45rem 1.2rem; }
-
-    .brand-wrap { display: flex; align-items: center; gap: 0.75rem; }
-    .wordmark {
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1.25rem;
-      letter-spacing: -0.01em;
-      color: #ffffff;
-    }
-    .wordmark span { color: var(--accent); }
-    .brand-tag {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--muted2);
-      border-left: 1px solid var(--border);
-      padding-left: 0.65rem;
-      letter-spacing: 0.05em;
-    }
-    @media (max-width: 640px) { .brand-tag { display: none; } }
-
-    .nav-links {
-      list-style: none;
-      display: flex;
-      gap: 1.35rem;
-      align-items: center;
-      margin: 0;
-    }
-    .nav-links a {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      transition: color 0.2s var(--ease);
-      white-space: nowrap;
-    }
-    .nav-links a:hover { color: #ffffff; }
-    .nav-links a.hub-link { color: var(--accent2); font-weight: 700; }
-    .nav-links a.hub-link:hover { color: #ffffff; }
-
-    .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
-    .nav-cta {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      color: #0a0908;
-      background: var(--accent);
-      padding: 0.48rem 1.15rem;
-      border-radius: var(--radius-full);
-      border: 1px solid var(--accent);
-      transition: background 0.2s var(--ease), transform 0.2s var(--ease);
-      white-space: nowrap;
-    }
-    .nav-cta:hover { background: var(--accent2); transform: translateY(-1px); }
-
-    .burger {
-      display: none;
-      width: 38px; height: 38px;
-      border-radius: 50%;
-      border: 1px solid var(--border-strong);
-      background: transparent;
-      cursor: pointer;
-      position: relative;
-    }
-    .burger span {
-      position: absolute;
-      left: 10px; right: 10px;
-      height: 1.5px;
-      background: var(--text);
-      transition: transform 0.25s var(--ease), opacity 0.2s;
-    }
-    .burger span:nth-child(1) { top: 15px; }
-    .burger span:nth-child(2) { top: 21px; }
-    .burger.open span:nth-child(1) { top: 18px; transform: rotate(45deg); }
-    .burger.open span:nth-child(2) { top: 18px; transform: rotate(-45deg); }
-
-    .menu-overlay {
-      position: fixed; inset: 0; z-index: 190;
-      background: rgba(10, 9, 8, 0.97);
-      backdrop-filter: blur(28px);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      opacity: 0; pointer-events: none; transition: opacity 0.3s var(--ease);
-      padding: 2rem;
-    }
-    .menu-overlay.open { opacity: 1; pointer-events: auto; }
-    .menu-overlay ul { list-style: none; text-align: center; display: flex; flex-direction: column; gap: 1.2rem; }
-    .menu-overlay a {
-      font-family: var(--font-display);
-      font-size: clamp(1.4rem, 3.5vw, 1.95rem);
-      font-weight: 800;
-      color: var(--text);
-      transition: color 0.2s;
-    }
-    .menu-overlay a:hover { color: var(--accent); }
-
-    /* ─── Buttons ─── */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      padding: 0.72rem 1.4rem;
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      text-decoration: none;
-      transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), background 0.2s var(--ease), border-color 0.2s var(--ease);
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #0a0908;
-      border: 1px solid var(--accent);
-      box-shadow: 2px 2px 0px #0f172a;
-    }
-    .btn-primary:hover {
-      background: var(--accent2);
-      border-color: var(--accent2);
-      transform: translate(-1px, -1px);
-      box-shadow: 4px 4px 0px #0f172a;
-    }
-    .btn-secondary {
-      background: var(--surface-card);
-      color: var(--text);
-      border: 1px solid var(--border-strong);
-      box-shadow: 2px 2px 0px #0f172a;
-    }
-    .btn-secondary:hover {
-      border-color: var(--accent);
-      color: #ffffff;
-      transform: translate(-1px, -1px);
-      box-shadow: 4px 4px 0px #0f172a;
-    }
-    .btn-ghost {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid var(--border);
-    }
-    .btn-ghost:hover {
-      color: var(--text);
-      border-color: var(--border-strong);
-      background: rgba(242, 237, 228, 0.04);
-    }
-
-    /* ─── Hero Section ─── */
-    #hero {
-      padding: 9.5rem 0 5.5rem;
-      position: relative;
-    }
-    .hero-layout {
-      display: grid;
-      grid-template-columns: 1.15fr 0.95fr;
-      gap: 3.5rem;
-      align-items: start;
-    }
-    .hero-meta-bar {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 0.9rem;
-      letter-spacing: 0.05em;
-    }
-    .hero-sub {
-      color: var(--muted);
-      font-size: 0.98rem;
-      line-height: 1.8;
-      margin-bottom: 2.2rem;
-      max-width: 36em;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-      margin-bottom: 2.4rem;
-    }
-
-    /* ─── Hero Precision Console (Interactive Telemetry & Real Calculator) ─── */
-    .console-box {
-      background: var(--surface);
-      border: 2px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      box-shadow: 6px 6px 0px #0f172a;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .console-header {
-      background: #110e0b;
-      border-bottom: 1px solid var(--border);
-      padding: 0.6rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.8rem;
-    }
-    .console-tabs { display: flex; gap: 0.4rem; }
-    .console-tab {
-      background: transparent;
-      border: 1px solid transparent;
-      border-radius: var(--radius-sm);
-      color: var(--muted2);
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 0.35rem 0.75rem;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .console-tab:hover { color: var(--text); }
-    .console-tab.active {
-      color: #ffffff;
-      background: rgba(255, 107, 53, 0.12);
-      border-color: rgba(255, 107, 53, 0.4);
-    }
-    .console-status {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--accent2);
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-      white-space: nowrap;
-    }
-
-    .console-panel { padding: 1.4rem; display: none; }
-    .console-panel.active { display: block; }
-
-    /* Telemetry grid */
-    .telemetry-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.85rem;
-      margin-bottom: 1.2rem;
-    }
-    .telem-card {
-      background: var(--surface-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.75rem 0.95rem;
-    }
-    .telem-label {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted2);
-      letter-spacing: 0.05em;
-      margin-bottom: 0.2rem;
-    }
-    .telem-val {
-      font-family: var(--font-mono);
-      font-size: 1.25rem;
-      font-weight: 900;
-      color: #ffffff;
-    }
-    .telem-val span { color: var(--accent); font-size: 0.82rem; margin-left: 0.2rem; }
-
-    .stream-feed {
-      background: #0d0b09;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.85rem 1rem;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      line-height: 1.85;
-      color: var(--muted);
-    }
-    .stream-feed div span.tag-ok { color: var(--accent2); font-weight: 700; }
-    .stream-feed div span.tag-sys { color: var(--text); font-weight: 700; }
-    .stream-feed div span.tag-sec { color: var(--accent); font-weight: 700; }
-
-    /* Interactive Calculator panel */
-    .calc-interactive {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .calc-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-    }
-    .calc-field label {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-bottom: 0.35rem;
-    }
-    .calc-input-wrap {
-      display: flex;
-      align-items: center;
-      background: var(--surface-card);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      padding: 0.45rem 0.75rem;
-    }
-    .calc-input-wrap input {
-      width: 100%;
-      background: transparent;
-      border: none;
-      color: #ffffff;
-      font-family: var(--font-mono);
-      font-size: 0.98rem;
-      font-weight: 700;
-      outline: none;
-    }
-    .calc-input-wrap span {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted2);
-      margin-left: 0.4rem;
-    }
-    .calc-result-box {
-      background: rgba(255, 107, 53, 0.08);
-      border: 1px solid rgba(255, 107, 53, 0.3);
-      border-radius: var(--radius-sm);
-      padding: 0.85rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .calc-result-box .label {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-    .calc-result-box .value {
-      font-family: var(--font-mono);
-      font-size: 1.25rem;
-      font-weight: 900;
-      color: var(--accent);
-    }
-    .calc-cta {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--accent2);
-      text-align: right;
-      display: inline-block;
-    }
-    .calc-cta:hover { text-decoration: underline; }
-
-    /* ─── Stat Banner (Dense Metrics) ─── */
-    .stat-banner {
-      margin: 1rem auto 4.5rem;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      background: var(--surface);
-      box-shadow: var(--shadow-hard);
-      overflow: hidden;
-    }
-    .stat-col {
-      padding: 1.6rem 1.4rem;
-      border-right: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-    }
-    .stat-col:last-child { border-right: none; }
-    .stat-metric {
-      font-family: var(--font-mono);
-      font-size: clamp(1.4rem, 3.5vw, 1.95rem);
-      font-weight: 900;
-      line-height: 1.2;
-      color: #ffffff;
-    }
-    .stat-metric span { color: var(--accent); }
-    .stat-title {
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-    .stat-sub {
-      font-size: 0.82rem;
-      color: var(--muted2);
-      line-height: 1.4;
-      font-family: var(--font-mono);
-    }
-
-    /* ─── Platforms Section ─── */
-    #platforms { padding: 4.5rem 0; }
-    .platform-cards {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.8rem;
-      margin-bottom: 2.5rem;
-    }
-    .platform-card {
-      background: var(--surface);
-      border: 1.5px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-hard);
-      padding: 2.2rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), border-color 0.2s var(--ease);
-      position: relative;
-    }
-    .platform-card:hover {
-      transform: translate(-2px, -2px);
-      box-shadow: var(--shadow-hover);
-      border-color: rgba(255, 107, 53, 0.45);
-    }
-    .platform-card.featured {
-      border-color: rgba(255, 107, 53, 0.4);
-      background: linear-gradient(180deg, rgba(255, 107, 53, 0.05) 0%, var(--surface) 100%);
-    }
-    .p-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1.2rem;
-    }
-    .p-icon {
-      width: 44px; height: 44px;
-      border-radius: var(--radius-sm);
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(255, 107, 53, 0.1);
-      border: 1px solid rgba(255, 107, 53, 0.25);
-      color: var(--accent);
-    }
-    .p-icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.75; }
-    .p-desc {
-      color: var(--muted);
-      font-size: 0.98rem;
-      line-height: 1.8;
-      margin: 0.85rem 0 1.5rem;
-    }
-    .p-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-      margin-bottom: 1.6rem;
-      font-size: 0.82rem;
-      color: var(--text);
-    }
-    .p-list li {
-      display: flex;
-      align-items: baseline;
-      gap: 0.55rem;
-    }
-    .p-list li::before {
-      content: '■';
-      color: var(--accent);
-      font-size: 0.82rem;
-    }
-    .p-footer {
-      border-top: 1px solid var(--border);
-      padding-top: 1.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.8rem;
-    }
-    .p-link-group { display: flex; gap: 1rem; align-items: center; }
-    .p-link {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--accent2);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      transition: color 0.2s;
-    }
-    .p-link:hover { color: #ffffff; }
-
-    /* Curated Client / Mobile Apps strip */
-    .apps-strip {
-      background: var(--surface-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 1.8rem 2rem;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.6rem;
-    }
-    .app-item {
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-    }
-    .app-item h3 {
-      font-size: 1.25rem;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .app-item p {
-      font-size: 0.98rem;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-    .app-item a {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-top: 0.3rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
-    .app-item a:hover { color: var(--accent2); }
-
-    /* ─── The Research Lab White Paper (DESIGN.md Dual-Domain Standard) ─── */
-    #lab { padding: 4.5rem 0; }
-    .lab-showcase-wrap {
-      background: #ffffff;
-      color: #000000;
-      border: 3px solid #000000;
-      border-radius: var(--radius-md);
-      box-shadow: 6px 6px 0px #0f172a;
-      padding: 2.6rem 2.2rem;
-      position: relative;
-    }
-    .lab-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.4rem, 3.5vw, 1.95rem);
-      font-weight: 900;
-      color: #000000;
-      line-height: 1.3;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.85rem;
-    }
-    .lab-desc {
-      font-size: 0.98rem;
-      color: #0f172a;
-      line-height: 1.8;
-      font-weight: 500;
-      margin-bottom: 2rem;
-      max-width: 900px;
-    }
-    .lab-desc strong { color: #000000; font-weight: 900; }
-
-    /* IEEE 3-Line Table */
-    .lab-table-container {
-      overflow-x: auto;
-      margin: 1.8rem 0;
-      padding: 0.2rem 0;
-      -webkit-overflow-scrolling: touch;
-    }
-    .lab-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.98rem;
-      text-align: left;
-      min-width: 720px;
-    }
-    .lab-table thead tr {
-      border-top: 3px solid #000000;
-      border-bottom: 2px solid #000000;
-    }
-    .lab-table th {
-      background: #f8fafc;
-      color: #000000;
-      padding: 0.95rem 1.1rem;
-      font-weight: 900;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-    }
-    .lab-table td {
-      padding: 0.95rem 1.1rem;
-      border-bottom: 1px solid #cbd5e1;
-      color: #000000;
-      font-weight: 600;
-    }
-    .lab-table tbody tr:last-child td {
-      border-bottom: 3px solid #000000;
-    }
-    .lab-table tr:hover td {
-      background: #f1f5f9;
-    }
-    .lab-num {
-      font-family: var(--font-mono);
-      font-weight: 900;
-      color: #000000;
-    }
-    .lab-badge {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 900;
-      padding: 0.25rem 0.6rem;
-      border-radius: var(--radius-sm);
-      background: #0f2d6b;
-      color: #ffffff;
-      display: inline-block;
-      white-space: nowrap;
-    }
-
-    .lab-cta-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
-      margin-top: 2.2rem;
-    }
-    .lab-cta-card {
-      border: 2px solid #0f172a;
-      border-radius: var(--radius-sm);
-      padding: 1.4rem;
-      background: #f8fafc;
-      text-decoration: none;
-      color: #000000;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
-      display: flex;
-      flex-direction: column;
-    }
-    .lab-cta-card:hover {
-      background: #f1f5f9;
-      transform: translate(-2px, -2px);
-      box-shadow: 4px 4px 0px #0f172a;
-      border-color: #0f2d6b;
-    }
-    .lab-cta-card h3 {
-      font-size: 1.25rem;
-      font-weight: 900;
-      margin-bottom: 0.4rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      color: #000000;
-    }
-    .lab-cta-card p {
-      font-size: 0.98rem;
-      color: #0f172a;
-      line-height: 1.7;
-      margin-bottom: 0.75rem;
-      flex: 1;
-    }
-    .lab-cta-card span {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: #0f2d6b;
-    }
-
-    /* ─── Architecture & Principles ─── */
-    #architecture { padding: 4.5rem 0; }
-    .arch-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-      margin-bottom: 2.5rem;
-    }
-    .arch-card {
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-hard);
-      padding: 1.8rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-      transition: transform 0.2s var(--ease), border-color 0.2s var(--ease);
-    }
-    .arch-card:hover {
-      transform: translate(-2px, -2px);
-      border-color: rgba(255, 107, 53, 0.4);
-    }
-    .arch-tag {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: 0.05em;
-    }
-    .arch-card h3 {
-      font-size: 1.25rem;
-      color: #ffffff;
-      font-weight: 900;
-    }
-    .arch-card p {
-      font-size: 0.98rem;
-      color: var(--muted);
-      line-height: 1.8;
-    }
-
-    /* ─── FAQ Accordion (High-Contrast, WCAG AAA) ─── */
-    #faq { padding: 4.5rem 0; }
-    .faq-container {
-      max-width: 920px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1.1rem;
-    }
-    .faq-item {
-      background: var(--surface);
-      border: 1.5px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-hard);
-      overflow: hidden;
-      transition: border-color 0.2s, background 0.2s;
-    }
-    .faq-item[open] {
-      border-color: rgba(255, 107, 53, 0.5);
-      background: var(--surface-card);
-    }
-    .faq-summary {
-      padding: 1.35rem 1.6rem;
-      font-family: var(--font-kr);
-      font-size: 1.25rem;
-      font-weight: 900;
-      color: #ffffff;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      list-style: none;
-      user-select: none;
-    }
-    .faq-summary::-webkit-details-marker { display: none; }
-    .faq-summary:hover { color: var(--accent); }
-    .faq-summary svg {
-      width: 20px; height: 20px;
-      stroke: var(--accent);
-      flex: none;
-      transition: transform 0.25s var(--ease);
-      margin-left: 1rem;
-    }
-    .faq-item[open] .faq-summary svg { transform: rotate(180deg); }
-    .faq-body {
-      padding: 0 1.6rem 1.4rem;
-      color: var(--muted);
-      font-size: 0.98rem;
-      line-height: 1.8;
-      border-top: 1px solid var(--border);
-      padding-top: 1rem;
-    }
-    .faq-body strong { color: var(--text); font-weight: 700; }
-    .faq-body a { color: var(--accent2); font-weight: 700; }
-    .faq-body a:hover { text-decoration: underline; }
-
-    /* ─── Contact & Intake Section ─── */
-    #contact { padding: 4.5rem 0 6rem; }
-    .intake-card {
-      background: var(--surface);
-      border: 2px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      box-shadow: 6px 6px 0px #0f172a;
-      padding: 2.8rem 2.4rem;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 3rem;
-      align-items: center;
-    }
-    .intake-details h2 { font-size: clamp(1.4rem, 3.5vw, 1.95rem); color: #ffffff; margin-bottom: 0.8rem; font-weight: 900; }
-    .intake-details p { color: var(--muted); font-size: 0.98rem; line-height: 1.8; margin-bottom: 1.6rem; }
-    .intake-specs {
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--text);
-    }
-    .intake-specs div { display: flex; align-items: center; gap: 0.6rem; }
-    .intake-specs div span.bullet { color: var(--accent); }
-
-    .intake-action-box {
-      background: var(--surface-card);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      padding: 2rem;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      align-items: center;
-    }
-    .intake-mail-label {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted2);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-    .intake-mail-addr {
-      font-family: var(--font-mono);
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--accent);
-      word-break: break-all;
-    }
-    .intake-mail-addr:hover { color: var(--accent2); }
-
-    /* ─── Footer ─── */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 3rem 0 3.5rem;
-      background: #0a0908;
-    }
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1.5rem;
-    }
-    .footer-left { display: flex; flex-direction: column; gap: 0.4rem; }
-    .footer-copy {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted2);
-    }
-    .footer-links {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.4rem;
-    }
-    .footer-links a {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--muted);
-      transition: color 0.2s;
-    }
-    .footer-links a:hover { color: var(--accent); }
-    .footer-links a.pjt-link { color: var(--accent2); font-weight: 700; }
-
-    /* ─── Responsive Media Queries ─── */
-    @media (max-width: 960px) {
-      .hero-layout { grid-template-columns: 1fr; gap: 2.8rem; }
-      .stat-banner { grid-template-columns: repeat(2, 1fr); }
-      .stat-col:nth-child(2) { border-right: none; }
-      .stat-col:nth-child(3) { border-top: 1px solid var(--border); }
-      .stat-col:nth-child(4) { border-top: 1px solid var(--border); }
-      .platform-cards { grid-template-columns: 1fr; }
-      .lab-cta-grid { grid-template-columns: 1fr; }
-      .apps-strip { grid-template-columns: 1fr; }
-      .intake-card { grid-template-columns: 1fr; gap: 2rem; }
-    }
-    @media (max-width: 820px) {
-      .nav-links { display: none; }
-      .burger { display: block; }
-      nav.island { padding: 0.5rem 0.8rem 0.5rem 1.1rem; }
-    }
-    @media (max-width: 600px) {
-      .stat-banner { grid-template-columns: 1fr; }
-      .stat-col { border-right: none; border-bottom: 1px solid var(--border); }
-      .stat-col:last-child { border-bottom: none; }
-      .hero-actions { flex-direction: column; width: 100%; }
-      .hero-actions .btn { width: 100%; }
-      .calc-row { grid-template-columns: 1fr; }
-    }
-  </style>
-
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DAVHAVE" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="DAVHAVE — 실전 AI · 소프트웨어 공학 프로그래밍 교육 플랫폼" />
+  <meta property="og:description" content="AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 12개 전문 분야의 실전 개발자 학습 콘텐츠." />
+  <meta property="og:url" content="https://davhave.com/" />
+  <meta property="og:image" content="https://davhave.com/apple-touch-icon.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DAVHAVE — 실전 AI · 소프트웨어 공학 프로그래밍 교육 플랫폼" />
+  <meta name="twitter:description" content="AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 12개 전문 분야의 실전 개발자 학습 콘텐츠." />
+  <meta name="twitter:image" content="https://davhave.com/apple-touch-icon.png" />
+  <link rel="alternate" type="application/rss+xml" title="DAVHAVE 커뮤니티 RSS" href="https://davhave.com/rss.xml" />
+  
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -1160,585 +37,390 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-T3JSFH8T');</script>
   <!-- End Google Tag Manager -->
-</head>
+  <style>
+  @font-face{font-family:'DH Display';font-weight:500;font-style:normal;font-display:swap;src:url('/fonts/bricolage-grotesque-500.woff2') format('woff2');}
+  @font-face{font-family:'DH Display';font-weight:800;font-style:normal;font-display:swap;src:url('/fonts/bricolage-grotesque-800.woff2') format('woff2');}
+  @font-face{font-family:'DH Mono';font-weight:400;font-style:normal;font-display:swap;src:url('/fonts/jetbrains-mono-400.woff2') format('woff2');}
+  @font-face{font-family:'DH Mono';font-weight:500;font-style:normal;font-display:swap;src:url('/fonts/jetbrains-mono-500.woff2') format('woff2');}
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  :root{
+    --bg:#0a0908;--surface:#16130f;--border:rgba(242,237,228,.09);--border-strong:rgba(242,237,228,.16);
+    --accent:#ff6b35;--accent2:#f2c879;--text:#f2ede4;--muted:#9a8f80;
+    --radius:18px;
+    --font:'DH Display',ui-sans-serif,system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --mono:'DH Mono',ui-monospace,'SFMono-Regular',Menlo,monospace,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --kr:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+  }
+  html{scroll-behavior:smooth;color-scheme:dark;}
+  body{background:var(--bg);color:var(--text);font-family:var(--kr);line-height:1.75;-webkit-font-smoothing:antialiased;}
+  a{color:var(--accent);text-decoration:none;}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+  ::selection{background:var(--accent);color:#17110a;}
+  .wrap{max-width:1200px;margin:0 auto;padding:7.5rem clamp(1rem, 4vw, 2.5rem) 6rem;}
+  nav{
+    position:fixed;top:1.1rem;left:50%;transform:translateX(-50%);z-index:100;
+    display:flex;align-items:center;gap:1.5rem;width:min(94vw,1080px);
+    padding:.65rem 1.4rem;background:rgba(15,13,10,.88);
+    backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+    border:1px solid rgba(255,107,53,.22);border-radius:100px;
+    box-shadow:0 16px 50px rgba(0,0,0,.45),0 0 20px rgba(255,107,53,.08);
+  }
+  .logo{font-family:var(--font);font-weight:800;font-size:1.05rem;letter-spacing:-.01em;color:var(--text);text-decoration:none;flex:none;}
+  .logo span{color:var(--accent);}
+  .nav-quick-links{display:flex;gap:1.2rem;align-items:center;list-style:none;margin-left:auto;}
+  .nav-quick-links a{font-family:var(--mono);font-size:.78rem;color:var(--muted);transition:color .2s;text-decoration:none;}
+  .nav-quick-links a:hover{color:var(--text);}
+  .nav-quick-links a.pjt-link{color:var(--accent2);font-weight:700;}
+  nav .back{font-family:var(--mono);font-size:.78rem;color:var(--accent);transition:all .2s;padding:.35rem .85rem;background:rgba(255,107,53,.12);border:1px solid rgba(255,107,53,.3);border-radius:100px;text-decoration:none;white-space:nowrap;flex:none;}
+  nav .back:hover{background:rgba(255,107,53,.25);transform:translateY(-1px);}
+  @media(max-width:680px){.nav-quick-links{display:none;} nav{padding:.55rem 1rem;}}
+  .eyebrow{display:inline-block;font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;color:var(--accent);
+    text-transform:uppercase;margin-bottom:1rem;}
+  h1{font-family:var(--font);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-bottom:1rem;text-wrap:balance;}
+  .desc{color:var(--muted);margin-bottom:2.5rem;}
+  .post-meta{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-bottom:.6rem;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem;}
+  /* 게시판형 목록 */
+  .board{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface);margin-top:1.5rem;}
+  .board-head{display:flex;align-items:center;gap:1rem;padding:.7rem 1.2rem;background:rgba(255,255,255,.03);
+    font-family:var(--mono);font-size:.7rem;color:var(--muted);border-bottom:1px solid var(--border);
+    text-transform:uppercase;letter-spacing:.06em;}
+  .board-row{display:flex;align-items:center;gap:1rem;padding:.85rem 1.2rem;border-bottom:1px solid var(--border);
+    text-decoration:none;transition:background .15s;}
+  .board-row:last-child{border-bottom:none;}
+  .board-row:hover{background:rgba(255,255,255,.035);}
+  .board-row:hover .board-title{color:var(--accent);}
+  .board-num{font-family:var(--mono);font-size:.78rem;color:var(--muted);min-width:2.4rem;flex:none;}
+  .board-title{flex:1;min-width:0;color:var(--text);font-weight:600;font-size:.95rem;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .15s;}
+  .board-title .tag-inline{font-family:var(--mono);font-size:.72rem;color:var(--accent);margin-right:.5rem;font-weight:600;}
+  .board-meta{display:flex;gap:1rem;font-family:var(--mono);font-size:.74rem;color:var(--muted);flex:none;}
+  .board-views{white-space:nowrap;}
+  .board-views::before{content:"조회 ";opacity:.7;}
+  @media(max-width:640px){
+    .board-head{display:none;}
+    .board-row{flex-wrap:wrap;padding:.8rem 1rem;}
+    .board-num{display:none;}
+    .board-title{white-space:normal;width:100%;}
+    .board-meta{width:100%;justify-content:flex-start;margin-top:.35rem;}
+  }
+  .tag-chip{font-family:var(--mono);font-size:.72rem;color:var(--muted);border:1px solid var(--border);
+    border-radius:100px;padding:.2rem .7rem;transition:color .2s,border-color .2s;}
+  .tag-chip:hover{color:var(--accent);border-color:var(--accent);}
+  .pagination{display:flex;gap:1rem;margin-top:2.5rem;font-family:var(--mono);font-size:.85rem;}
+  .empty{color:var(--muted);padding:3rem 0;text-align:center;}
+  article{max-width:1020px;margin:0 auto;}
+  article img{max-width:100%;border-radius:var(--radius);margin:1.5rem 0;}
+  article h2{font-family:var(--font);font-size:1.4rem;margin:2rem 0 1rem;scroll-margin-top:5rem;}
+  article h3{font-family:var(--font);font-size:1.15rem;margin:1.6rem 0 .8rem;scroll-margin-top:5rem;}
+  article p{margin-bottom:1.1rem;color:var(--text);}
+  article a{border-bottom:1px solid var(--accent);transition:color .2s,border-color .2s;}
+  article a:hover{color:var(--accent2);border-color:var(--accent2);}
+  article code{font-family:var(--mono);background:rgba(242,237,228,.07);padding:.15em .45em;border-radius:5px;font-size:.88em;color:var(--accent2);}
+  article pre{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;
+    overflow-x:auto;margin:1.5rem 0;position:relative;}
+  article pre code{background:none;padding:0;color:var(--text);}
+  .code-block-wrapper{position:relative;margin:1.5rem 0;}
+  .code-block-wrapper pre{margin:0;}
+  .code-copy-btn{position:absolute;top:.7rem;right:.7rem;font-family:var(--mono);font-size:.72rem;padding:.35rem .75rem;
+    background:rgba(255,255,255,.08);color:var(--muted);border:1px solid var(--border);border-radius:6px;cursor:pointer;
+    backdrop-filter:blur(8px);transition:all .2s;}
+  .code-copy-btn:hover{background:var(--accent);color:#17110a;border-color:var(--accent);}
+  article ul,article ol{margin:0 0 1.1rem 1.4rem;color:var(--text);}
+  article li{margin-bottom:.4rem;}
+  .table-wrapper{overflow-x:auto;margin:1.5rem 0;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);}
+  article table{width:100%;border-collapse:collapse;margin:0;font-size:.92rem;}
+  article th,article td{border-bottom:1px solid var(--border);padding:.75rem 1rem;text-align:left;}
+  article th{background:rgba(255,255,255,.03);color:var(--accent2);font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.04em;}
+  article tr:last-child td{border-bottom:none;}
+  article tr:nth-child(even){background:rgba(255,255,255,.015);}
+  article blockquote{margin:1.5rem 0;padding:.8rem 1.4rem;border-left:3px solid var(--accent);background:rgba(255,107,53,.04);
+    border-radius:0 var(--radius) var(--radius) 0;color:var(--text);}
+  .cover{width:100%;border-radius:var(--radius);margin-bottom:2rem;border:1px solid var(--border);}
+  
+  /* TOC Box */
+  .toc-box{background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--radius);padding:1.2rem 1.5rem;margin:1.8rem 0 2.5rem;}
+  .toc-title{font-family:var(--mono);font-size:.82rem;letter-spacing:.1em;color:var(--accent);text-transform:uppercase;margin-bottom:.8rem;font-weight:600;}
+  .toc-list{list-style:none;margin:0;padding:0;}
+  .toc-list li{margin-bottom:.4rem;font-size:.9rem;}
+  .toc-list li.toc-h3{padding-left:1.2rem;font-size:.85rem;}
+  .toc-list a{color:var(--muted);border-bottom:none;transition:color .2s;}
+  .toc-list a:hover{color:var(--text);}
+
+  /* CTA Card */
+  .cta-card{margin:3.5rem 0 2rem;padding:2rem;background:linear-gradient(135deg,rgba(22,19,15,.9),rgba(255,107,53,.08));
+    border:1px solid var(--border-strong);border-radius:var(--radius);text-align:center;}
+  .cta-card h3{font-family:var(--font);font-size:1.3rem;margin-bottom:.6rem;color:var(--text);}
+  .cta-card p{color:var(--muted);font-size:.92rem;margin-bottom:1.4rem;}
+  .cta-btn{display:inline-block;font-family:var(--mono);font-size:.85rem;font-weight:600;color:#17110a;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));padding:.7rem 1.4rem;border-radius:8px;transition:transform .2s,box-shadow .2s;}
+  .cta-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(255,107,53,.3);color:#17110a;border-bottom:none;}
+
+  .share-row{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem;margin:2.5rem 0;padding:1.2rem;border:1px solid var(--border);
+    border-radius:var(--radius);background:var(--surface);}
+  .share-label{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-right:.25rem;text-transform:uppercase;letter-spacing:.05em;}
+  .copy-btn,.share-x-btn,.share-kakao-btn,.share-linkedin-btn,.native-share-btn{font-family:var(--mono);font-size:.8rem;color:#17110a;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;border-radius:8px;padding:.55rem 1rem;cursor:pointer;
+    font-weight:600;display:inline-flex;align-items:center;gap:.35rem;text-decoration:none;transition:transform .15s,opacity .15s;}
+  .copy-btn:hover,.share-x-btn:hover,.share-kakao-btn:hover,.share-linkedin-btn:hover,.native-share-btn:hover{transform:translateY(-1px);opacity:.95;}
+  .share-x-btn{background:rgba(255,255,255,.1);color:var(--text);border:1px solid var(--border);}
+  .share-kakao-btn{background:#FEE500;color:#191919;}
+  .share-linkedin-btn{background:#0A66C2;color:#ffffff;}
+  .native-share-btn{background:rgba(255,255,255,.08);color:var(--text);border:1px solid var(--border);}
+  .copy-url{display:none;}
+  .dh-toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(100px);background:rgba(23,17,10,.95);
+    color:var(--accent2);border:1px solid var(--accent);padding:.75rem 1.5rem;border-radius:100px;font-family:var(--mono);
+    font-size:.85rem;box-shadow:0 12px 35px rgba(0,0,0,.6);z-index:9999;opacity:0;transition:all .3s ease;pointer-events:none;}
+  .dh-toast.show{transform:translateX(-50%) translateY(0);opacity:1;}
+
+  /* Related Technical Articles Section */
+  .related-section{margin:3.5rem 0 2rem;padding-top:2.5rem;border-top:1px solid var(--border);}
+  .related-title{font-family:var(--font);font-size:1.25rem;font-weight:700;margin-bottom:1.25rem;color:var(--text);}
+  .related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;}
+  .related-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:1.4rem;text-decoration:none;transition:transform .2s,border-color .2s;}
+  .related-card:hover{transform:translateY(-3px);border-color:var(--accent);}
+  .related-badge{display:inline-block;font-family:var(--mono);font-size:.7rem;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;}
+  .related-card h4{font-family:var(--font);font-size:1rem;font-weight:600;color:var(--text);line-height:1.45;margin-bottom:.4rem;}
+  .related-card p{font-size:.82rem;color:var(--muted);line-height:1.5;}
+
+  footer{padding:2.5rem 5vw 3rem;border-top:1px solid var(--border);text-align:center;font-family:var(--mono);
+    font-size:.8rem;color:var(--muted);}
+  footer .footer-nav,footer .footer-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:.45rem 1.1rem;margin-bottom:1rem;}
+  footer .footer-nav a{color:var(--text);}
+  footer .footer-meta a{color:var(--muted);font-size:.76rem;}
+  footer .footer-nav a:hover,footer .footer-meta a:hover{color:var(--accent);}
+  footer .footer-copy{opacity:.85;}
+</style>
+  <style>
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;margin-top:2rem;}
+  .cat-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:1.6rem;transition:transform .25s,border-color .25s;text-decoration:none;}
+  .cat-card:hover{transform:translateY(-4px);border-color:var(--border-strong);}
+  .cat-card h3{font-size:1.15rem;margin-bottom:.5rem;color:var(--text);}
+  .cat-card p{font-size:.86rem;color:var(--muted);margin-bottom:1rem;}
+  .cat-count{font-family:var(--mono);font-size:.75rem;color:var(--accent);}
+  .breadcrumb{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-bottom:1rem;}
+  .breadcrumb a{color:var(--muted);}
+  .breadcrumb a:hover{color:var(--accent);}
+  .lesson-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border);}
+  .lesson-nav a{font-size:.85rem;color:var(--muted);max-width:45%;}
+  .lesson-nav a:hover{color:var(--accent);}
+  .lesson-nav .dir{display:block;font-family:var(--mono);font-size:.7rem;color:var(--faint,var(--muted));margin-bottom:.2rem;}
+  .search-box{display:flex;gap:.5rem;margin:1.5rem 0;align-items:center;}
+  .search-box input{flex:1;max-width:300px;font-family:inherit;font-size:.9rem;padding:.5rem .8rem;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:var(--radius);}
+  .search-box button{font-family:inherit;font-size:.9rem;padding:.5rem 1rem;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:var(--radius);cursor:pointer;}
+  .search-box button:hover{background:rgba(79,209,197,.1);}
+</style></head>
 <body>
-
   <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3JSFH8T"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-
-  <!-- ─── Navigation ─── -->
-  <nav class="island" id="navbar">
-    <div class="brand-wrap">
-      <a href="/" class="wordmark">DAV<span>HAVE</span></a>
-      <span class="brand-tag">0ms EDGE · LAB</span>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3JSFH8T" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav>
+  <a class="logo" href="/">DAV<span>HAVE</span></a>
+  <ul class="nav-quick-links">
+    <li><a href="/projects" class="pjt-link">Projects ↗</a></li>
+    <li><a href="/education">Education</a></li>
+    <li><a href="/blog">Community</a></li>
+    <li><a href="/services">Services</a></li>
+    <li><a href="/stack">Stack</a></li>
+  </ul>
+  <a class="back" href="/education">전체 커리큘럼</a>
+</nav>
+  <div class="wrap">
+    
+    <div style="margin: 1.5rem 0 2rem;">
+      <span class="eyebrow" style="color:#4FD1C5; font-family:var(--mono); font-size:0.85rem; font-weight:700;">// DAVHAVE EDUCATION PLATFORM</span>
+      <h1 style="font-size:2.5rem; line-height:1.2; margin:0.5rem 0 1rem; letter-spacing:-0.03em; font-weight:900;">
+        실전 소프트웨어 공학 &amp; AI 프로그래밍 아카데미
+      </h1>
+      <p class="desc" style="font-size:1.05rem; line-height:1.65; max-width:820px; margin-bottom:1.4rem; color:var(--muted);">
+        현업 실무에서 바로 활용할 수 있는 AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 <strong>12대 개발 도메인 전문 커리큘럼</strong>과 <strong>350여 개 실전 레슨</strong>을 체계적으로 제공합니다.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-bottom:2rem;">
+        <span style="display:inline-flex; align-items:center; gap:0.4rem; padding:0.35rem 0.8rem; border-radius:9999px; background:rgba(79, 209, 197, 0.12); color:#4FD1C5; border:1px solid rgba(79, 209, 197, 0.3); font-size:0.82rem; font-weight:700;">● 12개 전문 커리큘럼</span>
+        <span style="display:inline-flex; align-items:center; gap:0.4rem; padding:0.35rem 0.8rem; border-radius:9999px; background:rgba(255, 107, 53, 0.12); color:#FF6B35; border:1px solid rgba(255, 107, 53, 0.3); font-size:0.82rem; font-weight:700;">● 총 354개 실무 레슨</span>
+        <span style="display:inline-flex; align-items:center; gap:0.4rem; padding:0.35rem 0.8rem; border-radius:9999px; background:rgba(56, 189, 248, 0.12); color:#38BDF8; border:1px solid rgba(56, 189, 248, 0.3); font-size:0.82rem; font-weight:700;">● AI 에이전트 &amp; 프롬프트 실무</span>
+        <span style="display:inline-flex; align-items:center; gap:0.4rem; padding:0.35rem 0.8rem; border-radius:9999px; background:rgba(168, 85, 247, 0.12); color:#A855F7; border:1px solid rgba(168, 85, 247, 0.3); font-size:0.82rem; font-weight:700;">● 0ms 엣지 초고속 로딩</span>
+      </div>
+      <div class="search-box" style="margin: 1.2rem 0 1.8rem; max-width:600px;">
+        <input type="text" id="edu-filter-input" placeholder="학습하고 싶은 언어, 기술 또는 과목 검색 (예: AI, 파이썬, C언어, 알고리즘, DB...)" oninput="filterEduCards(this.value)" style="max-width:none;" />
+      </div>
     </div>
-    <ul class="nav-links">
-      <li><a href="#hero">스튜디오</a></li>
-      <li><a href="#platforms">플랫폼 &amp; 엔진</a></li>
-      <li><a href="#lab">연구소 백서</a></li>
-      <li><a href="#architecture">아키텍처</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="/projects" class="hub-link">Projects ↗</a></li>
-      <li><a href="/education">Education</a></li>
-      <li><a href="/macos" class="hub-link" style="color:#38bdf8;" title="macOS 27 Liquid Glass Pilot"> macOS</a></li>
-    </ul>
-    <div class="nav-actions">
-      <a href="#contact" class="nav-cta">프로젝트 의뢰</a>
-      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
-  </nav>
+  
 
-  <!-- Mobile Overlay Menu -->
-  <div class="menu-overlay" id="menuOverlay">
-    <ul>
-      <li><a href="#hero">스튜디오 (Studio)</a></li>
-      <li><a href="#platforms">산업 플랫폼 &amp; 엔진</a></li>
-      <li><a href="#lab">연구소 백서 (White Paper)</a></li>
-      <li><a href="#architecture">기술 아키텍처</a></li>
-      <li><a href="#faq">자주 묻는 질문</a></li>
-      <li><a href="/macos" style="color:#38bdf8;"> macOS 파일럿 데스크톱</a></li>
-      <li><a href="/projects" style="color:var(--accent);">Projects 허브 ↗</a></li>
-      <li><a href="/education">무료 교육 허브</a></li>
-      <li><a href="/blog">Community 블로그</a></li>
-      <li><a href="#contact" style="color:var(--accent2);">프로젝트 의뢰</a></li>
-    </ul>
+    <div style="margin: 2rem 0 1.5rem; background:rgba(255,255,255,0.02); border:1px solid var(--border); border-radius:var(--radius); padding:1.5rem 1.8rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+        <h2 style="font-size:1.15rem; color:var(--text); font-family:var(--mono);">⚡ AI 집중 탐구 디렉토리 (Claude · Codex · Gemini)</h2>
+        <a href="/education/ai" style="font-size:0.84rem; color:var(--accent); font-weight:700;">AI 전체 레슨 탐색 →</a>
+      </div>
+      <div class="cat-grid" style="margin-top:0; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+        
+      <a class="cat-card" href="/education/ai/claude" style="border-color:rgba(79,209,197,0.3); background:rgba(79,209,197,0.04);">
+        <div style="font-size:1.6rem; margin-bottom:.4rem;">⚡</div>
+        <h3 style="font-size:1.1rem; margin-bottom:.3rem; color:var(--text);">Claude 사용법</h3>
+        <p style="font-size:.84rem; margin-bottom:.8rem; color:var(--muted);">Anthropic Claude 3.5 API, Claude Code CLI, 프롬프트 엔지니어링, 에이전트 구축 가이드</p>
+        <div class="cat-count" style="color:#4FD1C5;">AI 레슨 바로가기 →</div>
+      </a>
+    
+      <a class="cat-card" href="/education/ai/codex" style="border-color:rgba(79,209,197,0.3); background:rgba(79,209,197,0.04);">
+        <div style="font-size:1.6rem; margin-bottom:.4rem;">🧠</div>
+        <h3 style="font-size:1.1rem; margin-bottom:.3rem; color:var(--text);">Codex &amp; OpenAI</h3>
+        <p style="font-size:.84rem; margin-bottom:.8rem; color:var(--muted);">OpenAI Codex, ChatGPT API, 데이터 파싱, AI 임베딩 &amp; RAG 파이프라인</p>
+        <div class="cat-count" style="color:#4FD1C5;">AI 레슨 바로가기 →</div>
+      </a>
+    
+      <a class="cat-card" href="/education/ai/gemini" style="border-color:rgba(79,209,197,0.3); background:rgba(79,209,197,0.04);">
+        <div style="font-size:1.6rem; margin-bottom:.4rem;">💎</div>
+        <h3 style="font-size:1.1rem; margin-bottom:.3rem; color:var(--text);">Gemini &amp; Google AI</h3>
+        <p style="font-size:.84rem; margin-bottom:.8rem; color:var(--muted);">Google Gemini 1.5 Pro/Flash API, Google AI Studio, 200만 토큰 멀티모달 가이드</p>
+        <div class="cat-count" style="color:#4FD1C5;">AI 레슨 바로가기 →</div>
+      </a>
+    
+      </div>
+    </div>
+
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-top:2.5rem; margin-bottom:0.5rem;">
+      <div>
+        <span style="font-family:var(--mono); font-size:0.75rem; color:var(--accent); text-transform:uppercase; letter-spacing:0.05em;">// ALL CURRICULUMS</span>
+        <h2 style="font-size:1.45rem; font-weight:800; margin-top:0.2rem;">12대 정규 교육 커리큘럼</h2>
+      </div>
+      <span id="edu-card-count" style="font-family:var(--mono); font-size:0.82rem; color:var(--muted);">총 12개 카테고리</span>
+    </div>
+    <div class="cat-grid" id="edu-cards-grid">
+      <a class="cat-card edu-item-card" href="/education/ai" data-title="AI" data-desc="프롬프트 엔지니어링, LLM 연동, 에이전트 개발">
+        <h3>AI</h3>
+        <p>프롬프트 엔지니어링, LLM 연동, 에이전트 개발</p>
+        <span class="cat-count">68개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/python" data-title="Python" data-desc="문법부터 실전 프로젝트까지">
+        <h3>Python</h3>
+        <p>문법부터 실전 프로젝트까지</p>
+        <span class="cat-count">42개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/java" data-title="Java" data-desc="문법, 객체지향, 실무 패턴">
+        <h3>Java</h3>
+        <p>문법, 객체지향, 실무 패턴</p>
+        <span class="cat-count">25개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/mobile" data-title="모바일 개발" data-desc="Flutter · React Native · Swift · Kotlin">
+        <h3>모바일 개발</h3>
+        <p>Flutter · React Native · Swift · Kotlin</p>
+        <span class="cat-count">18개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/software-engineering" data-title="소프트웨어 공학" data-desc="요구사항 분석부터 설계·테스트·프로젝트 관리까지, SE 핵심 이론">
+        <h3>소프트웨어 공학</h3>
+        <p>요구사항 분석부터 설계·테스트·프로젝트 관리까지, SE 핵심 이론</p>
+        <span class="cat-count">35개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/algorithm" data-title="알고리즘" data-desc="자료구조 기초부터 정렬·탐색·DP·탐욕법·백트래킹까지, 핵심 알고리즘 및 문제 해결 기법">
+        <h3>알고리즘</h3>
+        <p>자료구조 기초부터 정렬·탐색·DP·탐욕법·백트래킹까지, 핵심 알고리즘 및 문제 해결 기법</p>
+        <span class="cat-count">28개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/data-structure" data-title="자료구조" data-desc="선형 자료구조(리스트·스택·큐)부터 트리의 균형(AVL)·해시 테이블·그래프 알고리즘까지, 파이썬 기반 핵심 자료구조의 이론과 실전 코드">
+        <h3>자료구조</h3>
+        <p>선형 자료구조(리스트·스택·큐)부터 트리의 균형(AVL)·해시 테이블·그래프 알고리즘까지, 파이썬 기반 핵심 자료구조의 이론과 실전 코드</p>
+        <span class="cat-count">30개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/c-basics" data-title="C 언어 기초" data-desc="프로그래밍 입문부터 변수·연산자·제어문·함수·포인터·구조체·파일 입출력·동적 메모리 할당까지, 초보자 눈높이에 맞춘 완벽 C 프로그래밍 가이드">
+        <h3>C 언어 기초</h3>
+        <p>프로그래밍 입문부터 변수·연산자·제어문·함수·포인터·구조체·파일 입출력·동적 메모리 할당까지, 초보자 눈높이에 맞춘 완벽 C 프로그래밍 가이드</p>
+        <span class="cat-count">25개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/html5-web" data-title="HTML5 웹 프로그래밍" data-desc="웹의 기초부터 HTML5 시맨틱 태그·CSS3 스타일링·자바스크립트 DOM 제어·반응형 웹·HTML5 API까지, 웹 개발 입문자를 위한 실전 가이드">
+        <h3>HTML5 웹 프로그래밍</h3>
+        <p>웹의 기초부터 HTML5 시맨틱 태그·CSS3 스타일링·자바스크립트 DOM 제어·반응형 웹·HTML5 API까지, 웹 개발 입문자를 위한 실전 가이드</p>
+        <span class="cat-count">22개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/arduino" data-title="아두이노" data-desc="마이크로컨트롤러 입문부터 전기전자 기본, 센서·모터 제어, 시리얼/무선 통신, 인터럽트 및 실전 프로젝트까지 아두이노 임베디드 완벽 가이드">
+        <h3>아두이노</h3>
+        <p>마이크로컨트롤러 입문부터 전기전자 기본, 센서·모터 제어, 시리얼/무선 통신, 인터럽트 및 실전 프로젝트까지 아두이노 임베디드 완벽 가이드</p>
+        <span class="cat-count">20개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/database" data-title="데이터베이스" data-desc="관계형 모델, SQL 쿼리, ERD 설계, 정규화, 인덱스 아키텍처 및 트랜잭션/동시성 제어">
+        <h3>데이터베이스</h3>
+        <p>관계형 모델, SQL 쿼리, ERD 설계, 정규화, 인덱스 아키텍처 및 트랜잭션/동시성 제어</p>
+        <span class="cat-count">26개 레슨 수록 →</span>
+      </a>
+      <a class="cat-card edu-item-card" href="/education/marketing" data-title="디지털 마케팅" data-desc="검색엔진 최적화(SEO), 콘텐츠 마케팅, AI 프롬프트 마케팅, 퍼포먼스 광고 및 데이터 분석 실전 가이드">
+        <h3>디지털 마케팅</h3>
+        <p>검색엔진 최적화(SEO), 콘텐츠 마케팅, AI 프롬프트 마케팅, 퍼포먼스 광고 및 데이터 분석 실전 가이드</p>
+        <span class="cat-count">15개 레슨 수록 →</span>
+      </a></div>
+
+    <div class="inquiry-section" style="margin: 3.5rem 0 2rem; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem 2.2rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem;">
+        <div>
+          <span style="font-family:var(--mono); font-size:0.75rem; color:#4FD1C5; text-transform:uppercase; letter-spacing:0.05em;">// CONTACT &amp; INQUIRY</span>
+          <h2 style="font-size:1.5rem; font-weight:800; margin-top:0.3rem; color:var(--text);">프로젝트 개발 및 교육 문의</h2>
+        </div>
+        <p style="font-size:0.88rem; color:var(--muted); margin:0;">수신된 메일은 전담 엔지니어에게 실시간 전달되어 신속히 검토 및 회신드립니다.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.2rem;">
+        <!-- 개발 문의 -->
+        <a href="mailto:dev@davhave.com" style="display:block; text-decoration:none; padding:1.25rem 1.4rem; background:rgba(79, 209, 197, 0.06); border:1px solid rgba(79, 209, 197, 0.25); border-radius:10px; transition:all 0.2s;">
+          <div style="font-size:1.5rem; margin-bottom:0.4rem;">💻</div>
+          <div style="font-size:1.05rem; font-weight:800; color:var(--text); margin-bottom:0.25rem;">소프트웨어 &amp; AI 개발 문의</div>
+          <p style="font-size:0.82rem; color:var(--muted); margin-bottom:0.75rem; line-height:1.45;">웹·모바일 플랫폼 구축, 엣지 인프라, B2B 엔지니어링 계산기, AI 에이전트 외주 개발 및 협업</p>
+          <div style="font-family:var(--mono); font-size:0.95rem; font-weight:700; color:#4FD1C5;">dev@davhave.com →</div>
+        </a>
+        <!-- 교육 문의 -->
+        <a href="mailto:edu@davhave.com" style="display:block; text-decoration:none; padding:1.25rem 1.4rem; background:rgba(255, 107, 53, 0.06); border:1px solid rgba(255, 107, 53, 0.25); border-radius:10px; transition:all 0.2s;">
+          <div style="font-size:1.5rem; margin-bottom:0.4rem;">🎓</div>
+          <div style="font-size:1.05rem; font-weight:800; color:var(--text); margin-bottom:0.25rem;">기업·대학·개인 코딩 교육 문의</div>
+          <p style="font-size:0.82rem; color:var(--muted); margin-bottom:0.75rem; line-height:1.45;">AI 프롬프트 실무, Python, Java, C언어, CS 전산 이론, 맞춤형 사내 임직원 부트캠프 출강</p>
+          <div style="font-family:var(--mono); font-size:0.95rem; font-weight:700; color:#FF6B35;">edu@davhave.com →</div>
+        </a>
+        <!-- 일반 / 제휴 문의 -->
+        <a href="mailto:contact@davhave.com" style="display:block; text-decoration:none; padding:1.25rem 1.4rem; background:rgba(56, 189, 248, 0.06); border:1px solid rgba(56, 189, 248, 0.25); border-radius:10px; transition:all 0.2s;">
+          <div style="font-size:1.5rem; margin-bottom:0.4rem;">📬</div>
+          <div style="font-size:1.05rem; font-weight:800; color:var(--text); margin-bottom:0.25rem;">일반 문의 &amp; 비즈니스 제휴</div>
+          <p style="font-size:0.82rem; color:var(--muted); margin-bottom:0.75rem; line-height:1.45;">DAVHAVE 플랫폼 서비스 이용, 파트너십 제안, 기고 및 기타 일반 문의</p>
+          <div style="font-family:var(--mono); font-size:0.95rem; font-weight:700; color:#38BDF8;">contact@davhave.com →</div>
+        </a>
+      </div>
+    </div>
   </div>
-
-  <main>
-    <!-- ─── Stage 1: Hero Section ─── -->
-    <section id="hero" class="wrap">
-      <div class="hero-layout">
-        <div class="hero-content">
-          <div class="hero-meta-bar">DAVHAVE PRECISION ARCHITECTURE · OSCAR LEE</div>
-          <h1 class="display-title">High-Performance Edge Systems &amp; Industrial Computing.</h1>
-          <p class="hero-sub">
-            Cloudflare Workers 기반 0ms 글로벌 엣지 인프라부터 Dow Chemical 기준 실리콘 구조계산 엔진 및 ASTM D638 고분자 물성 시편 가공까지 — 타협 없는 공학적 엄밀함으로 미션 크리티컬 디지털 프로덕트를 완성합니다.
-          </p>
-          <div class="hero-actions">
-            <a href="#platforms" class="btn btn-primary">
-              <span>산업 플랫폼 &amp; 시편관 탐색</span>
-              <span>↓</span>
-            </a>
-            <a href="#contact" class="btn btn-secondary">
-              <span>프로젝트 아키텍처 의뢰</span>
-              <span>→</span>
-            </a>
-            <a href="/projects" class="btn btn-ghost">
-              <span>Projects 허브 ↗</span>
-            </a>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-            <span class="tech-badge active">● Cloudflare Edge</span>
-            <span class="tech-badge">Dow Chemical 6 Engines</span>
-            <span class="tech-badge">ASTM D638 / C1401</span>
-            <span class="tech-badge amber">On-Device Privacy</span>
-          </div>
-        </div>
-
-        <!-- ─── Hero Precision Console (Interactive Telemetry & Real Calculator) ─── -->
-        <div class="console-box">
-          <div class="console-header">
-            <div class="console-tabs">
-              <button class="console-tab active" id="tabTelemetryBtn" type="button">엣지 텔레메트리</button>
-              <button class="console-tab" id="tabCalcBtn" type="button">풍하중 바이트 연산기</button>
-            </div>
-            <div class="console-status">
-              <span>●</span> LIVE EDGE ACTIVE
-            </div>
-          </div>
-
-          <!-- Panel 1: Edge Telemetry -->
-          <div class="console-panel active" id="panelTelemetry">
-            <div class="telemetry-grid">
-              <div class="telem-card">
-                <span class="telem-label">COLD START LATENCY</span>
-                <div class="telem-val">0.0<span>ms</span></div>
-              </div>
-              <div class="telem-card">
-                <span class="telem-label">EDGE POP NODES</span>
-                <div class="telem-val">330<span>+ LOCS</span></div>
-              </div>
-              <div class="telem-card">
-                <span class="telem-label">ENGINEERING ENGINES</span>
-                <div class="telem-val">6<span>ALGORITHMS</span></div>
-              </div>
-              <div class="telem-card">
-                <span class="telem-label">MATERIAL MATRIX DB</span>
-                <div class="telem-val">52<span>SPECS</span></div>
-              </div>
-            </div>
-            <div class="stream-feed">
-              <div><span class="tag-ok">[EDGE 0ms]</span> V8 Isolate initialized in 0.38ms (ICN PoP)</div>
-              <div><span class="tag-sys">[ENGINE]</span> Dow Chemical 6 structural calculation engines verified</div>
-              <div><span class="tag-sys">[STANDARDS]</span> ASTM D638 Type I~V specimen matrix active</div>
-              <div><span class="tag-sec">[SECURITY]</span> Zero personal trackers · On-device execution</div>
-            </div>
-          </div>
-
-          <!-- Panel 2: Live ASTM C1401 Wind Load Byte Calculator -->
-          <div class="console-panel" id="panelCalc">
-            <div class="calc-interactive">
-              <div class="calc-row">
-                <div class="calc-field">
-                  <label for="calcWp">풍하중 (Wind Load Wp)</label>
-                  <div class="calc-input-wrap">
-                    <input type="number" id="calcWp" value="1.5" step="0.1" min="0.5" max="10.0" />
-                    <span>kPa</span>
-                  </div>
-                </div>
-                <div class="calc-field">
-                  <label for="calcSpan">유리 단변 길이 (A)</label>
-                  <div class="calc-input-wrap">
-                    <input type="number" id="calcSpan" value="1200" step="50" min="200" max="5000" />
-                    <span>mm</span>
-                  </div>
-                </div>
-              </div>
-              <div class="calc-result-box">
-                <div>
-                  <div class="label">필요 최소 구조 바이트 (ASTM C1401 계산치)</div>
-                  <div style="font-family:var(--font-mono); font-size:0.82rem; color:var(--muted); margin-top:0.2rem;">
-                    B = (Wp × A) / (2 × 0.14) × 10^-3
-                  </div>
-                </div>
-                <div class="value" id="calcBiteResult">6.43 mm</div>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:center;">
-                <span class="tech-badge active" id="calcStatusBadge">✓ 규격 통과 (최소 6.0mm 충족)</span>
-                <a href="/projects/kct#calculators" class="calc-cta">KCT 6대 공학 계산기 실행 ↗</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Stat Banner Strip -->
-      <div class="stat-banner">
-        <div class="stat-col">
-          <div class="stat-metric">0.0<span>ms</span></div>
-          <div class="stat-title">Cold Start Latency</div>
-          <div class="stat-sub">Cloudflare Workers 엣지 아키텍처</div>
-        </div>
-        <div class="stat-col">
-          <div class="stat-metric">6<span>대</span></div>
-          <div class="stat-title">Dow Engineering Engines</div>
-          <div class="stat-sub">풍하중·글루라인·자중·열팽창 연산</div>
-        </div>
-        <div class="stat-col">
-          <div class="stat-metric">52<span>개</span></div>
-          <div class="stat-title">Industrial Chemical DB</div>
-          <div class="stat-sub">17대 산업군 고기능성 실리콘 물성</div>
-        </div>
-        <div class="stat-col">
-          <div class="stat-metric">ASTM<span>규격</span></div>
-          <div class="stat-title">D638 / C1401 물성 시편</div>
-          <div class="stat-sub">FDM 3D 가공 &amp; DIC 광학 변형률 분석</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── Stage 2: Industrial Flagship Platforms ─── -->
-    <section id="platforms" class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">산업 도메인 플래그십 플랫폼</h2>
-        <p class="section-desc">
-          단순한 화면 코딩을 넘어, 실제 건축·엔지니어링 현장의 구조역학 수식과 규격을 소프트웨어로 구현하여 비즈니스 가치를 전달합니다.
-        </p>
-      </div>
-
-      <div class="platform-cards">
-        <!-- Platform Card 1: KCT Silicone Hub -->
-        <article class="platform-card featured">
-          <div>
-            <div class="p-head">
-              <div class="p-icon">
-                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-              </div>
-              <span class="tech-badge active">Production Live · 0ms Edge</span>
-            </div>
-            <h3 class="card-title">한국건설트레이딩 (KCT) B2B 실리콘 플랫폼</h3>
-            <p class="p-desc">
-              Dow Chemical 기준 6대 실리콘 공학 계산기, 17대 산업군 52종 화학 물성 DB 및 실시간 색상칩 시편 비교기를 갖춘 산업 엔지니어링 플랫폼.
-            </p>
-            <ul class="p-list">
-              <li>풍하중 구조 바이트(B), 자중지지 접착 연장(L), 글루라인(Gt) 연산</li>
-              <li>ASTM C1472 기반 커튼월 조인트 열팽창 변위 정밀 산출</li>
-              <li>TDS / MSDS 기술 성적서 및 시험 규격 원터치 열람 파이프라인</li>
-            </ul>
-          </div>
-          <div class="p-footer">
-            <div class="tech-badge">Edge SSR · Cloudflare</div>
-            <div class="p-link-group">
-              <a href="/portfolio/kconstrade" class="p-link" style="color:var(--muted);">사례 분석</a>
-              <a href="/projects/kct" class="p-link">플랫폼 입장 <span>→</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Platform Card 2: ASTM Specimens Center -->
-        <article class="platform-card">
-          <div>
-            <div class="p-head">
-              <div class="p-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-              </div>
-              <span class="tech-badge">Live Lab Hub</span>
-            </div>
-            <h3 class="card-title">ASTM D638 / ASTM C1401 공학 시편제작 센터</h3>
-            <p class="p-desc">
-              고분자 및 실리콘 인장 시험을 위한 ASTM Type I~V 규격 시편의 정밀 FDM 3D 가공과 광학 변형률(DIC) 분석을 지원하는 물리 엔지니어링 허브.
-            </p>
-            <ul class="p-list">
-              <li>ASTM D638 Type I~V 표준 규격 100% 충족 3D 적층 최적화</li>
-              <li>표점거리 신율계(E83 Class B-2) 및 DIC 광학 변형률 측정 표준 준수</li>
-              <li>인장 시편 수량별 소요시간 및 실시간 견적 산출 엔진 탑재</li>
-            </ul>
-          </div>
-          <div class="p-footer">
-            <div class="tech-badge">Additive Manufacturing</div>
-            <div class="p-link-group">
-              <a href="/projects/kct/specimens" class="p-link">시편 센터 입장 <span>→</span></a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Curated Mobile & On-Device Systems -->
-      <div class="apps-strip">
-        <div class="app-item">
-          <h3>RetroBoy <span class="tech-badge amber">On-Device Privacy</span></h3>
-          <p>도시명 스탬프 및 GPS EXIF 메타데이터를 온디바이스에서만 안전하게 처리하는 모바일 카메라 앱. Google Play Data Safety 완비.</p>
-          <a href="/privacy/retroboy">Data Safety 및 개인정보방침 ↗</a>
-        </div>
-        <div class="app-item">
-          <h3>일공삼택스 (TAX103) <span class="tech-badge">Client Platform</span></h3>
-          <p>권지현 세무사 플랫폼. 개인·법인 절세 정보 큐레이션 및 카카오톡 1-Click 실시간 상담 시스템 탑재.</p>
-          <a href="https://tax103.com" target="_blank" rel="noopener">사이트 방문 (tax103.com) ↗</a>
-        </div>
-        <div class="app-item">
-          <h3>Daily Positive <span class="tech-badge">Mobile App</span></h3>
-          <p>매일 긍정적인 메시지와 멘탈 루틴을 제공하는 Flutter 기반 모바일 웰빙 서비스.</p>
-          <a href="/portfolio/daily-positive">프로덕트 분석 ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── Stage 3: The Research Lab White Paper (DESIGN.md Dual-Domain Standard) ─── -->
-    <section id="lab" class="wrap">
-      <div class="lab-showcase-wrap">
-        <h2 class="lab-title">Dow Chemical 실리콘 공학 엔진 &amp; ASTM D638/C1401 물성 시편관</h2>
-        <p class="lab-desc">
-          DAVHAVE는 모바일·웹 소프트웨어 아키텍처를 넘어, <strong>실제 건축·산업 현장의 풍하중 구조계산 및 물리적 고분자 인장 시편 3D 정밀 가공</strong>을 아우르는 고난도 엔지니어링 솔루션을 직접 구축·운영합니다. 학술 3선 표 표준과 <strong>100% 잉크 블랙(#000000)</strong> 시인성으로 기술적 엄밀함을 보장합니다.
-        </p>
-
-        <!-- IEEE 3-Line Table -->
-        <div class="lab-table-container">
-          <table class="lab-table">
-            <thead>
-              <tr>
-                <th>공학 도메인</th>
-                <th>적용 표준 및 규격</th>
-                <th>주요 연산 엔진 및 물리 계측</th>
-                <th>정량 검증 지표</th>
-                <th>상태</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>구조 글레이징</strong></td>
-                <td>ASTM C1401 / ASTM C1135</td>
-                <td>풍하중 구조 바이트(B), 자중지지 접착 연장(L), 글루라인(Gt)</td>
-                <td class="lab-num">안전율 2.5x / 0.14 MPa 설계응력</td>
-                <td><span class="lab-badge">가동 중</span></td>
-              </tr>
-              <tr>
-                <td><strong>고분자 인장 시편</strong></td>
-                <td>ASTM D638 (Type I~V)</td>
-                <td>FDM 3D 적층 최적화, 표점거리 신율계(E83 Class B-2), DIC 광학 분석</td>
-                <td class="lab-num">UTS 인장강도 / 탄성계수 Chord E</td>
-                <td><span class="lab-badge">가동 중</span></td>
-              </tr>
-              <tr>
-                <td><strong>열팽창 변위</strong></td>
-                <td>ASTM C1472 / ASTM C719</td>
-                <td>커튼월 조인트 팽창·수축 폭 연산 및 무브먼트(Movement ±50%) 분석</td>
-                <td class="lab-num">선팽창계수 기반 변위 산출</td>
-                <td><span class="lab-badge">가동 중</span></td>
-              </tr>
-              <tr>
-                <td><strong>산업 케미컬 DB</strong></td>
-                <td>Dow Corning / KCT 52종</td>
-                <td>17대 산업군 TDS/MSDS 기술자료 및 전용 프라이머 소요량 산출</td>
-                <td class="lab-num">100% 응집 파괴(Cohesive Failure) 기준</td>
-                <td><span class="lab-badge">가동 중</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Direct Deep-Links -->
-        <div class="lab-cta-grid">
-          <a href="/projects/kct#calculators" class="lab-cta-card">
-            <h3>실리콘 6대 공학 계산기 <span>→</span></h3>
-            <p>풍하중 바이트, 자중지지, 글루라인, 열팽창 조인트 실시간 연산 허브</p>
-            <span>/projects/kct#calculators ↗</span>
-          </a>
-          <a href="/projects/kct/specimens" class="lab-cta-card">
-            <h3>ASTM D638 시편제작 센터 <span>→</span></h3>
-            <p>Type I~V 시편 치수, DIC 광학 변형률 분석, 실시간 견적 산출기</p>
-            <span>/projects/kct/specimens ↗</span>
-          </a>
-          <a href="/projects/kct/technical" class="lab-cta-card">
-            <h3>TDS / MSDS 기술자료 센터 <span>→</span></h3>
-            <p>52종 실리콘 물성 성적서 및 시험 규격 라이브러리</p>
-            <span>/projects/kct/technical ↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── Stage 4: Architecture & Principles ─── -->
-    <section id="architecture" class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">기술 아키텍처 &amp; 엔지니어링 원칙</h2>
-        <p class="section-desc">
-          지연 시간 0ms, 타협 없는 공학적 정밀도, 그리고 사용자 데이터에 대한 존중을 실천하기 위한 핵심 원칙입니다.
-        </p>
-      </div>
-
-      <div class="arch-grid">
-        <div class="arch-card">
-          <span class="arch-tag">Edge Serverless</span>
-          <h3>0ms Cold Start</h3>
-          <p>Cloudflare Workers 글로벌 엣지 V8 Isolate 인프라를 활용하여 서버 구동 대기시간 없는 즉각적인 응답(TTFB &lt; 30ms)을 제공합니다.</p>
-        </div>
-        <div class="arch-card">
-          <span class="arch-tag">Domain Precision</span>
-          <h3>Engineering Rigor</h3>
-          <p>Dow Chemical 및 ASTM 표준 수식에 근거하여 건축·산업 도메인의 복잡한 물리 방정식을 단 1mm의 오차도 없이 코드로 검증합니다.</p>
-        </div>
-        <div class="arch-card">
-          <span class="arch-tag">Privacy First</span>
-          <h3>On-Device Integrity</h3>
-          <p>사용자 위치 및 EXIF 카메라 메타데이터는 로컬 단말 내에서만 처리하며, 다크 패턴 없는 투명한 Data Safety 원칙을 고수합니다.</p>
-        </div>
-        <div class="arch-card">
-          <span class="arch-tag">Open Knowledge</span>
-          <h3>283+ Free Lessons</h3>
-          <p>AI, 파이썬, 자료구조, 데이터베이스 등 283개 이상의 수준 높은 무료 레슨을 배포하여 기술 지식의 공유에 기여합니다.</p>
-        </div>
-      </div>
-
-      <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-        <a href="/stack" class="btn btn-secondary">기술 스택 상세 가이드 ↗</a>
-        <a href="/education" class="btn btn-ghost">283개+ 무료 레슨 탐색 ↗</a>
-        <a href="/philosophy" class="btn btn-ghost">철학 매니페스토 ↗</a>
-      </div>
-    </section>
-
-    <!-- ─── Stage 5: Engineering FAQ ─── -->
-    <section id="faq" class="wrap">
-      <div class="section-head" style="text-align:center;">
-        <h2 class="section-title">자주 묻는 질문</h2>
-        <p class="section-desc" style="margin:0 auto;">
-          프로젝트 개발 의뢰, B2B 공학 플랫폼, 인프라 비용 및 기술 아키텍처에 대해 안내해 드립니다.
-        </p>
-      </div>
-
-      <div class="faq-container">
-        <details class="faq-item" open>
-          <summary class="faq-summary">
-            <span>DAVHAVE(Oscar Lee)의 핵심 전문 분야와 엔지니어링 역량은 무엇인가요?</span>
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </summary>
-          <div class="faq-body">
-            DAVHAVE는 <strong>Cloudflare Workers 기반의 초저지연(TTFB &lt; 30ms) 글로벌 엣지 아키텍처</strong>, <strong>Dow Chemical 기준 6대 실리콘 공학 계산기</strong> 및 <strong>ASTM D638/C1401 물리 물성 시편 가공 솔루션</strong>, 그리고 Flutter/React Native 기반 고성능 온디바이스 모바일 앱 구축을 전문으로 합니다.
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-summary">
-            <span>B2B 산업 공학 플랫폼(예: KCT 실리콘 계산기 및 시편 센터)의 실제 구축 사례는 무엇인가요?</span>
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </summary>
-          <div class="faq-body">
-            한국건설트레이딩(KCT)의 <strong>6대 실리콘 공학 계산기</strong>(풍하중 구조 바이트, 자중지지 접착 연장, 글루라인 두께, ASTM C1472 열팽창 변위, 실란트/프라이머 소요량), 17대 산업군 52종 스펙 DB, ASTM D638 Type I~V 시편 제작 센터를 성공적으로 구축하여 실무 현장에서 운영 중입니다. (<a href="/projects/kct">KCT 플랫폼 바로가기 ↗</a>)
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-summary">
-            <span>프로젝트 개발 의뢰 및 진행 절차는 어떻게 되나요?</span>
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </summary>
-          <div class="faq-body">
-            엔지니어링 요구사항 접수 후 <strong>24시간 이내</strong>에 상세 기술 명세서와 견적을 회신합니다. 이후 아키텍처 설계, UI/UX 프로토타이핑, 엣지 인프라 구축, QA 검증을 거쳐 통상 <strong>2~4주 이내</strong>에 프로덕션 배포를 완료합니다.
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-summary">
-            <span>엣지 서버리스 인프라를 도입하면 어떤 이점이 있나요?</span>
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </summary>
-          <div class="faq-body">
-            Cloudflare Workers 글로벌 엣지 네트워크를 활용하여 TTFB 10~30ms 수준의 초저지연을 실현하며, <strong>콜드 스타트 지연을 0ms로 최소화</strong>합니다. 또한 기존 가상 서버 호스팅 대비 <strong>인프라 유지비용을 90% 이상 절감</strong>할 수 있습니다.
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-summary">
-            <span>모바일 앱과 AI 솔루션의 데이터 프라이버시 정책은 어떻게 보장되나요?</span>
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </summary>
-          <div class="faq-body">
-            RetroBoy 등 모바일 앱 제품군은 불필요한 원격 전송 없이 <strong>로컬 온디바이스 처리</strong>를 원칙으로 하며, Google Play Data Safety 정책을 엄격히 준수합니다. AI 연동 시에도 고객의 도메인 지식 베이스가 외부 학습 데이터로 오염되지 않도록 격리 파이프라인을 적용합니다. (<a href="/privacy/retroboy">RetroBoy Data Safety 확인 ↗</a>)
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- ─── Stage 6: Project Intake & Consultation ─── -->
-    <section id="contact" class="wrap">
-      <div class="intake-card">
-        <div class="intake-details">
-          <h2 class="section-title">프로젝트 아키텍처 및 엔지니어링 의뢰</h2>
-          <p>
-            B2B 산업 공학 플랫폼, 초저지연 엣지 인프라, 고성능 모바일 앱 및 AI 에이전트 시스템 구축이 필요하신가요? 엔지니어링 요구사항을 보내주시면 24시간 이내 검토 후 상세 기술 명세서와 견적을 회신해 드립니다.
-          </p>
-          <div class="intake-specs">
-            <div><span class="bullet">■</span> B2B 엔지니어링 플랫폼 &amp; 산업 계산 엔진</div>
-            <div><span class="bullet">■</span> Cloudflare Workers 0ms 글로벌 엣지 마이그레이션</div>
-            <div><span class="bullet">■</span> Flutter / React Native 크로스플랫폼 모바일 앱</div>
-            <div><span class="bullet">■</span> 도메인 특화 RAG 파이프라인 &amp; 지능형 AI 에이전트</div>
-          </div>
-        </div>
-
-        <div class="intake-action-box">
-          <span class="intake-mail-label">DIRECT CONTACT SLA 24H</span>
-          <a class="intake-mail-addr" href="mailto:useapp.davhave@gmail.com?subject=%5BDAVHAVE%20프로젝트%20의뢰%5D%20기술%20상담%20요청&body=1.%20프로젝트%20개요%20및%20목표%3A%0A2.%20희망%20기술%20스택%20또는%20도메인%3A%0A3.%20희망%20일정%20및%20예산%20범위%3A%0A4.%20담당자%20성함%20및%20연락처%3A">
-            useapp.davhave@gmail.com
-          </a>
-          <a href="mailto:useapp.davhave@gmail.com?subject=%5BDAVHAVE%20프로젝트%20의뢰%5D%20기술%20상담%20요청" class="btn btn-primary" style="width:100%;">
-            <span>이메일로 기술 상담 요청하기</span>
-            <span>→</span>
-          </a>
-          <span style="font-family:var(--font-mono); font-size:0.82rem; color:var(--muted2);">
-            접수 후 24시간 이내 엔지니어가 직접 회신합니다.
-          </span>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ─── Footer ─── -->
   <footer>
-    <div class="wrap footer-inner">
-      <div class="footer-left">
-        <a href="/" class="wordmark" style="font-size:1.25rem;">DAV<span>HAVE</span></a>
-        <span class="footer-copy">© 2026 DAVHAVE · Oscar Lee. Precision Engineering Laboratory.</span>
-      </div>
-      <ul class="footer-links">
-        <li><a href="#hero">스튜디오</a></li>
-        <li><a href="#platforms">플랫폼</a></li>
-        <li><a href="#lab">연구소 백서</a></li>
-        <li><a href="/projects" class="pjt-link">Projects 허브 ↗</a></li>
-        <li><a href="/education">Education</a></li>
-        <li><a href="/blog">Community</a></li>
-        <li><a href="/privacy/retroboy">RetroBoy Data Safety</a></li>
-        <li><a href="/terms">이용약관</a></li>
-        <li><a href="/privacy">개인정보처리방침</a></li>
-      </ul>
-    </div>
+    <nav class="footer-nav" aria-label="사이트 링크">
+      <a href="/">홈</a>
+      <a href="/projects">Projects</a>
+      <a href="/portfolio">포트폴리오</a>
+      <a href="/services">서비스</a>
+      <a href="/education">교육</a>
+      <a href="/blog">커뮤니티</a>
+      <a href="/stack">스택</a>
+      <a href="/philosophy">철학</a>
+    </nav>
+    <nav class="footer-meta" aria-label="정책 및 구독">
+      <a href="/terms">서비스 이용약관</a>
+      <a href="/privacy">개인정보 처리방침</a>
+      <a href="/rss.xml">RSS</a>
+      <a href="mailto:dev@davhave.com">개발문의</a>
+      <a href="mailto:edu@davhave.com">교육문의</a>
+      <a href="mailto:contact@davhave.com">제휴문의</a>
+    </nav>
+    <div class="footer-copy">© 2026 DAVHAVE · Oscar Lee</div>
   </footer>
-
   <script>
-    // ─── Mobile Menu Overlay ───
-    const burger = document.getElementById('burger');
-    const overlay = document.getElementById('menuOverlay');
-    burger?.addEventListener('click', () => {
-      const open = overlay.classList.toggle('open');
-      burger.classList.toggle('open', open);
-      burger.setAttribute('aria-expanded', String(open));
-    });
-    overlay?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      overlay.classList.remove('open');
-      burger?.classList.remove('open');
-      burger?.setAttribute('aria-expanded', 'false');
-    }));
-
-    // ─── Nav Shrink on Scroll ───
-    const navbar = document.getElementById('navbar');
-    let ticking = false;
-    window.addEventListener('scroll', () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => {
-        navbar?.classList.toggle('shrink', window.scrollY > 40);
-        ticking = false;
-      });
-    });
-
-    // ─── Precision Console Tabs & Live Interactive Calculator ───
-    const tabTelemetryBtn = document.getElementById('tabTelemetryBtn');
-    const tabCalcBtn = document.getElementById('tabCalcBtn');
-    const panelTelemetry = document.getElementById('panelTelemetry');
-    const panelCalc = document.getElementById('panelCalc');
-
-    tabTelemetryBtn?.addEventListener('click', () => {
-      tabTelemetryBtn.classList.add('active');
-      tabCalcBtn?.classList.remove('active');
-      panelTelemetry?.classList.add('active');
-      panelCalc?.classList.remove('active');
-    });
-
-    tabCalcBtn?.addEventListener('click', () => {
-      tabCalcBtn.classList.add('active');
-      tabTelemetryBtn?.classList.remove('active');
-      panelCalc?.classList.add('active');
-      panelTelemetry?.classList.remove('active');
-    });
-
-    // Live ASTM C1401 Wind Load Byte Formula:
-    // B = (Wp * A) / (2 * ft) * 10^-3
-    // Wp in kPa, A in mm, ft = 0.14 MPa
-    const calcWp = document.getElementById('calcWp');
-    const calcSpan = document.getElementById('calcSpan');
-    const calcBiteResult = document.getElementById('calcBiteResult');
-    const calcStatusBadge = document.getElementById('calcStatusBadge');
-
-    function updateBiteCalc() {
-      if (!calcWp || !calcSpan || !calcBiteResult || !calcStatusBadge) return;
-      const wp = parseFloat(calcWp.value) || 0;
-      const span = parseFloat(calcSpan.value) || 0;
-      const ft = 0.14; // allowable design stress MPa (safety factor 2.5)
-      if (wp > 0 && span > 0) {
-        const bite = (wp * span) / (2 * ft * 1000);
-        const formatted = Math.max(bite, 0).toFixed(2);
-        calcBiteResult.textContent = formatted + ' mm';
-        if (bite >= 6.0) {
-          calcStatusBadge.textContent = '✓ 규격 통과 (최소 6.0mm 충족)';
-          calcStatusBadge.className = 'tech-badge active';
+    function filterEduCards(q) {
+      q = (q || '').toLowerCase().trim();
+      var cards = document.querySelectorAll('.edu-item-card');
+      var visible = 0;
+      cards.forEach(function(c) {
+        var t = (c.getAttribute('data-title') || '').toLowerCase();
+        var d = (c.getAttribute('data-desc') || '').toLowerCase();
+        if (!q || t.includes(q) || d.includes(q)) {
+          c.style.display = 'block';
+          visible++;
         } else {
-          calcStatusBadge.textContent = '! 최소 규격 미달 (구조용 최소 6.0mm 요망)';
-          calcStatusBadge.className = 'tech-badge';
-          calcStatusBadge.style.color = '#ff6b35';
+          c.style.display = 'none';
         }
-      }
-    }
-
-    calcWp?.addEventListener('input', updateBiteCalc);
-    calcSpan?.addEventListener('input', updateBiteCalc);
-
-    // Register service worker if supported
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js').catch(() => {});
       });
+      var cntEl = document.getElementById('edu-card-count');
+      if (cntEl) cntEl.textContent = q ? visible + '개 카테고리 표시됨' : '총 12개 카테고리';
     }
   </script>
 </body>

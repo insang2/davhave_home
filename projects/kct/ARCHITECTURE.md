@@ -1,6 +1,6 @@
 # 🏛️ KCT 웹 플랫폼 아키텍처 (Architecture & Technical Specs)
 
-본 문서는 **한국건설트레이딩 (KCT)** 웹 플랫폼의 시스템 아키텍처, 정보 구조도(IA), UI 컴포넌트 설계 및 상태 관리 방식을 정의합니다.
+본 문서는 **DAvHAvE (KCT)** 웹 플랫폼의 시스템 아키텍처, 정보 구조도(IA), UI 컴포넌트 설계 및 상태 관리 방식을 정의합니다.
 
 ---
 
@@ -24,9 +24,9 @@ graph TD
     AppSec --> App5[방화 & 내화 구획 실링]
     AppSec --> App6[토목 & 도로 조인트]
 
-    ProdSec --> Prod1[구조용 실란트 Dow 983 / 895]
-    ProdSec --> Prod2[내후성 실란트 Dow 791 / 991]
-    ProdSec --> Prod3[복층유리용 실란트 Dow 3362]
+    ProdSec --> Prod1[구조용 실란트 Dav 983 / 895]
+    ProdSec --> Prod2[내후성 실란트 Dav 791 / 991]
+    ProdSec --> Prod3[복층유리용 실란트 Dav 3362]
     ProdSec --> Prod4[방화용 실란트 Firestop 700]
     ProdSec --> Prod5[바이오/무초산 범용 실란트]
 
@@ -53,8 +53,8 @@ graph TD
   │    └── Action Buttons (B2B 견적 요청, 적용산업 둘러보기)
   │
   ├── 3. Trust Bar Component
-  │    ├── 사업자등록번호 및 인증 현황 (371-07-03719)
-  │    ├── Dow Chemical 및 프리미엄 소싱 파트너십
+  │    ├── 사업자등록번호 및 인증 현황 (비공개)
+  │    ├── Dav Chemical 및 프리미엄 소싱 파트너십
   │    └── 수도권 당일/익일 & 전국 2~3일 직납 시스템
   │
   ├── 4. Applications (적용산업) Showcase Component [KCC실리콘 벤치마크]

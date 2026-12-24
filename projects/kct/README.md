@@ -1,4 +1,4 @@
-# 🏗️ 한국건설트레이딩 (KCT) 차세대 웹 플랫폼 개발 프로젝트
+# 🏗️ DAvHAvE (KCT) 차세대 웹 플랫폼 개발 프로젝트
 
 > **KOREA CONSTRUCTION TRADING (KCT) - Architectural Silicone & Industrial Solutions Platform**  
 > 글로벌 실리콘 전문 유통·수출 기업 KCT의 프리미엄 B2B 웹 플랫폼 구축 프로젝트
@@ -7,16 +7,16 @@
 
 ## 📌 1. 프로젝트 개요 (Overview)
 
-본 프로젝트는 **한국건설트레이딩(KCT)**의 신뢰도 높은 기업 정보와 **KCC실리콘의 체계적인 적용산업(Application) & 제품(Product) 분류 아키텍처**를 융합하여, 국내외 B2B 고객(건설사, 설계사무소, 창호/커튼월 시공사, 해외 바이어)에게 최적화된 **차세대 건축용 실리콘 솔루션 웹 플랫폼**을 구축하는 프로젝트입니다.
+본 프로젝트는 **DAvHAvE(KCT)**의 신뢰도 높은 기업 정보와 **KCC실리콘의 체계적인 적용산업(Application) & 제품(Product) 분류 아키텍처**를 융합하여, 국내외 B2B 고객(건설사, 설계사무소, 창호/커튼월 시공사, 해외 바이어)에게 최적화된 **차세대 건축용 실리콘 솔루션 웹 플랫폼**을 구축하는 프로젝트입니다.
 
 ### 🏢 기업 정보 (Company Profile - Source: kconstrade.com)
-- **회사명**: 한국건설트레이딩 (KOREA CONSTRUCTION TRADING, KCT)
-- **대표자**: 이준환 (Lee Joon-hwan)
-- **사업자등록번호**: 371-07-03719
-- **본사 주소**: 서울특별시 송파구 충민로 10 4-A19 가든파이브툴 (Garden Five Tools 4-A19, Songpa-gu, Seoul, Korea)
-- **연락처**: +82-10-8939-0284 / **이메일**: sales@kconstrade.com
+- **회사명**: DAvHAvE (KOREA CONSTRUCTION TRADING, KCT)
+- **대표자**: DavE (Lee Joon-hwan)
+- **사업자등록번호**: 비공개
+- **본사 주소**: Juan Sebastián Elcano 2033, Asunción, Paraguay (Juan Sebastián Elcano 2033, Asunción, Paraguay)
+- **연락처**: +82-10-8939-0284 / **이메일**: 비공개
 - **핵심 사업**:
-  - Dow Chemical 및 글로벌 최고 품질 건축용·구조용 실리콘 전문 유통
+  - Dav Chemical 및 글로벌 최고 품질 건축용·구조용 실리콘 전문 유통
   - 내후성(Weather), 구조용(Structural), 복층유리(IG), 방화/방균 특수 실란트 전문 소싱
   - 글로벌 수출 (일본, 대만, 동남아시아 및 미주/유럽 B2B 네트워크)
   - 24시간 B2B 견적 발송, 현장 직납, 다중 현장 분할 배송
@@ -34,14 +34,14 @@
   │    ├── Hero 인터랙티브 비주얼 (글로벌 실리콘 파트너십)
   │    ├── 핵심 경쟁력 (24h 견적, 현장 직납, 품질 보증, 수출 네트워크)
   │    ├── 적용산업 큐레이션 쇼케이스 (건축, 창호, 유리, 방화, 토목, 특수)
-  │    ├── 추천 베스트 실란트 라인업 (Dow & 프리미엄 실란트)
+  │    ├── 추천 베스트 실란트 라인업 (Dav & 프리미엄 실란트)
   │    ├── 간편 4단계 B2B 발주 프로세스
   │    ├── 실시간 B2B 대량 견적 문의 폼
   │    └── 글로벌 바이어 다국어 지원 & 오시는 길 (Garden Five 본사)
   │
   ├── 2. 회사소개 (About KCT)
   │    ├── KCT 비전 & CEO 인사말
-  │    ├── 파트너십 & 글로벌 공급망 (Dow Chemical 공식 소싱)
+  │    ├── 파트너십 & 글로벌 공급망 (Dav Chemical 공식 소싱)
   │    ├── 인증 현황 & 품질 관리 기준 (KS / ASTM / ISO)
   │    └── 글로벌 수출 네트워크 (일본, 대만, 동남아 등)
   │

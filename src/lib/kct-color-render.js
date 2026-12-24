@@ -5,13 +5,13 @@ export function renderKctColorPage() {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>색상칩 시편 비교 & 실물 샘플 요청 센터 - 한국건설트레이딩 (KCT)</title>
+  <title>색상칩 시편 비교 & 실물 샘플 요청 센터 - DAvHAvE (KCT)</title>
   <meta name="description" content="KCT 실리콘 색상칩 시편 비교 및 실물 샘플 요청관: 외장 웨더 실란트, ARDEX SN PLUS 14종 인테리어 타일 매칭 색상칩 실시간 비교, 마감재 텍스처 시뮬레이션 및 현장 승인용 무료 시편 신청." />
-  <meta name="keywords" content="실리콘 색상표, 실리콘 색상칩, 실리콘 시편 요청, 실리콘 샘플 신청, 아덱스 실리콘 색상, ARDEX SN PLUS, 한국건설트레이딩, KCT" />
+  <meta name="keywords" content="실리콘 색상표, 실리콘 색상칩, 실리콘 시편 요청, 실리콘 샘플 신청, 아덱스 실리콘 색상, ARDEX SN PLUS, DAvHAvE, KCT" />
   
   <link rel="canonical" href="https://davhave.com/projects/kct/color-samples" />
   <link rel="icon" href="https://kconstrade.com/assets/img/favicon.ico" type="image/x-icon" />
-  <meta property="og:title" content="색상칩 시편 비교 & 실물 샘플 요청 센터 - 한국건설트레이딩 (KCT)" />
+  <meta property="og:title" content="색상칩 시편 비교 & 실물 샘플 요청 센터 - DAvHAvE (KCT)" />
   <meta property="og:description" content="실시간 색상칩 비교기, 마감재 텍스처 시뮬레이터 및 현장 승인용 무료 실물 시편/샘플 배송 신청." />
   <meta property="og:image" content="https://kconstrade.com/assets/img/og-image.png" />
   <meta property="og:url" content="https://davhave.com/projects/kct/color-samples" />
@@ -181,7 +181,7 @@ export function renderKctColorPage() {
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-info">
-        <span><i class="bi bi-building-check text-primary"></i> <strong>사업자등록번호:</strong> 371-07-03719</span>
+        <span><i class="bi bi-building-check text-primary"></i> <strong>사업자등록번호:</strong> 비공개</span>
         <span><i class="bi bi-palette-fill text-accent"></i> <strong>색상칩 시편 & 샘플 발송 센터</strong></span>
         <span><i class="bi bi-truck text-primary"></i> 수도권 당일/익일 직납</span>
       </div>
@@ -199,7 +199,7 @@ export function renderKctColorPage() {
   <header>
     <div class="container nav-inner">
       <a href="/projects/kct" class="brand-logo">
-        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">한국건설트레이딩</span>
+        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">DAvHAvE</span>
         <span class="brand-badge">COLOR & SAMPLE</span>
       </a>
 
@@ -296,21 +296,21 @@ export function renderKctColorPage() {
             <div class="compare-slot-color" style="background:#FFFFFF; border:1px solid #D1D5DB; color:#1E293B;">CLR-EXT-01</div>
             <div class="compare-slot-info">
               <h6>퓨어 화이트 (Pure White)</h6>
-              <p>Dow 791 / KCT Neutral</p>
+              <p>Dav 791 / KCT Neutral</p>
             </div>
           </div>
           <div class="compare-slot">
             <div class="compare-slot-color" style="background:#D1D5DB; border:1px solid #9CA3AF; color:#1E293B;">CLR-EXT-03</div>
             <div class="compare-slot-info">
               <h6>라이트 그레이 (Light Gray)</h6>
-              <p>Dow 791 / 991 Non-Staining</p>
+              <p>Dav 791 / 991 Non-Staining</p>
             </div>
           </div>
           <div class="compare-slot">
             <div class="compare-slot-color" style="background:#1E293B; border:1px solid #0F172A; color:#FFFFFF;">CLR-EXT-06</div>
             <div class="compare-slot-info">
               <h6>제트 블랙 (Jet Black)</h6>
-              <p>Dow 983 / 791 Black</p>
+              <p>Dav 983 / 791 Black</p>
             </div>
           </div>
         </div>
@@ -344,13 +344,13 @@ export function renderKctColorPage() {
         <h5>퓨어 화이트 (Pure White)</h5>
         <span class="chip-cat">건축 외장 & 창호용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow DOWSIL™ 791 / KCT Neutral</strong>
+          <span>매칭 제품:</span> <strong>Dav DavHave 791 / KCT Neutral</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">백색 알루미늄 복합판넬, 화이트 PVC 창호, 백색 법랑 패널</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-01', '퓨어 화이트 (Pure White)', '#FFFFFF', 'Dow DOWSIL™ 791 / KCT Neutral')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-01', '퓨어 화이트 (Pure White)', '#FFFFFF', 'Dav DavHave 791 / KCT Neutral')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -369,13 +369,13 @@ export function renderKctColorPage() {
         <h5>아이보리 (Off-White / Ivory)</h5>
         <span class="chip-cat">건축 외장 & 창호용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow 791 / KCT Weather</strong>
+          <span>매칭 제품:</span> <strong>Dav 791 / KCT Weather</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">크림톤 대리석, 라임스톤 외벽, 베이지 알루미늄 커튼월</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-02', '아이보리 (Off-White / Ivory)', '#F4EFE6', 'Dow 791 / KCT Weather')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-02', '아이보리 (Off-White / Ivory)', '#F4EFE6', 'Dav 791 / KCT Weather')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -394,13 +394,13 @@ export function renderKctColorPage() {
         <h5>라이트 그레이 (Light Gray)</h5>
         <span class="chip-cat">건축 외장 & 창호용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow 791 / 991 Non-Staining</strong>
+          <span>매칭 제품:</span> <strong>Dav 791 / 991 Non-Staining</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">노출 콘크리트, 포천석/문경석 화강암, 실버 복합패널</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-03', '라이트 그레이 (Light Gray)', '#D1D5DB', 'Dow 791 / 991 Non-Staining')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-03', '라이트 그레이 (Light Gray)', '#D1D5DB', 'Dav 791 / 991 Non-Staining')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -419,13 +419,13 @@ export function renderKctColorPage() {
         <h5>미드 그레이 (Mid Gray)</h5>
         <span class="chip-cat">건축 외장 & 창호용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow 791 / KCT Weather</strong>
+          <span>매칭 제품:</span> <strong>Dav 791 / KCT Weather</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">회색 석재 줄눈, 아연도금 강판, 메탈릭 그레이 창호</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-04', '미드 그레이 (Mid Gray)', '#9CA3AF', 'Dow 791 / KCT Weather')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-04', '미드 그레이 (Mid Gray)', '#9CA3AF', 'Dav 791 / KCT Weather')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -444,13 +444,13 @@ export function renderKctColorPage() {
         <h5>다크 그레이 (Dark Gray / Charcoal)</h5>
         <span class="chip-cat">건축 외장 & 창호용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow 791 / KCT Weather</strong>
+          <span>매칭 제품:</span> <strong>Dav 791 / KCT Weather</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">현무암, 징크(Zinc) 패널, 흑회색 화강석</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-05', '다크 그레이 (Dark Gray / Charcoal)', '#4B5563', 'Dow 791 / KCT Weather')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-05', '다크 그레이 (Dark Gray / Charcoal)', '#4B5563', 'Dav 791 / KCT Weather')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -469,13 +469,13 @@ export function renderKctColorPage() {
         <h5>제트 블랙 (Jet Black)</h5>
         <span class="chip-cat">건축 외장 & 구조용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow DOWSIL™ 983 / 791 Black</strong>
+          <span>매칭 제품:</span> <strong>Dav DavHave 983 / 791 Black</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">블랙 프레임 커튼월, 씨블랙 석재, 태양광 BIPV 모듈 테두리</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-06', '제트 블랙 (Jet Black)', '#1E293B', 'Dow DOWSIL™ 983 / 791 Black')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-06', '제트 블랙 (Jet Black)', '#1E293B', 'Dav DavHave 983 / 791 Black')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -494,13 +494,13 @@ export function renderKctColorPage() {
         <h5>알루미늄 실버 (Aluminum Silver)</h5>
         <span class="chip-cat">건축 외장 & 금속용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow 791 Metallic Silver</strong>
+          <span>매칭 제품:</span> <strong>Dav 791 Metallic Silver</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">아노다이징 알루미늄 바, 스텐레스 스틸 조인트</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-07', '알루미늄 실버 (Aluminum Silver)', '#C5C9D0', 'Dow 791 Metallic Silver')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-07', '알루미늄 실버 (Aluminum Silver)', '#C5C9D0', 'Dav 791 Metallic Silver')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -519,13 +519,13 @@ export function renderKctColorPage() {
         <h5>브론즈 (Bronze / Dark Brown)</h5>
         <span class="chip-cat">건축 외장 & 창호용</span>
         <div class="chip-detail-row">
-          <span>매칭 제품:</span> <strong>Dow 791 Bronze</strong>
+          <span>매칭 제품:</span> <strong>Dav 791 Bronze</strong>
         </div>
         <div class="chip-detail-row" style="margin-bottom:0.75rem;">
           <span>추천 마감재:</span> <span style="font-size:0.78rem; color:var(--gray-600);">브론즈 알루미늄 창호, 우드톤 복합판넬, 동판 외벽</span>
         </div>
         <div class="chip-actions">
-          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-08', '브론즈 (Bronze / Dark Brown)', '#634832', 'Dow 791 Bronze')">
+          <button class="btn-compare-add" onclick="toggleCompareChip('CLR-EXT-08', '브론즈 (Bronze / Dark Brown)', '#634832', 'Dav 791 Bronze')">
             <i class="bi bi-plus-circle"></i> 색상 비교함 담기
           </button>
           <label class="sample-chk-label">
@@ -797,9 +797,9 @@ export function renderKctColorPage() {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4 style="color:var(--white); font-size:1.3rem; font-weight:800; margin-bottom:1rem;">KCT <span style="font-size:0.95rem; font-weight:400; color:rgba(255,255,255,0.7);">한국건설트레이딩</span></h4>
+          <h4 style="color:var(--white); font-size:1.3rem; font-weight:800; margin-bottom:1rem;">KCT <span style="font-size:0.95rem; font-weight:400; color:rgba(255,255,255,0.7);">DAvHAvE</span></h4>
           <p style="color:rgba(255,255,255,0.7); line-height:1.75; margin-bottom:1.5rem;">
-            Dow Chemical 및 프리미엄 인테리어·특수실란트·ESS/EV배터리·건축 실리콘 전문 소싱·유통 기업.<br/>
+            Dav Chemical 및 프리미엄 인테리어·특수실란트·ESS/EV배터리·건축 실리콘 전문 소싱·유통 기업.<br/>
             실물 시편/샘플 신속 발송 및 전국 2~3일 배송.
           </p>
         </div>
@@ -827,15 +827,15 @@ export function renderKctColorPage() {
 
         <div class="footer-col">
           <h5>Contact & 본사 안내</h5>
-          <p style="margin-bottom:0.5rem;"><i class="bi bi-geo-alt-fill text-primary"></i> 서울시 송파구 충민로 10 가든파이브툴 4-A19</p>
+          <p style="margin-bottom:0.5rem;"><i class="bi bi-geo-alt-fill text-primary"></i> Juan Sebastián Elcano 2033, Asunción, Paraguay</p>
           <p style="margin-bottom:0.5rem;"><i class="bi bi-telephone-x-fill text-primary"></i> 유선 연락처: <strong style="color:#38BDF8;">비공개</strong> (온라인 견적 및 폼 접수)</p>
-          <p style="margin-bottom:0.5rem;"><i class="bi bi-envelope-fill text-primary"></i> 문의 이메일: sales@kconstrade.com</p>
+          <p style="margin-bottom:0.5rem;"><i class="bi bi-envelope-fill text-primary"></i> 문의 이메일: 비공개</p>
         </div>
       </div>
 
       <div class="footer-bottom">
         <div>
-          상호명: 한국건설트레이딩 | 사업자등록번호: 371-07-03719 | 본사: 서울 송파구 충민로 10 4-A19 가든파이브툴 | 연락처: 비공개
+          상호명: DAvHAvE | 사업자등록번호: 비공개 | 본사: Juan Sebastián Elcano 2033, Asunción, Paraguay | 연락처: 비공개
         </div>
         <div style="display:flex; gap:1.5rem; align-items:center; flex-wrap:wrap;">
           <span>홈페이지 제작 및 유지보수: <a href="https://davhave.com" target="_blank" rel="noopener" style="color:#38BDF8; font-weight:700; text-decoration:underline;">davhave.com</a></span>
@@ -846,7 +846,7 @@ export function renderKctColorPage() {
   </footer>
 
   <script>
-    const colorChipsData = [{"code": "CLR-EXT-01", "name_ko": "퓨어 화이트 (Pure White)", "name_en": "Pure White", "hex": "#FFFFFF", "border": "#D1D5DB", "category": "건축 외장 & 창호용", "matched_prod": "Dow DOWSIL™ 791 / KCT Neutral", "recommendation": "백색 알루미늄 복합판넬, 화이트 PVC 창호, 백색 법랑 패널", "is_sample_avail": true}, {"code": "CLR-EXT-02", "name_ko": "아이보리 (Off-White / Ivory)", "name_en": "Ivory", "hex": "#F4EFE6", "border": "#E5E7EB", "category": "건축 외장 & 창호용", "matched_prod": "Dow 791 / KCT Weather", "recommendation": "크림톤 대리석, 라임스톤 외벽, 베이지 알루미늄 커튼월", "is_sample_avail": true}, {"code": "CLR-EXT-03", "name_ko": "라이트 그레이 (Light Gray)", "name_en": "Light Gray", "hex": "#D1D5DB", "border": "#9CA3AF", "category": "건축 외장 & 창호용", "matched_prod": "Dow 791 / 991 Non-Staining", "recommendation": "노출 콘크리트, 포천석/문경석 화강암, 실버 복합패널", "is_sample_avail": true}, {"code": "CLR-EXT-04", "name_ko": "미드 그레이 (Mid Gray)", "name_en": "Mid Gray", "hex": "#9CA3AF", "border": "#6B7280", "category": "건축 외장 & 창호용", "matched_prod": "Dow 791 / KCT Weather", "recommendation": "회색 석재 줄눈, 아연도금 강판, 메탈릭 그레이 창호", "is_sample_avail": true}, {"code": "CLR-EXT-05", "name_ko": "다크 그레이 (Dark Gray / Charcoal)", "name_en": "Dark Gray", "hex": "#4B5563", "border": "#374151", "category": "건축 외장 & 창호용", "matched_prod": "Dow 791 / KCT Weather", "recommendation": "현무암, 징크(Zinc) 패널, 흑회색 화강석", "is_sample_avail": true}, {"code": "CLR-EXT-06", "name_ko": "제트 블랙 (Jet Black)", "name_en": "Jet Black", "hex": "#1E293B", "border": "#0F172A", "category": "건축 외장 & 구조용", "matched_prod": "Dow DOWSIL™ 983 / 791 Black", "recommendation": "블랙 프레임 커튼월, 씨블랙 석재, 태양광 BIPV 모듈 테두리", "is_sample_avail": true}, {"code": "CLR-EXT-07", "name_ko": "알루미늄 실버 (Aluminum Silver)", "name_en": "Aluminum Silver", "hex": "#C5C9D0", "border": "#9CA3AF", "category": "건축 외장 & 금속용", "matched_prod": "Dow 791 Metallic Silver", "recommendation": "아노다이징 알루미늄 바, 스텐레스 스틸 조인트", "is_sample_avail": true}, {"code": "CLR-EXT-08", "name_ko": "브론즈 (Bronze / Dark Brown)", "name_en": "Bronze", "hex": "#634832", "border": "#453223", "category": "건축 외장 & 창호용", "matched_prod": "Dow 791 Bronze", "recommendation": "브론즈 알루미늄 창호, 우드톤 복합판넬, 동판 외벽", "is_sample_avail": true}, {"code": "CLR-EXT-09", "name_ko": "브릭 레드 (Brick Red / Terracotta)", "name_en": "Brick Red", "hex": "#8B3A2B", "border": "#682519", "category": "조적 & 테라코타용", "matched_prod": "KCT Brick-Seal", "recommendation": "적벽돌 외벽, 테라코타 루버 패널, 점토 타일", "is_sample_avail": true}, {"code": "CLR-INT-01", "name_ko": "SN 화이트 (SN White)", "name_en": "SN White", "hex": "#FFFFFF", "border": "#E2E8F0", "category": "실내 인테리어 & 타일용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS White", "recommendation": "백색 유광/무광 타일, 욕조·세면대 테두리, FG4 화이트 줄눈", "is_sample_avail": true}, {"code": "CLR-INT-02", "name_ko": "SN 라이트그레이 (SN Light Gray)", "name_en": "SN Light Gray", "hex": "#D9DCE1", "border": "#B0B5C0", "category": "실내 인테리어 & 타일용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS Light Gray", "recommendation": "포세린 600각 타일, 대형 비앙코 대리석, 모던 그레이 욕실", "is_sample_avail": true}, {"code": "CLR-INT-03", "name_ko": "SN 볼케이노 (SN Volcano)", "name_en": "SN Volcano", "hex": "#5C616B", "border": "#42464D", "category": "실내 인테리어 & 타일용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS Volcano", "recommendation": "테라조 타일, 콘크리트 룩 타일, 호텔 다크 인테리어", "is_sample_avail": true}, {"code": "CLR-INT-04", "name_ko": "SN 투명 (SN Translucent Clear)", "name_en": "SN Clear", "hex": "rgba(224,242,254,0.6)", "border": "#38BDF8", "category": "실내 인테리어 & 유리용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS Clear", "recommendation": "샤워부스 유리벽, 거울 마감 테두리, 쇼케이스", "is_sample_avail": true}, {"code": "CLR-SPC-01", "name_ko": "EV 난연 블랙 시편 (UL 94 V-0 Specimen)", "name_en": "EV UL94 V0 Specimen", "hex": "#18181B", "border": "#09090B", "category": "특수 모빌리티 & 배터리 시편", "matched_prod": "KCT EV-Guard 94V0", "recommendation": "배터리 팩 난연 실링, 화재 확산 방지 가스켓 시편", "is_sample_avail": true}, {"code": "CLR-SPC-02", "name_ko": "열전도 갭필러 블루 시편 (Thermal Gap 3.0)", "name_en": "Thermal Gap Blue", "hex": "#64748B", "border": "#475569", "category": "특수 모빌리티 & 배터리 시편", "matched_prod": "KCT Thermal-Gap 300", "recommendation": "배터리 셀 열전도 시험, 냉각 플레이트 방열 테스트 시편", "is_sample_avail": true}];
+    const colorChipsData = [{"code": "CLR-EXT-01", "name_ko": "퓨어 화이트 (Pure White)", "name_en": "Pure White", "hex": "#FFFFFF", "border": "#D1D5DB", "category": "건축 외장 & 창호용", "matched_prod": "Dav DavHave 791 / KCT Neutral", "recommendation": "백색 알루미늄 복합판넬, 화이트 PVC 창호, 백색 법랑 패널", "is_sample_avail": true}, {"code": "CLR-EXT-02", "name_ko": "아이보리 (Off-White / Ivory)", "name_en": "Ivory", "hex": "#F4EFE6", "border": "#E5E7EB", "category": "건축 외장 & 창호용", "matched_prod": "Dav 791 / KCT Weather", "recommendation": "크림톤 대리석, 라임스톤 외벽, 베이지 알루미늄 커튼월", "is_sample_avail": true}, {"code": "CLR-EXT-03", "name_ko": "라이트 그레이 (Light Gray)", "name_en": "Light Gray", "hex": "#D1D5DB", "border": "#9CA3AF", "category": "건축 외장 & 창호용", "matched_prod": "Dav 791 / 991 Non-Staining", "recommendation": "노출 콘크리트, 포천석/문경석 화강암, 실버 복합패널", "is_sample_avail": true}, {"code": "CLR-EXT-04", "name_ko": "미드 그레이 (Mid Gray)", "name_en": "Mid Gray", "hex": "#9CA3AF", "border": "#6B7280", "category": "건축 외장 & 창호용", "matched_prod": "Dav 791 / KCT Weather", "recommendation": "회색 석재 줄눈, 아연도금 강판, 메탈릭 그레이 창호", "is_sample_avail": true}, {"code": "CLR-EXT-05", "name_ko": "다크 그레이 (Dark Gray / Charcoal)", "name_en": "Dark Gray", "hex": "#4B5563", "border": "#374151", "category": "건축 외장 & 창호용", "matched_prod": "Dav 791 / KCT Weather", "recommendation": "현무암, 징크(Zinc) 패널, 흑회색 화강석", "is_sample_avail": true}, {"code": "CLR-EXT-06", "name_ko": "제트 블랙 (Jet Black)", "name_en": "Jet Black", "hex": "#1E293B", "border": "#0F172A", "category": "건축 외장 & 구조용", "matched_prod": "Dav DavHave 983 / 791 Black", "recommendation": "블랙 프레임 커튼월, 씨블랙 석재, 태양광 BIPV 모듈 테두리", "is_sample_avail": true}, {"code": "CLR-EXT-07", "name_ko": "알루미늄 실버 (Aluminum Silver)", "name_en": "Aluminum Silver", "hex": "#C5C9D0", "border": "#9CA3AF", "category": "건축 외장 & 금속용", "matched_prod": "Dav 791 Metallic Silver", "recommendation": "아노다이징 알루미늄 바, 스텐레스 스틸 조인트", "is_sample_avail": true}, {"code": "CLR-EXT-08", "name_ko": "브론즈 (Bronze / Dark Brown)", "name_en": "Bronze", "hex": "#634832", "border": "#453223", "category": "건축 외장 & 창호용", "matched_prod": "Dav 791 Bronze", "recommendation": "브론즈 알루미늄 창호, 우드톤 복합판넬, 동판 외벽", "is_sample_avail": true}, {"code": "CLR-EXT-09", "name_ko": "브릭 레드 (Brick Red / Terracotta)", "name_en": "Brick Red", "hex": "#8B3A2B", "border": "#682519", "category": "조적 & 테라코타용", "matched_prod": "KCT Brick-Seal", "recommendation": "적벽돌 외벽, 테라코타 루버 패널, 점토 타일", "is_sample_avail": true}, {"code": "CLR-INT-01", "name_ko": "SN 화이트 (SN White)", "name_en": "SN White", "hex": "#FFFFFF", "border": "#E2E8F0", "category": "실내 인테리어 & 타일용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS White", "recommendation": "백색 유광/무광 타일, 욕조·세면대 테두리, FG4 화이트 줄눈", "is_sample_avail": true}, {"code": "CLR-INT-02", "name_ko": "SN 라이트그레이 (SN Light Gray)", "name_en": "SN Light Gray", "hex": "#D9DCE1", "border": "#B0B5C0", "category": "실내 인테리어 & 타일용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS Light Gray", "recommendation": "포세린 600각 타일, 대형 비앙코 대리석, 모던 그레이 욕실", "is_sample_avail": true}, {"code": "CLR-INT-03", "name_ko": "SN 볼케이노 (SN Volcano)", "name_en": "SN Volcano", "hex": "#5C616B", "border": "#42464D", "category": "실내 인테리어 & 타일용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS Volcano", "recommendation": "테라조 타일, 콘크리트 룩 타일, 호텔 다크 인테리어", "is_sample_avail": true}, {"code": "CLR-INT-04", "name_ko": "SN 투명 (SN Translucent Clear)", "name_en": "SN Clear", "hex": "rgba(224,242,254,0.6)", "border": "#38BDF8", "category": "실내 인테리어 & 유리용 (ARDEX SN+)", "matched_prod": "ARDEX SN PLUS Clear", "recommendation": "샤워부스 유리벽, 거울 마감 테두리, 쇼케이스", "is_sample_avail": true}, {"code": "CLR-SPC-01", "name_ko": "EV 난연 블랙 시편 (UL 94 V-0 Specimen)", "name_en": "EV UL94 V0 Specimen", "hex": "#18181B", "border": "#09090B", "category": "특수 모빌리티 & 배터리 시편", "matched_prod": "KCT EV-Guard 94V0", "recommendation": "배터리 팩 난연 실링, 화재 확산 방지 가스켓 시편", "is_sample_avail": true}, {"code": "CLR-SPC-02", "name_ko": "열전도 갭필러 블루 시편 (Thermal Gap 3.0)", "name_en": "Thermal Gap Blue", "hex": "#64748B", "border": "#475569", "category": "특수 모빌리티 & 배터리 시편", "matched_prod": "KCT Thermal-Gap 300", "recommendation": "배터리 셀 열전도 시험, 냉각 플레이트 방열 테스트 시편", "is_sample_avail": true}];
 
     // Header Scroll State
     window.addEventListener('scroll', () => {
@@ -879,9 +879,9 @@ export function renderKctColorPage() {
     if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeKctColorDrawer);
 
     let compareQueue = [
-      { code: 'CLR-EXT-01', name: '퓨어 화이트', hex: '#FFFFFF', prod: 'Dow 791 / KCT Neutral' },
-      { code: 'CLR-EXT-03', name: '라이트 그레이', hex: '#D1D5DB', prod: 'Dow 791 / 991 Non-Staining' },
-      { code: 'CLR-EXT-06', name: '제트 블랙', hex: '#1E293B', prod: 'Dow 983 / 791 Black' }
+      { code: 'CLR-EXT-01', name: '퓨어 화이트', hex: '#FFFFFF', prod: 'Dav 791 / KCT Neutral' },
+      { code: 'CLR-EXT-03', name: '라이트 그레이', hex: '#D1D5DB', prod: 'Dav 791 / 991 Non-Staining' },
+      { code: 'CLR-EXT-06', name: '제트 블랙', hex: '#1E293B', prod: 'Dav 983 / 791 Black' }
     ];
 
     function setTexture(texClass, btnEl) {

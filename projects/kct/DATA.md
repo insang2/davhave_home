@@ -1,6 +1,6 @@
 # 📊 KCT 17대 적용분야 & 52개 솔루션 마스터 데이터셋 (DATA.md)
 
-본 문서는 **한국건설트레이딩 (KCT)** 웹 플랫폼에 수록된 **실내 인테리어 타일 하이진 실란트(ARDEX SN+급), 특수 모빌리티·하이테크 실란트, ESS & EV 배터리, 건축, 전자, 자동차 등 17대 적용산업군 및 52개 세부 분야별 정형 데이터셋**입니다.
+본 문서는 **DAvHAvE (KCT)** 웹 플랫폼에 수록된 **실내 인테리어 타일 하이진 실란트(ARDEX SN+급), 특수 모빌리티·하이테크 실란트, ESS & EV 배터리, 건축, 전자, 자동차 등 17대 적용산업군 및 52개 세부 분야별 정형 데이터셋**입니다.
 
 ---
 
@@ -8,13 +8,13 @@
 
 ```json
 {
-  "company_name_ko": "한국건설트레이딩 (KCT)",
+  "company_name_ko": "DAvHAvE (KCT)",
   "company_name_en": "KOREA CONSTRUCTION TRADING",
-  "representative": "이준환 (Lee Joon-hwan)",
-  "biz_number": "371-07-03719",
+  "representative": "DavE (Lee Joon-hwan)",
+  "biz_number": "비공개",
   "phone": "+82-10-8939-0284",
-  "email": "sales@kconstrade.com",
-  "address_ko": "서울특별시 송파구 충민로 10 4-A19 가든파이브툴",
+  "email": "비공개",
+  "address_ko": "Juan Sebastián Elcano 2033, Asunción, Paraguay",
   "address_en": "10 Chungmin-ro, Songpa-gu, Seoul, Korea (Garden Five Tools 4-A19)",
   "postal_code": "05840",
   "business_hours": "09:00 - 18:00 (월~금)",

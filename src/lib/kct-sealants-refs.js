@@ -140,9 +140,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "주제(붉은색)+경화제(흰색) 1:1 부피비 혼합, 핑크색이 될 때까지 혼합. 이후 ARDEX X27/X26/X22 타일 시공."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Acetoxy Sealants",
-      "product_name": "DOWSIL™ 732 Multi-Purpose Sealant",
+      "product_name": "DavHave 732 Multi-Purpose Sealant",
       "description": "Acetoxy 다목적 실란트. FDA, NSF 인증. 플래싱/벤트/플루/거터/선박 캐빈/창문/전기박스 실링, 철판 스택·덕트워크 조인트 코킹, 압축기·기어박스·펌프 포메이션 가스켓, 자동차 트림 접착 등.",
       "specs": {
         "Temperature Range,℃": "-57 to 177(204)",
@@ -170,9 +170,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "프라이머리스 접착 전반 양호(Glass/Nylon은 Fair)."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Alkoxy(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ 739 Plastic Adhesive",
+      "product_name": "DavHave 739 Plastic Adhesive",
       "description": "중성경화 플라스틱 접착제. 플라스틱/금속 접착·실링, FIPG 가스켓 성형. 자동차 트림/가전트림/부품 접착, 플라스틱 토이 조립, 냉장고 가스켓 접착, 사인·사인레터, 압축기/기어박스/펌프 가스켓, 플래싱/벤트/거터/선박캐빈/창문 실링, 트랙터캡 방수.",
       "specs": {
         "Temperature Range,℃": "-54 to 149(177)",
@@ -279,9 +279,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Acetoxy Sealants",
-      "product_name": "DOWSIL™ 734 Flowable Sealant",
+      "product_name": "DavHave 734 Flowable Sealant",
       "description": "Acetoxy 플로어블(자기평탄화) 실란트. 틈새/크랙/간극 충전 및 커넥션·배터리 터미널 컨포멀 코팅, 압축기·기어박스·펌프 FIPG, 전기단자 포팅, 탄약 퓨즈/트레일러/트럭캡 실링.",
       "specs": {
         "Temperature Range,℃": "-57 to 177(204)",
@@ -308,7 +308,7 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Acetoxy Sealants",
       "product_name": "XIAMETER™ CTG-1890 Protective Coating",
       "description": "범용 보호코팅. 모터/전기장비 보호 및 유지보수 코팅. 수분/모래/먼지/오염으로부터 우수한 보호, 수직/상향면에 흘러내리지 않는 얇은 코팅. 모터권선/부스바/스플라인/커넥터/변압기/절연체/트레일러/트럭캡/목재전주 코팅에 사용.",
@@ -580,9 +580,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Acetoxy Sealants",
-      "product_name": "DOWSIL™ 732 Multi-Purpose Sealant",
+      "product_name": "DavHave 732 Multi-Purpose Sealant",
       "description": "Acetoxy 다목적 실란트. FDA, NSF 인증. 플래싱/벤트/플루/거터/선박 캐빈/창문/전기박스 실링, 철판 스택·덕트워크 조인트 코킹, 압축기·기어박스·펌프 포메이션 가스켓, 자동차 트림 접착 등.",
       "specs": {
         "Temperature Range,℃": "-57 to 177(204)",
@@ -821,9 +821,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Alkoxy(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ 748 Non-Corrosive Sealant",
+      "product_name": "DavHave 748 Non-Corrosive Sealant",
       "description": "비부식성 중성경화 실란트. FDA/NSF 인증. 전기 실링(전원/제어 커넥션, 모터, 커버플레이트, 계측렌즈, 레귤레이터, 접속함, 제어패널), 식품가공·운송 응용, 냉장고/냉동고 라이너 실링.",
       "specs": {
         "Temperature Range,℃": "-55 to 177(204)",
@@ -1353,7 +1353,7 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P12": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Silicone Foams(2액형 Addition Cure)",
       "product_name": "SILASTIC™ 8257 Silicone Foam(White/Black)",
       "description": "저경도(Shore00), 백색/흑색, 저밀도. 자동차 부품(진동·노이즈댐핑 씰), 전자장치 하우징, 외장조명, 가정용 가전 부품의 압축 가스켓으로 사용되는 2액형 상온경화 실리콘 폼. 1:1 혼합비, CFC-free, 저압축영구변형.",
@@ -1373,9 +1373,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Silicone Foams(2액형 Addition Cure)",
-      "product_name": "DOWSIL™ 3-8209 Silicone Foam",
+      "product_name": "DavHave 3-8209 Silicone Foam",
       "description": "저~중경도(Shore00), 중밀도 실리콘 폼. 압축 가스켓 적용.",
       "specs": {
         "Viscosity A/B, mPas": "14000/15000",
@@ -1392,9 +1392,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Silicone Foams(2액형 Addition Cure)",
-      "product_name": "DOWSIL™ 3-8219 RF Silicone Foam",
+      "product_name": "DavHave 3-8219 RF Silicone Foam",
       "description": "중경도(Shore00), 중~고밀도, 흐름 감소로 수직면 적용에 유리한 실리콘 폼.",
       "specs": {
         "Viscosity A/B, mPas": "21000/40000",
@@ -1608,9 +1608,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "High-Temperature Acetoxy Sealants",
-      "product_name": "DOWSIL™ AP Silicone Adhesive/Sealant",
+      "product_name": "DavHave AP Silicone Adhesive/Sealant",
       "description": "고온 저항 접착/실란트. 315℃까지 노출되는 실링·접착 적용. 화로/플랜지 파이프 조인트/접근도어/오븐벨트/산업용 오븐·보일러/합판건조오븐/가스어플라이언스 배그필터·연통 실링, 전기전자장비 접착.",
       "specs": {
         "Temperature Range,℃": "-65 to 260(315)",
@@ -1636,9 +1636,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "High-Temperature Acetoxy Sealants",
-      "product_name": "DOWSIL™ 736 Heat Resistant Sealant",
+      "product_name": "DavHave 736 Heat Resistant Sealant",
       "description": "고온 저항 실란트(350℃). 오븐/쿠커 등 가열설비, 자동차 오일/냉각수 실링에 사용.",
       "specs": {
         "Temperature Range,℃": "-50 to 275(350)",
@@ -1665,9 +1665,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Alkoxy(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ 739 Plastic Adhesive",
+      "product_name": "DavHave 739 Plastic Adhesive",
       "description": "중성경화 플라스틱 접착제. 플라스틱/금속 접착·실링, FIPG 가스켓 성형. 자동차 트림/가전트림/부품 접착, 플라스틱 토이 조립, 냉장고 가스켓 접착, 사인·사인레터, 압축기/기어박스/펌프 가스켓, 플래싱/벤트/거터/선박캐빈/창문 실링, 트랙터캡 방수.",
       "specs": {
         "Temperature Range,℃": "-54 to 149(177)",
@@ -1864,7 +1864,7 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "크린룸 실란트",
       "product_name": "SE5088",
       "description": "1액형 크린룸 실란트. 반도체 공정 및 클린룸 각종 조인트 실링에 사용.",
@@ -2047,7 +2047,7 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "2액형 Alkoxy/1액형 Oxime",
       "product_name": "SILASTIC™ Q3-3636 Adhesive",
       "description": "상온 고속경화, 내구성 접착, 고온 운전시 중량손실(포깅) 감소, 빠른 조립공정, 다양한 기재 접착, 외부→내부 아닌 전체 동시경화, 비습도경화 민감. 헤드램프/포그램프 폴리카보네이트·유리 렌즈를 리플렉터 하우징에 접합, 오븐/세라믹호브 가전 접착.",
@@ -2089,9 +2089,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P22": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Cleaners",
-      "product_name": "DOWSIL™ DS-1000 Aqueous Silicone Cleaner",
+      "product_name": "DavHave DS-1000 Aqueous Silicone Cleaner",
       "description": "미경화 실리콘용 수성 클리너. 실리콘 오일/그리스/미경화 엘라스토머 효과적 유화, 넓은 범위 적용 탈지제, EU 계면활성제 생분해성 규정 준수, 불연성.",
       "specs": {},
       "standards": [
@@ -2105,9 +2105,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P24": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Cleaners",
-      "product_name": "DOWSIL™ DS-1000 Aqueous Silicone Cleaner",
+      "product_name": "DavHave DS-1000 Aqueous Silicone Cleaner",
       "description": "미경화 실리콘용 수성 클리너. 실리콘 오일/그리스/미경화 엘라스토머 효과적 유화, 넓은 범위 적용 탈지제, EU 계면활성제 생분해성 규정 준수, 불연성.",
       "specs": {},
       "standards": [
@@ -2121,9 +2121,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P29": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "구조용 실란트",
-      "product_name": "DOWSIL™ 983",
+      "product_name": "DavHave 983",
       "description": "2액형 구조용 실리콘 실란트. 빠른 경화 속도로 공장 글레이징 공법에 적합하며, 우수한 강도와 열적 안정성(-50~150℃)을 발휘한다. 내후성 및 내자외선성이 우수하고 ASTM C1184 규격을 만족한다.",
       "specs": {
         "경도(Shore A)": "35-45",
@@ -2149,9 +2149,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "커튼월 공법에서 금속 구조 프레임에 유리 패널을 구조적으로 접합할 때 사용. 다우케미칼 구조용 실란트 중 가장 오래된 적용 실적을 가진 제품군."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "욕조용 실란트",
-      "product_name": "DOWSIL™ YOKJO SEAL",
+      "product_name": "DavHave YOKJO SEAL",
       "description": "1액형 항균 실리콘 실란트. 욕실·주방 등 내곰팡이성이 요구되는 조인트 실링에 사용. 곰팡이 방지제 함유, 건축 자재에 대한 부식성 없음. 단, 복층유리 직접 인접 구간에는 제한.",
       "specs": {
         "경도(Shore A)": "10-20",
@@ -2170,9 +2170,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "제한사항: 복층유리 직접 인접 구간 사용 불가."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Acetoxy Sealants",
-      "product_name": "DOWSIL™ 786 Silicone Sealant",
+      "product_name": "DavHave 786 Silicone Sealant",
       "description": "Acetoxy 방곰팡이(Mildew-resistant) 실내 실링재. 고습도 노출 환경 실내 실링, 욕조/싱크/배관 설비 및 내벽 실링에 사용.",
       "specs": {
         "Temperature Range,℃": "-57 to 177(204)",
@@ -2324,9 +2324,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P30": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "일반 실란트",
-      "product_name": "DOWSIL™ D-N",
+      "product_name": "DavHave D-N",
       "description": "1액형 범용 실리콘 실란트. 프레임 조립 실링, 실내 각종 범용 조인트 실링에 사용. ±20% 움직임 허용치, 열적 안정성(-50~150℃), 내후성·내자외선성.",
       "specs": {
         "경도(Shore A)": "27-32",
@@ -2346,9 +2346,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "일반 실란트",
-      "product_name": "DOWSIL™ D-N Prime",
+      "product_name": "DavHave D-N Prime",
       "description": "1액형 친환경 범용 실란트. D-N과 같은 용도이며 TVOC 배출량을 최소화한 친환경 성능이 특징. ±30% 움직임 허용치.",
       "specs": {
         "경도(Shore A)": "28",
@@ -2524,9 +2524,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P31": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "복층유리 2차 실란트",
-      "product_name": "DOWSIL™ 982",
+      "product_name": "DavHave 982",
       "description": "2액형 구조용 복층유리 실리콘 실란트. 구조용 글레이징 복층유리 2차 실링에 사용. 빠른 경화 속도, 우수한 강도·열적 안정성(-50~150℃), 내후성·내자외선성, 국내 복층유리 제조 설비와 안정적 성능, 다양한 단열간봉과 우수한 상응성.",
       "specs": {
         "경도(Shore A)": "35-45",
@@ -2547,9 +2547,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "복층유리 2차 실란트",
-      "product_name": "DOWSIL™ 939",
+      "product_name": "DavHave 939",
       "description": "2액형 주거용 복층유리 실리콘 실란트. 비구조용 글레이징 복층유리 2차 실링에 사용.",
       "specs": {
         "경도(Shore A)": "52",
@@ -2566,9 +2566,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "욕조용 실란트",
-      "product_name": "DOWSIL™ YOKJO SEAL",
+      "product_name": "DavHave YOKJO SEAL",
       "description": "1액형 항균 실리콘 실란트. 욕실·주방 등 내곰팡이성이 요구되는 조인트 실링에 사용. 곰팡이 방지제 함유, 건축 자재에 대한 부식성 없음. 단, 복층유리 직접 인접 구간에는 제한.",
       "specs": {
         "경도(Shore A)": "10-20",
@@ -2954,9 +2954,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P33": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "일반 실란트",
-      "product_name": "DOWSIL™ 1001",
+      "product_name": "DavHave 1001",
       "description": "1액형 페리미터 실리콘 실란트. 창호·발코니 주위 조인트 실링, 창호·발코니+골조 조인트 실링에 사용. 우수한 움직임 허용치(±50%), 열적 안정성(-50~150℃), 내후성·내자외선성.",
       "specs": {
         "경도(Shore A)": "31",
@@ -2976,9 +2976,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "우레탄 실란트",
-      "product_name": "DOWSIL™ 1001PU",
+      "product_name": "DavHave 1001PU",
       "description": "2액형 폴리우레탄 실란트. 창호 주위 조인트 실링, 건축 토목 공사의 각종 조인트에 사용. 빠른 경화 속도, 우수한 열적 안정성.",
       "specs": {
         "경도(Shore A)": "27-32",
@@ -3147,9 +3147,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P34": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "구조용 실란트",
-      "product_name": "DOWSIL™ 983",
+      "product_name": "DavHave 983",
       "description": "2액형 구조용 실리콘 실란트. 빠른 경화 속도로 공장 글레이징 공법에 적합하며, 우수한 강도와 열적 안정성(-50~150℃)을 발휘한다. 내후성 및 내자외선성이 우수하고 ASTM C1184 규격을 만족한다.",
       "specs": {
         "경도(Shore A)": "35-45",
@@ -3175,9 +3175,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "커튼월 공법에서 금속 구조 프레임에 유리 패널을 구조적으로 접합할 때 사용. 다우케미칼 구조용 실란트 중 가장 오래된 적용 실적을 가진 제품군."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "구조용 실란트",
-      "product_name": "DOWSIL™ 795",
+      "product_name": "DavHave 795",
       "description": "1액형 구조용 실리콘 실란트. 1액형으로 현장 글레이징 공법에 적합하며 우수한 강도와 열적 안정성(-50~150℃), 내후성·내자외선성을 갖는다. ASTM C1184 만족, UL 인증 획득.",
       "specs": {
         "경도(Shore A)": "35",
@@ -3201,9 +3201,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "구조용 실란트",
-      "product_name": "DOWSIL™ 121",
+      "product_name": "DavHave 121",
       "description": "2액형 구조용 실리콘 실란트. 2액형 현장 듀얼 카트리지 포장으로 현장 글레이징 및 보수 작업 등 빠른 경화가 필요한 구조용 공법에 적합. 우수한 강도와 열적 안정성(-50~150℃), 내후성·내자외선성.",
       "specs": {
         "경도(Shore A)": "30-40",
@@ -3223,9 +3223,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "내후성 실란트",
-      "product_name": "DOWSIL™ 977",
+      "product_name": "DavHave 977",
       "description": "1액형 비오염성 실리콘 실란트. 석재 및 각종 금속 패널 조인트, 커튼월 조인트, Expansion 조인트, 각종 내후성 조인트에 사용. 1액형으로 간편 시공, 석재·판넬 오염 저감(ASTM C1248 만족), ±50% 움직임 허용치, -50~150℃ 열적 안정성, 내후성·내자외선성 우수.",
       "specs": {
         "경도(Shore A)": "19",
@@ -3252,10 +3252,10 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "비오염성 등급 실란트군의 대표 제품."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "내후성 실란트",
-      "product_name": "DOWSIL™ 991",
-      "description": "1액형 비오염성 실리콘 실란트. DOWSIL 977과 같은 용도의 상위 라인.",
+      "product_name": "DavHave 991",
+      "description": "1액형 비오염성 실리콘 실란트. DavHave 977과 같은 용도의 상위 라인.",
       "specs": {
         "경도(Shore A)": "24",
         "비중": "1.32",
@@ -3280,9 +3280,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "내후성 실란트",
-      "product_name": "DOWSIL™ 789",
+      "product_name": "DavHave 789",
       "description": "1액형 일반 내후성 실리콘 실란트. 커튼월 조인트, 각종 금속 패널 조인트, Expansion 조인트에 사용. 폴리카보네이트 자재에 우수한 상응성(Non-cracking), 친환경 성능 우수(TVOC 배출량 최소화).",
       "specs": {
         "경도(Shore A)": "28",
@@ -3305,10 +3305,10 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "내후성 실란트",
-      "product_name": "DOWSIL™ 791",
-      "description": "1액형 일반 내후성 실리콘 실란트. DOWSIL 789와 같은 용도 라인.",
+      "product_name": "DavHave 791",
+      "description": "1액형 일반 내후성 실리콘 실란트. DavHave 789와 같은 용도 라인.",
       "specs": {
         "경도(Shore A)": "25-30",
         "비중": "1.51",
@@ -3329,9 +3329,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "복층유리 2차 실란트",
-      "product_name": "DOWSIL™ 982",
+      "product_name": "DavHave 982",
       "description": "2액형 구조용 복층유리 실리콘 실란트. 구조용 글레이징 복층유리 2차 실링에 사용. 빠른 경화 속도, 우수한 강도·열적 안정성(-50~150℃), 내후성·내자외선성, 국내 복층유리 제조 설비와 안정적 성능, 다양한 단열간봉과 우수한 상응성.",
       "specs": {
         "경도(Shore A)": "35-45",
@@ -3354,9 +3354,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P35": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "욕조용 실란트",
-      "product_name": "DOWSIL™ YOKJO SEAL",
+      "product_name": "DavHave YOKJO SEAL",
       "description": "1액형 항균 실리콘 실란트. 욕실·주방 등 내곰팡이성이 요구되는 조인트 실링에 사용. 곰팡이 방지제 함유, 건축 자재에 대한 부식성 없음. 단, 복층유리 직접 인접 구간에는 제한.",
       "specs": {
         "경도(Shore A)": "10-20",
@@ -3760,9 +3760,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P37": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "구조용 실란트",
-      "product_name": "DOWSIL™ 983",
+      "product_name": "DavHave 983",
       "description": "2액형 구조용 실리콘 실란트. 빠른 경화 속도로 공장 글레이징 공법에 적합하며, 우수한 강도와 열적 안정성(-50~150℃)을 발휘한다. 내후성 및 내자외선성이 우수하고 ASTM C1184 규격을 만족한다.",
       "specs": {
         "경도(Shore A)": "35-45",
@@ -3788,9 +3788,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "커튼월 공법에서 금속 구조 프레임에 유리 패널을 구조적으로 접합할 때 사용. 다우케미칼 구조용 실란트 중 가장 오래된 적용 실적을 가진 제품군."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "도로 공사용 실란트",
-      "product_name": "DOWSIL™ 890SL",
+      "product_name": "DavHave 890SL",
       "description": "1액형 도로 공사용 실리콘 실란트. 콘크리트 도로·주차장·옥상 조인트, 교량 및 각종 토목공사 신축이음 조인트에 사용. 미국 연방 고속도로 재료시험(AASHTO), 항공관리국(FAA) 추천 제품. 항공유·가솔린 등에 대한 내오일성, 부식성 없음, 내구성·UV 내후성 우수, -30~180℃ 내열·내한성.",
       "specs": {
         "비중(Part A/B)": "1.26-1.34",
@@ -3812,10 +3812,10 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "1액형."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "도로 공사용 실란트",
-      "product_name": "DOWSIL™ 902RCS",
-      "description": "2액형 도로 공사용 실리콘 실란트. DOWSIL 890SL과 동일 용도의 2액형 라인.",
+      "product_name": "DavHave 902RCS",
+      "description": "2액형 도로 공사용 실리콘 실란트. DavHave 890SL과 동일 용도의 2액형 라인.",
       "specs": {
         "비중(Part A/B)": "1.3 / 1.3",
         "Tack Free Time": "50 min",
@@ -3836,9 +3836,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "2액형."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "우레탄 실란트",
-      "product_name": "DOWSIL™ 1001PU",
+      "product_name": "DavHave 1001PU",
       "description": "2액형 폴리우레탄 실란트. 창호 주위 조인트 실링, 건축 토목 공사의 각종 조인트에 사용. 빠른 경화 속도, 우수한 열적 안정성.",
       "specs": {
         "경도(Shore A)": "27-32",
@@ -3859,9 +3859,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "실리콘이 아닌 폴리우레탄 2액형 실란트."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Hot-Melt(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ HM-2500 Assembly Sealant",
+      "product_name": "DavHave HM-2500 Assembly Sealant",
       "description": "가장 빠른 그린스트렝스 형성. 100% 실리콘, 고점도로 흐름 저항·재료손실 감소, 우수한 투명도. 즉시 접착·높은 그린스트렝스가 필요한 조립/본딩/실링/가스켓팅 OEM 적용에 사용.",
       "specs": {
         "Specific Gravity": "1.08",
@@ -3886,9 +3886,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "프라이머리스 접착 대부분 기재에 Excellent."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Hot-Melt(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ HM-2510 Assembly Sealant",
+      "product_name": "DavHave HM-2510 Assembly Sealant",
       "description": "높은 강건성, 다목적 100% 실리콘 실란트, 고점도로 흐름 저항·재료손실 감소, 우수한 투명도.",
       "specs": {
         "Specific Gravity": "1.08",
@@ -3968,9 +3968,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P39": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "구조용 실란트",
-      "product_name": "DOWSIL™ 983",
+      "product_name": "DavHave 983",
       "description": "2액형 구조용 실리콘 실란트. 빠른 경화 속도로 공장 글레이징 공법에 적합하며, 우수한 강도와 열적 안정성(-50~150℃)을 발휘한다. 내후성 및 내자외선성이 우수하고 ASTM C1184 규격을 만족한다.",
       "specs": {
         "경도(Shore A)": "35-45",
@@ -3996,9 +3996,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "커튼월 공법에서 금속 구조 프레임에 유리 패널을 구조적으로 접합할 때 사용. 다우케미칼 구조용 실란트 중 가장 오래된 적용 실적을 가진 제품군."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Alkoxy(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ 3559 Neutral Silicone Adhesive Sealant",
+      "product_name": "DavHave 3559 Neutral Silicone Adhesive Sealant",
       "description": "논세그 페이스트. 중성경화와 빠른 기계적 물성 형성이 필요한 유연하지만 구조적으로 강한 접착.",
       "specs": {
         "Temperature Range,℃": "-40 to 180",
@@ -4021,9 +4021,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Primers",
-      "product_name": "DOWSIL™ PR-1200 RTV Prime Coat",
+      "product_name": "DavHave PR-1200 RTV Prime Coat",
       "description": "다양한 난접착 기재(조적/목재/화강암/금속/유리/세라믹/플라스틱/고무/코팅)에 대한 실란트 접착력을 크게 향상. 투명/레드 색상 제공.",
       "specs": {},
       "standards": [],
@@ -4033,10 +4033,10 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Primers",
-      "product_name": "DOWSIL™ 1200 OS Primer Clear",
-      "description": "수분경화형 RTV 및 열경화형 실리콘 모두에 유용. 저분자 실리콘 플루이드에 희석, 저VOC(유럽연합 포함 다수 국제규정 충족). DOWSIL P5200 Adhesion Promoter와 유사. 세라믹/유리/목재/조적/구조용 플라스틱(FR-4 포함)/다수 금속에 RTV·열경화 실리콘 접착력 향상.",
+      "product_name": "DavHave 1200 OS Primer Clear",
+      "description": "수분경화형 RTV 및 열경화형 실리콘 모두에 유용. 저분자 실리콘 플루이드에 희석, 저VOC(유럽연합 포함 다수 국제규정 충족). DavHave P5200 Adhesion Promoter와 유사. 세라믹/유리/목재/조적/구조용 플라스틱(FR-4 포함)/다수 금속에 RTV·열경화 실리콘 접착력 향상.",
       "specs": {},
       "standards": [
         "저VOC 국제 규정(EU 포함)"
@@ -4157,9 +4157,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P40": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Acetoxy Sealants",
-      "product_name": "DOWSIL™ 732 Multi-Purpose Sealant",
+      "product_name": "DavHave 732 Multi-Purpose Sealant",
       "description": "Acetoxy 다목적 실란트. FDA, NSF 인증. 플래싱/벤트/플루/거터/선박 캐빈/창문/전기박스 실링, 철판 스택·덕트워크 조인트 코킹, 압축기·기어박스·펌프 포메이션 가스켓, 자동차 트림 접착 등.",
       "specs": {
         "Temperature Range,℃": "-57 to 177(204)",
@@ -4187,9 +4187,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "프라이머리스 접착 전반 양호(Glass/Nylon은 Fair)."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Alkoxy(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ 739 Plastic Adhesive",
+      "product_name": "DavHave 739 Plastic Adhesive",
       "description": "중성경화 플라스틱 접착제. 플라스틱/금속 접착·실링, FIPG 가스켓 성형. 자동차 트림/가전트림/부품 접착, 플라스틱 토이 조립, 냉장고 가스켓 접착, 사인·사인레터, 압축기/기어박스/펌프 가스켓, 플래싱/벤트/거터/선박캐빈/창문 실링, 트랙터캡 방수.",
       "specs": {
         "Temperature Range,℃": "-54 to 149(177)",
@@ -4213,9 +4213,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Alkoxy(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ 1080 Oxime Sealant",
+      "product_name": "DavHave 1080 Oxime Sealant",
       "description": "FIPG(성형 인시츄 가스켓)용. 이종 금속·부식 민감 표면(크롬/구리/스틸) 실링에 적합.",
       "specs": {
         "Temperature Range,℃": "-40 to 150",
@@ -4237,9 +4237,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Hot-Melt(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ HM-2500 Assembly Sealant",
+      "product_name": "DavHave HM-2500 Assembly Sealant",
       "description": "가장 빠른 그린스트렝스 형성. 100% 실리콘, 고점도로 흐름 저항·재료손실 감소, 우수한 투명도. 즉시 접착·높은 그린스트렝스가 필요한 조립/본딩/실링/가스켓팅 OEM 적용에 사용.",
       "specs": {
         "Specific Gravity": "1.08",
@@ -4264,9 +4264,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": "프라이머리스 접착 대부분 기재에 Excellent."
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Hot-Melt(Neutral-Cure) Sealants",
-      "product_name": "DOWSIL™ HM-2510 Assembly Sealant",
+      "product_name": "DavHave HM-2510 Assembly Sealant",
       "description": "높은 강건성, 다목적 100% 실리콘 실란트, 고점도로 흐름 저항·재료손실 감소, 우수한 투명도.",
       "specs": {
         "Specific Gravity": "1.08",
@@ -4290,9 +4290,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Silicone Foams(2액형 Addition Cure)",
-      "product_name": "DOWSIL™ 3-8209 Silicone Foam",
+      "product_name": "DavHave 3-8209 Silicone Foam",
       "description": "저~중경도(Shore00), 중밀도 실리콘 폼. 압축 가스켓 적용.",
       "specs": {
         "Viscosity A/B, mPas": "14000/15000",
@@ -4309,9 +4309,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Silicone Foams(2액형 Addition Cure)",
-      "product_name": "DOWSIL™ 3-8219 RF Silicone Foam",
+      "product_name": "DavHave 3-8219 RF Silicone Foam",
       "description": "중경도(Shore00), 중~고밀도, 흐름 감소로 수직면 적용에 유리한 실리콘 폼.",
       "specs": {
         "Viscosity A/B, mPas": "21000/40000",
@@ -4328,9 +4328,9 @@ export const SEALANT_REFS_BY_ID = {
       "notes": ""
     },
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Silicone Foams(2액형 Addition Cure)",
-      "product_name": "DOWSIL™ 3-8259 RF Silicone Foam(Gray/Dark Gray)",
+      "product_name": "DavHave 3-8259 RF Silicone Foam(Gray/Dark Gray)",
       "description": "중경도(Shore00), 회색/진회색, 고밀도, 흐름 감소로 수직면 적용에 유리.",
       "specs": {
         "Viscosity A/B, mPas": "Gray 68000/63000, Dark Gray 64000/62000",
@@ -4349,10 +4349,10 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P41": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "도로 공사용 실란트",
-      "product_name": "DOWSIL™ 902RCS",
-      "description": "2액형 도로 공사용 실리콘 실란트. DOWSIL 890SL과 동일 용도의 2액형 라인.",
+      "product_name": "DavHave 902RCS",
+      "description": "2액형 도로 공사용 실리콘 실란트. DavHave 890SL과 동일 용도의 2액형 라인.",
       "specs": {
         "비중(Part A/B)": "1.3 / 1.3",
         "Tack Free Time": "50 min",
@@ -4724,9 +4724,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P50": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Cleaners",
-      "product_name": "DOWSIL™ DS-1000 Aqueous Silicone Cleaner",
+      "product_name": "DavHave DS-1000 Aqueous Silicone Cleaner",
       "description": "미경화 실리콘용 수성 클리너. 실리콘 오일/그리스/미경화 엘라스토머 효과적 유화, 넓은 범위 적용 탈지제, EU 계면활성제 생분해성 규정 준수, 불연성.",
       "specs": {},
       "standards": [
@@ -4809,9 +4809,9 @@ export const SEALANT_REFS_BY_ID = {
   ],
   "P52": [
     {
-      "company": "Dow / 한국다우케미칼",
+      "company": "Dav / 한국다우케미칼",
       "line_or_series": "Primers",
-      "product_name": "DOWSIL™ PR-2260 Prime Coat",
+      "product_name": "DavHave PR-2260 Prime Coat",
       "description": "실란 커플링제 및 기타 활성성분 희석 용액. 다수 금속/세라믹/일부 플라스틱에 RTV·열경화 실리콘 접착/본딩 향상.",
       "specs": {},
       "standards": [],

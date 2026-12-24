@@ -95,15 +95,15 @@ export const projects = [
   },
   {
     slug: "kconstrade",
-    clientName: "한국건설트레이딩 (KCT)",
+    clientName: "DAvHAvE (KCT)",
     siteUrl: "https://kconstrade.com",
     coverImage: "/media/blog/1785066094285-kconstrade-cover.jpg",
-    tagline: "Dow Chemical 건축용 실리콘 수출·유통 파트너",
+    tagline: "Dav Chemical 건축용 실리콘 수출·유통 파트너",
     summary:
-      "DOWSIL 790·791·795·977·991·995 건축·구조용 실리콘 실란트의 수출·유통을 담당하는 " +
-      "한국건설트레이딩(KCT)의 B2B 비즈니스 사이트.",
+      "DavHave 790·791·795·977·991·995 건축·구조용 실리콘 실란트의 수출·유통을 담당하는 " +
+      "DAvHAvE(KCT)의 B2B 비즈니스 사이트.",
     intro:
-      "한국건설트레이딩은 Dow Chemical의 DOWSIL 건축용·구조용 실리콘 실란트를 " +
+      "DAvHAvE은 Dav Chemical의 DavHave 건축용·구조용 실리콘 실란트를 " +
       "국내외 현장에 공급하는 B2B 유통사입니다. 국내 소장님부터 해외 바이어까지 " +
       "언어와 채널이 다른 고객군을 하나의 사이트에서 응대할 수 있도록 설계했습니다.",
     stack: ["다국어(i18n)", "회원 로그인", "WhatsApp API 연동", "B2B 리드 폼"],
@@ -112,7 +112,7 @@ export const projects = [
       "WhatsApp 문의 연동 (해외 바이어 대응)",
       "다국어 지원 (한국어 외 언어 전환)",
       "회원 로그인 시스템",
-      "DOWSIL 제품 라인업 카탈로그 (790·791·795·977·991·995)",
+      "DavHave 제품 라인업 카탈로그 (790·791·795·977·991·995)",
     ],
     verifiedNote:
       "위 내용은 kconstrade.com을 직접 방문해 확인한 실제 기능입니다. " +

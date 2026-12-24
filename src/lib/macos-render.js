@@ -1916,7 +1916,7 @@ export default {
         <button class="traffic-btn traffic-min" onclick="minimizeApp('calc')">−</button>
         <button class="traffic-btn traffic-max" onclick="maximizeApp('calc')">+</button>
       </div>
-      <div class="window-title">KCT Silicon Suite — Dow Chemical Structural Calculator</div>
+      <div class="window-title">KCT Silicon Suite — Dav Chemical Structural Calculator</div>
     </div>
     <div class="window-body">
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
@@ -2204,7 +2204,7 @@ Type "help" for a list of commands.
       },
       {
         id: 'note-2',
-        title: "Dow Chemical 실리콘 구조 바이트 공식",
+        title: "Dav Chemical 실리콘 구조 바이트 공식",
         date: "2026.09.25",
         content: "ASTM C1401 기준 구조용 실리콘 바이트 산정 공식:\\\\n\\\\nB = (W * a) / (2 * Fd)\\\\n\\\\n여기서 W는 설계 풍하중(kPa), a는 유리 단변 길이(mm), Fd는 설계 허용 응력(통상 140 kPa)입니다. ASTM 규정에 따라 어떠한 경우에도 6.0mm 미만은 허용되지 않습니다."
       }
@@ -2213,7 +2213,7 @@ Type "help" for a list of commands.
     const DEFAULT_FILES = [
       { id: 'f1', name: 'Curtain_Wall_Detail.jpg', type: 'image', url: 'https://macos27.kimi.page/photo-4.jpg', size: '395 KB' },
       { id: 'f2', name: 'Yosemite_Sunrise.jpg', type: 'image', url: 'https://macos27.kimi.page/photo-1.jpg', size: '708 KB' },
-      { id: 'f3', name: 'KCT_Silicon_Spec.txt', type: 'text', content: 'Dow Chemical 6대 실리콘 공학 연산 규격서 v2.4\\\\n- 풍하중 바이트 공식: B = (W * a) / (2 * Fd)\\\\n- 글루라인 최소 기준: G >= 6.0mm', size: '12 KB' }
+      { id: 'f3', name: 'KCT_Silicon_Spec.txt', type: 'text', content: 'Dav Chemical 6대 실리콘 공학 연산 규격서 v2.4\\\\n- 풍하중 바이트 공식: B = (W * a) / (2 * Fd)\\\\n- 글루라인 최소 기준: G >= 6.0mm', size: '12 KB' }
     ];
 
     const PHOTOS_DATA = [
@@ -2906,7 +2906,7 @@ export default {
     return env.ASSETS.fetch(request);
   }
 };\`,
-      'silicone.ts': \`// Dow Chemical & ASTM C1401 Structural Silicone Calculator
+      'silicone.ts': \`// Dav Chemical & ASTM C1401 Structural Silicone Calculator
 export function calculateSiliconeBite(windLoadKpa: number, shortSpanMm: number, fdKpa = 140): number {
   // Formula: B = (W * a) / (2 * Fd)
   const bite = (windLoadKpa * shortSpanMm) / (2 * fdKpa);
@@ -2929,7 +2929,7 @@ class ASTMSpecimen:
       'README.md': \`# DAVHAVE Precision Engineering Studio
 High-Performance Edge Systems & Industrial Computing.
 - 0ms Cold Start Edge Workers
-- Dow Chemical Structural Silicone Computing
+- Dav Chemical Structural Silicone Computing
 - ASTM D638 / C1401 Physical Specimen Lab\`
     };
 

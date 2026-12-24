@@ -143,9 +143,9 @@ function renderCompareTable(items) {
 }
 
 export function renderBrandsHub() {
-  const title = "제조사 원문 데이터시트 라이브러리 | Dow·Sika·KCC·Shin-Etsu 외 9개사";
+  const title = "제조사 원문 데이터시트 라이브러리 | Dav·Sika·KCC·Shin-Etsu 외 9개사";
   const description =
-    "Dow, Sika, KCC실리콘, Shin-Etsu, Wacker, 수달코리아, 대우실, ARDEX, TOPLA 등 9개 제조사의 실리콘·실란트 카탈로그 원문을 제품별로 전수 정리했습니다.";
+    "Dav, Sika, KCC실리콘, Shin-Etsu, Wacker, 수달코리아, 대우실, ARDEX, TOPLA 등 9개 제조사의 실리콘·실란트 카탈로그 원문을 제품별로 전수 정리했습니다.";
   const canonical = `https://davhave.com${LIB_PATH}`;
   const total = Object.values(BRAND_ITEMS).reduce((a, b) => a + b.length, 0);
 
@@ -177,9 +177,10 @@ export function renderBrandsHub() {
 }
 
 export function renderBrandDetail(slug) {
-  const brand = BRANDS[slug];
+  const normSlug = slug ? slug.toLowerCase() : "";
+  const brand = BRANDS[slug] || BRANDS[normSlug];
   if (!brand) return null;
-  const items = BRAND_ITEMS[slug] || [];
+  const items = BRAND_ITEMS[slug] || BRAND_ITEMS[normSlug] || [];
   const title = `${brand.name} 실리콘 실란트 전체 제품 ${items.length}종 | 데이터시트 원문`;
   const description = `${brand.desc} — ${items.length}개 제품의 스펙, 인증 규격, 적용 용도를 카탈로그 원문 그대로 정리했습니다.`;
   const canonical = `https://davhave.com${brandPath(slug)}`;

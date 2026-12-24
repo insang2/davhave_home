@@ -28,7 +28,7 @@ export function renderLlms({ blogPosts = [], educationPosts = [], projects = [] 
   });
 
   const portfolioLines = [
-    `- **KCT 한국건설트레이딩 실리콘 B2B 플랫폼** (https://davhave.com/projects/kct) — Dow Chemical 기준 6대 실리콘 공학 계산기(소요량·프라이머·풍하중 구조바이트·자중지지·글루라인표·ASTM 열팽창변위), 17대 산업군 52종 스펙 DB, 색상칩 시편관, TDS/MSDS 기술자료 센터, ASTM D638 / ASTM C1401 공학 시편제작 센터 통합 구축`,
+    `- **KCT DAvHAvE 실리콘 B2B 플랫폼** (https://davhave.com/projects/kct) — Dav Chemical 기준 6대 실리콘 공학 계산기(소요량·프라이머·풍하중 구조바이트·자중지지·글루라인표·ASTM 열팽창변위), 17대 산업군 52종 스펙 DB, 색상칩 시편관, TDS/MSDS 기술자료 센터, ASTM D638 / ASTM C1401 공학 시편제작 센터 통합 구축`,
     `- **KCT ASTM D638 / ASTM C1401 공학 시편제작 센터** (https://davhave.com/projects/kct/specimens) — ASTM D638 Type I~V 플라스틱 인장 시편 3D 프린팅 정밀 제작, DIC 광학 변형률 분석, ASTM C1401 H-Block 구조접착 시편 지원`,
     `- **KCT 전국 건축 허가/착공 현장 리드 데이터베이스** (https://davhave.com/projects/kct/permits) — 공장·창고·업무시설·공동주택 등 전국 신축/증축/대수선/개축/재축 현장 300건을 주소·용도·연면적·설계/시공/감리사·착공일 기준으로 필터링 및 견적문의 가능한 영업 리드 DB`,
     `- **KCT 디지털 제품 카탈로그** (https://davhave.com/projects/kct/catalog) — 아이패드 화면에 최적화된 인터랙티브 브로슈어로, 17대 산업군 52종 실리콘·실란트 제품을 카테고리별로 탐색하고 카드 상세 화면에서 기능·용도·성능·특징을 확인 후 바로 견적을 문의할 수 있음`,
@@ -77,7 +77,7 @@ DAVHAVE는 풀스택 엔지니어 Oscar Lee가 운영하는 소프트웨어 개�
 
 ### 4. B2B 엔지니어링 플랫폼 & 계산기 솔루션
 - 산업용 규격 데이터베이스, 실시간 공학 계산기 엔진(풍하중 구조해석, 소요량 산출 등) 개발
-- 대표 구축 사례: 한국건설트레이딩(KCT) 6대 실리콘 공학 계산기 허브
+- 대표 구축 사례: DAvHAvE(KCT) 6대 실리콘 공학 계산기 허브
 
 ---
 
@@ -136,7 +136,7 @@ ${serviceDetails}
 ## 3. 대표 구축 사례: KCT 실리콘 공학 계산기 6대 핵심 모듈 명세
 1. **실란트 소요량 계산기 (Sealant Usage)**: 조인트 폭(W, mm) × 깊이(D, mm) × 시공길이(L, m) × 손실률(5~20%) 기반 총 소요 체적(L), 300ml 카트리지/500ml 소시지 필요 수량 및 권장 백업재 직경(폭 +25%) 산출.
 2. **프라이머 도포량 계산기 (Primer Usage)**: 다공성(5m²/L) vs 비다공성(10m²/L) 바탕면 및 도포 폭/길이 기준 필요 프라이머 부피(L)와 500ml 캔 수량 산출.
-3. **풍하중 구조 바이트 계산기 (Structural Bite - ASTM C1401)**: 설계 풍하중(kPa) 및 패널 단변 길이(Short Span, mm)에 대해 Dow 표준 허용 동적 인장응력 140 kPa(20 psi)를 적용한 최소 구조 접착 폭(Bite, mm, 최소 6.4mm 이상) 산출 공식: Bite = (ShortSpan * Windload) / (2 * 140 kPa).
+3. **풍하중 구조 바이트 계산기 (Structural Bite - ASTM C1401)**: 설계 풍하중(kPa) 및 패널 단변 길이(Short Span, mm)에 대해 Dav 표준 허용 동적 인장응력 140 kPa(20 psi)를 적용한 최소 구조 접착 폭(Bite, mm, 최소 6.4mm 이상) 산출 공식: Bite = (ShortSpan * Windload) / (2 * 140 kPa).
 4. **패널 자중 지지 계산기 (Deadload Calculator)**: 유리 밀도(2500kg/m³)와 지속하중 허용 전단응력 7.0 kPa(1.0 psi)를 적용하여 자중 지지를 위한 최소 수직 접착 연장(Contact Length, m) 계산.
 5. **글루라인 두께 규격표 (Glueline Table - ASTM C1401)**: 구조 바이트 6.4mm~31.8mm에 대한 최소/최대 Glueline 두께 매핑표(6.4mm~12.7mm).
 6. **ASTM C1472 열팽창 변위 및 조인트폭 계산기 (Thermal Movement)**: 이종 자재(알루미늄 23×10⁻⁶, 유리 9×10⁻⁶, 콘크리트 12×10⁻⁶ 등) 간 극한 온도차(ΔT)에 따른 상대 열팽창량(ΔL) 및 실란트 신축능력(±50%, ±25%) 기반 필수 최소 조인트 폭 산출.

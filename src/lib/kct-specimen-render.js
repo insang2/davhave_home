@@ -5,13 +5,13 @@ export function renderKctSpecimenPage() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>공학 시편제작 센터 | ASTM D638 고분자 인장 시편 & ASTM C1401 구조 실리콘 시험체 종합 기술 백서 - KCT 한국건설트레이딩</title>
+  <title>공학 시편제작 센터 | ASTM D638 고분자 인장 시편 & ASTM C1401 구조 실리콘 시험체 종합 기술 백서 - KCT DAvHAvE</title>
   <meta name="description" content="ASTM D638 주요 측정값, Type I~V 시편 유형, 계산 및 결과 설명, 12대 FAQ, ASTM C1401/C1135 구조용 실리콘 H-Block 접착 시험체 및 DIC(Digital Image Correlation) 광학 변형률 분석 종합 기술 가이드.">
   <meta name="keywords" content="ASTM D638, ASTM D638 주요 측정값, ASTM D638 시편 유형, ASTM C1401, ASTM C1135, ASTM D412, ASTM D882, ASTM D3039, 인장 시편 제작, 3D프린팅 시편, PLA시편, DIC 변형률분석, 인스트론, 만능재료시험기, 구조용 실리콘 H-Block, KCT">
   
   <link rel="canonical" href="https://davhave.com/projects/kct/specimens">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="공학 시편제작 센터 | ASTM D638 & ASTM C1401 - KCT 한국건설트레이딩">
+  <meta property="og:title" content="공학 시편제작 센터 | ASTM D638 & ASTM C1401 - KCT DAvHAvE">
   <meta property="og:description" content="ASTM D638 Type I~V 플라스틱 인장 시편 및 실리콘 구조 접착 시험체 3D 프린팅 정밀 제작 및 UTM 시험 지원.">
   <meta property="og:url" content="https://davhave.com/projects/kct/specimens">
   
@@ -645,7 +645,7 @@ export function renderKctSpecimenPage() {
         <a href="/projects/kct/permits"><i class="bi bi-building-check"></i> 허가/착공 현장DB</a>
         <a href="/projects/kct/catalog"><i class="bi bi-grid-3x3-gap-fill"></i> 디지털 카탈로그</a>
         <a href="/projects/kct#calculator"><i class="bi bi-calculator"></i> 6대 계산기</a>
-        <a href="mailto:sales@kconstrade.com"><i class="bi bi-envelope"></i> sales@kconstrade.com</a>
+        <a href="mailto:비공개"><i class="bi bi-envelope"></i> 비공개</a>
       </div>
     </div>
   </div>
@@ -654,7 +654,7 @@ export function renderKctSpecimenPage() {
   <header>
     <div class="container nav-inner">
       <a href="/projects/kct" class="brand-logo">
-        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">한국건설트레이딩</span>
+        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">DAvHAvE</span>
         <span class="brand-badge">SPECIMEN LAB</span>
       </a>
 
@@ -1176,7 +1176,7 @@ export function renderKctSpecimenPage() {
           <div class="wp-icon-ring" style="background:rgba(30,58,138,0.08); color:var(--primary);"><i class="bi bi-building"></i></div>
           <div class="wp-title-wrap">
             <h3>ASTM C1401 표준 개요 & 구조용 실리콘 핵심 설계 수식</h3>
-            <p>Standard Guide for Structural Sealant Glazing (ASTM C1401 / Dow Chemical Engineering Standard)</p>
+            <p>Standard Guide for Structural Sealant Glazing (ASTM C1401 / Dav Chemical Engineering Standard)</p>
           </div>
         </div>
 
@@ -1187,7 +1187,7 @@ export function renderKctSpecimenPage() {
 
           <h4>1. 동적 풍하중 지지를 위한 최소 구조 바이트 (Structural Bite, B)</h4>
           <p>
-            유리 패널 단변 길이(W<sub>short</sub>)와 설계 풍하중(P<sub>wind</sub>)을 바탕으로, Dow Chemical 표준 허용 동적 인장응력 <strong>140 kPa (20 psi, 안전율 2.5~3.0)</strong>를 적용하여 최소 접착 폭을 산출합니다.
+            유리 패널 단변 길이(W<sub>short</sub>)와 설계 풍하중(P<sub>wind</sub>)을 바탕으로, Dav Chemical 표준 허용 동적 인장응력 <strong>140 kPa (20 psi, 안전율 2.5~3.0)</strong>를 적용하여 최소 접착 폭을 산출합니다.
           </p>
           <div class="formula-box">
             <div class="formula-title"><i class="bi bi-shield-check"></i> ASTM C1401 풍하중 구조 바이트 산출식 (Trapezoidal Load Method)</div>
@@ -1230,7 +1230,7 @@ export function renderKctSpecimenPage() {
 
           <h4>4. ASTM C1135 H-Block 구조 접착 인장 시험체 (50 × 12 × 12 mm)</h4>
           <p>
-            구조용 실리콘(Dow DOWSIL™ 983 / 995 등)의 실제 접착 성능을 공인 검증하기 위해 50 mm 길이, 12 mm 폭, 12 mm 두께의 H형 실리콘 비드를 2조의 아노다이징 알루미늄 및 유리 사이에 타설한 시험체입니다.
+            구조용 실리콘(Dav DavHave 983 / 995 등)의 실제 접착 성능을 공인 검증하기 위해 50 mm 길이, 12 mm 폭, 12 mm 두께의 H형 실리콘 비드를 2조의 아노다이징 알루미늄 및 유리 사이에 타설한 시험체입니다.
           </p>
           <ul style="padding-left:1.2rem; color:var(--gray-700); font-size:0.92rem; line-height:1.75;">
             <li><strong>시험 속도 (ASTM C1135):</strong> 만능재료시험기(UTM)에서 <strong>12.5 mm/min</strong> 일정한 속도로 인장 하중 인가.</li>
@@ -1339,7 +1339,7 @@ export function renderKctSpecimenPage() {
               <option value="PLA">eSUN PLA+ (고강도 엔지니어링 필라멘트, 100% Infill)</option>
               <option value="ABS">ABS / ASA (내열·내충격 고분자)</option>
               <option value="PA12">PA12 탄소섬유 복합재 (Carbon Fiber)</option>
-              <option value="SILICONE">구조용 실리콘 몰딩 (Dow DOWSIL™ 983 / 791)</option>
+              <option value="SILICONE">구조용 실리콘 몰딩 (Dav DavHave 983 / 791)</option>
             </select>
           </div>
 
@@ -1743,13 +1743,13 @@ export function renderKctSpecimenPage() {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h5 style="color:var(--white); font-size:1.2rem; font-weight:900;">KCT 한국건설트레이딩</h5>
+          <h5 style="color:var(--white); font-size:1.2rem; font-weight:900;">KCT DAvHAvE</h5>
           <p style="color:var(--gray-400); line-height:1.7; margin-bottom:1.2rem;">
-            Dow Chemical 실란트 전문 공급 및 ASTM D638 / C1401 공학 시편 정밀 제작, 6대 실리콘 공학 계산기 허브를 지원하는 B2B 엔지니어링 플랫폼입니다.
+            Dav Chemical 실란트 전문 공급 및 ASTM D638 / C1401 공학 시편 정밀 제작, 6대 실리콘 공학 계산기 허브를 지원하는 B2B 엔지니어링 플랫폼입니다.
           </p>
           <div style="font-size:0.82rem; color:var(--gray-500);">
-            <div><strong>사업자등록번호:</strong> 371-07-03719</div>
-            <div><strong>기술상담:</strong> sales@kconstrade.com</div>
+            <div><strong>사업자등록번호:</strong> 비공개</div>
+            <div><strong>기술상담:</strong> 비공개</div>
           </div>
         </div>
 
@@ -1790,7 +1790,7 @@ export function renderKctSpecimenPage() {
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 한국건설트레이딩 (KCT) · All rights reserved.</p>
+        <p>© 2026 DAvHAvE (KCT) · All rights reserved.</p>
         <p style="margin-top:0.4rem; font-family:var(--mono);">홈페이지 제작 및 유지보수: <a href="https://davhave.com" target="_blank" style="color:var(--accent); text-decoration:underline;">davhave.com</a></p>
       </div>
     </div>

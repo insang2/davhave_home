@@ -5,14 +5,14 @@ export function renderKctPage() {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>한국건설트레이딩 (KCT) - 와이어링 하네스·인테리어타일·특수실란트·배터리 실리콘 솔루션</title>
-  <meta name="description" content="한국건설트레이딩(KCT)은 자동차 와이어링 하네스 엔지니어링, 전장 FVMQ 실리콘, Dow Chemical 및 프리미엄 타일 하이진 실란트(ARDEX SN+급), 색상칩 시편 및 실물 샘플 요청, 조선 MED, 배터리 UL 94 V-0 난연 실란트 B2B 24시간 견적 및 전국 직납." />
-  <meta name="keywords" content="와이어링 하네스, 하네스 엔지니어링, 자동차 전장 실리콘, 한국건설트레이딩, KCT, 색상칩 시편, 실리콘 샘플요청, 아덱스 실리콘, ARDEX SN PLUS, 기술자료 센터, 인테리어 실리콘, 타일 실리콘, 조선용 실란트, 철도용 실란트, ESS 실리콘, EV 배터리 실란트, UL 94 V-0 난연 실리콘, 실리콘 계산기, B2B 견적" />
+  <title>DAvHAvE (KCT) - 와이어링 하네스·인테리어타일·특수실란트·배터리 실리콘 솔루션</title>
+  <meta name="description" content="DAvHAvE(KCT)은 자동차 와이어링 하네스 엔지니어링, 전장 FVMQ 실리콘, Dav Chemical 및 프리미엄 타일 하이진 실란트(ARDEX SN+급), 색상칩 시편 및 실물 샘플 요청, 조선 MED, 배터리 UL 94 V-0 난연 실란트 B2B 24시간 견적 및 전국 직납." />
+  <meta name="keywords" content="와이어링 하네스, 하네스 엔지니어링, 자동차 전장 실리콘, DAvHAvE, KCT, 색상칩 시편, 실리콘 샘플요청, 아덱스 실리콘, ARDEX SN PLUS, 기술자료 센터, 인테리어 실리콘, 타일 실리콘, 조선용 실란트, 철도용 실란트, ESS 실리콘, EV 배터리 실란트, UL 94 V-0 난연 실리콘, 실리콘 계산기, B2B 견적" />
   
   <link rel="canonical" href="https://davhave.com/projects/kct" />
   <link rel="icon" href="https://kconstrade.com/assets/img/favicon.ico" type="image/x-icon" />
-  <meta property="og:title" content="한국건설트레이딩 (KCT) - 와이어링 하네스·특수 실란트 전문 엔지니어링 솔루션" />
-  <meta property="og:description" content="와이어링 하네스 전장 실링 & Dow Chemical & ARDEX SN+급 인테리어 하이진 & 색상칩 시편/샘플 요청 & ESS/EV배터리 난연 실리콘 전 산업 라인업." />
+  <meta property="og:title" content="DAvHAvE (KCT) - 와이어링 하네스·특수 실란트 전문 엔지니어링 솔루션" />
+  <meta property="og:description" content="와이어링 하네스 전장 실링 & Dav Chemical & ARDEX SN+급 인테리어 하이진 & 색상칩 시편/샘플 요청 & ESS/EV배터리 난연 실리콘 전 산업 라인업." />
   <meta property="og:image" content="https://kconstrade.com/assets/img/og-image.png" />
   <meta property="og:url" content="https://davhave.com/projects/kct" />
   
@@ -193,7 +193,7 @@ export function renderKctPage() {
     .badge-struct { background: #FEF3C7; color: #D97706; }
     .badge-fire { background: #FEE2E2; color: #DC2626; }
 
-    /* ─── Silicone Construction Calculators Hub (Dow Standards) ─── */
+    /* ─── Silicone Construction Calculators Hub (Dav Standards) ─── */
     .section-calc { padding: 6.5rem 0; background: linear-gradient(180deg, #FFFFFF 0%, #F1F5F9 100%); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
     .calc-hub-tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2.25rem; justify-content: center; }
     .calc-hub-tab-btn { background: var(--white); border: 1.5px solid var(--gray-200); padding: 0.75rem 1.25rem; border-radius: 50px; font-size: 0.88rem; font-weight: 700; color: var(--gray-700); cursor: pointer; transition: all 0.25s; display: inline-flex; align-items: center; gap: 0.45rem; }
@@ -273,12 +273,13 @@ export function renderKctPage() {
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-info">
-        <span><i class="bi bi-building-check text-primary"></i> <strong>사업자등록번호:</strong> 371-07-03719</span>
+        <span><i class="bi bi-building-check text-primary"></i> <strong>사업자등록번호:</strong> 비공개</span>
         <span><i class="bi bi-box-seam text-primary"></i> <strong>시편제작:</strong> ASTM D638/C1401</span>
         <span><i class="bi bi-palette text-primary"></i> <strong>색상칩:</strong> 실물 시편 & 샘플 신청</span>
         <span><i class="bi bi-file-earmark-pdf text-primary"></i> <strong>기술자료:</strong> TDS·MSDS·성적서 이메일 발송</span>
       </div>
       <div class="top-bar-links">
+        <a href="/projects/kct/partner"><i class="bi bi-boxes text-accent"></i> <strong>KCT 파트너 포털</strong></a>
         <a href="/projects/kct/specimens"><i class="bi bi-box-seam-fill text-primary"></i> 시편제작 센터</a>
         <a href="/projects/kct/color-samples"><i class="bi bi-palette-fill text-accent"></i> <strong>색상칩 & 샘플요청</strong></a>
         <a href="/projects/kct/technical"><i class="bi bi-file-earmark-arrow-down-fill text-primary"></i> 기술자료 센터</a>
@@ -287,7 +288,7 @@ export function renderKctPage() {
         <a href="/projects/kct/sealants"><i class="bi bi-search-heart-fill text-accent"></i> <strong>실란트 추천 허브</strong></a>
         <a href="https://smartstore.naver.com/kconstrade/" target="_blank" rel="noopener"><i class="bi bi-bag-check"></i> 스마트스토어</a>
         <a href="/projects/kct#b2b-form"><i class="bi bi-chat-left-text-fill"></i> 온라인 견적문의</a>
-        <a href="mailto:sales@kconstrade.com"><i class="bi bi-envelope-fill"></i> sales@kconstrade.com</a>
+        <a href="mailto:비공개"><i class="bi bi-envelope-fill"></i> 비공개</a>
         <button class="lang-btn" onclick="alert('English & Japanese multi-language portal is enabled.')"><i class="bi bi-globe"></i> KO / EN / JA</button>
       </div>
     </div>
@@ -296,7 +297,7 @@ export function renderKctPage() {
   <header>
     <div class="container nav-inner">
       <a href="/projects/kct" class="brand-logo">
-        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">한국건설트레이딩</span>
+        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">DAvHAvE</span>
         <span class="brand-badge">GLOBAL SILICONE</span>
       </a>
 
@@ -652,7 +653,7 @@ export function renderKctPage() {
         <li class="drawer-nav-item"><a href="/projects/kct/sealants" class="highlight"><i class="bi bi-search-heart-fill"></i> <span>실리콘 실란트 추천 허브 (52종 비교)</span> <span>→</span></a></li>
         <li class="drawer-nav-item"><a href="#calculator" onclick="closeKctDrawer()"><i class="bi bi-calculator"></i> <span>실리콘 조인트 계산기 2.0</span> <span>→</span></a></li>
         <li class="drawer-nav-item"><a href="#applications" onclick="closeKctDrawer()"><i class="bi bi-grid-3x3-gap-fill"></i> <span>17대 적용분야 솔루션</span> <span>→</span></a></li>
-        <li class="drawer-nav-item"><a href="#products" onclick="closeKctDrawer()"><i class="bi bi-table"></i> <span>DOWSIL™ 제품스펙 비교</span> <span>→</span></a></li>
+        <li class="drawer-nav-item"><a href="#products" onclick="closeKctDrawer()"><i class="bi bi-table"></i> <span>DavHave 제품스펙 비교</span> <span>→</span></a></li>
         <li class="drawer-nav-item"><a href="#process" onclick="closeKctDrawer()"><i class="bi bi-truck"></i> <span>직납 & 발주 프로세스</span> <span>→</span></a></li>
         <li class="drawer-nav-item"><a href="/projects"><i class="bi bi-grid-fill"></i> <span>DAVHAVE Projects 허브</span> <span>↗</span></a></li>
       </ul>
@@ -668,7 +669,7 @@ export function renderKctPage() {
   <section class="hero">
     <div class="container hero-content">
       <div class="hero-tag">
-        <i class="bi bi-shield-shaded"></i> Dow Chemical & ARDEX SN+급 인테리어·배터리·건축 실리콘 솔루션
+        <i class="bi bi-shield-shaded"></i> Dav Chemical & ARDEX SN+급 인테리어·배터리·건축 실리콘 솔루션
       </div>
       <h1>프리미엄 인테리어·타일 & 특수실란트<br/>실리콘 전문 소싱 및 글로벌 유통 솔루션</h1>
       <p>
@@ -747,7 +748,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Marine & Offshore Sealant (MED/IMO)</span>
             <p>염분 해수, 강자외선, 선체 비틀림 진동을 견디며 선박 데크 코킹 및 수밀 해치를 밀봉하는 국제선박용품(MED/IMO) 형식승인 실란트.</p>
             <div class="app-specs">
-              <div><span class="label">인증 규격:</span> <span class="val">MED / IMO 해사기구 난연 및 수밀 형식승인</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ Marine / Marine Polyurethane</span></div><div><span class="label">적용 부위:</span> <span class="val">선박 티크 데크 줄눈, 수밀 해치 커버, 선체 글레이징</span></div>
+              <div><span class="label">인증 규격:</span> <span class="val">MED / IMO 해사기구 난연 및 수밀 형식승인</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave Marine / Marine Polyurethane</span></div><div><span class="label">적용 부위:</span> <span class="val">선박 티크 데크 줄눈, 수밀 해치 커버, 선체 글레이징</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('spec-marine')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -907,7 +908,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">UL-94 V0 Flame Retardant Battery Pack Sealant</span>
             <p>화재 시 10초 이내 자기소화 및 보호 차르(Char) 층을 형성하여 열폭주 전파를 차단하고 IP67/IP68 방수를 완벽 보장하는 1액형/2액형 난연 RTV 실리콘.</p>
             <div class="app-specs">
-              <div><span class="label">난연 등급:</span> <span class="val">UL 94 V-0 인증 (화염 방울 없음)</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ / KCT EV-Guard 94V0</span></div><div><span class="label">적용 부위:</span> <span class="val">배터리 팩 상하부 커버 하우징 실링, 부스바 절연</span></div>
+              <div><span class="label">난연 등급:</span> <span class="val">UL 94 V-0 인증 (화염 방울 없음)</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave / KCT EV-Guard 94V0</span></div><div><span class="label">적용 부위:</span> <span class="val">배터리 팩 상하부 커버 하우징 실링, 부스바 절연</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('ev-ul94-sealant')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1027,7 +1028,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Silicone for Aerospace</span>
             <p>극한의 고온·저온 및 방사선, 진공 환경을 견디는 항공우주 및 위성 부품 전용 특수 실링·포팅재.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">극저온/초고온 안정성 (-100℃ ~ 300℃)</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow / KCC 특수 항공 실리콘</span></div><div><span class="label">적용 부위:</span> <span class="val">인공위성 전자 모듈, 항공기 엔진 실링, 센서 포팅</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">극저온/초고온 안정성 (-100℃ ~ 300℃)</span></div><div><span class="label">주요 제품:</span> <span class="val">DavHave 특수 항공 실리콘</span></div><div><span class="label">적용 부위:</span> <span class="val">인공위성 전자 모듈, 항공기 엔진 실링, 센서 포팅</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('elec-aerospace')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1067,7 +1068,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Automotive Electronics Silicone</span>
             <p>전기차 배터리 팩, 인버터, 자율주행 센서(LiDAR/Radar)의 내진동 접착 및 방열 포팅.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">난연 UL 94 V-0 인증, 절연 내력 우수</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ 2액형 방열 포팅재</span></div><div><span class="label">적용 부위:</span> <span class="val">EV 배터리 모듈 실링, ECU 케이스 접착</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">난연 UL 94 V-0 인증, 절연 내력 우수</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave 2액형 방열 포팅재</span></div><div><span class="label">적용 부위:</span> <span class="val">EV 배터리 모듈 실링, ECU 케이스 접착</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('elec-auto-elec')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1327,7 +1328,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">General Glass Glazing</span>
             <p>유리와 알루미늄/스틸 프레임 간의 표준 글레이징 접착 및 기밀 수밀 유지 실란트.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">무초산 중성경화, 우수한 접착력</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ 789 / KCT Neutral</span></div><div><span class="label">적용 부위:</span> <span class="val">상가 유리, 파티션, 창호 유리 테두리</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">무초산 중성경화, 우수한 접착력</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave 789 / KCT Neutral</span></div><div><span class="label">적용 부위:</span> <span class="val">상가 유리, 파티션, 창호 유리 테두리</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('bldg-general')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1347,7 +1348,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Insulating Glass Secondary Seal</span>
             <p>아르곤 단열 가스 누출을 막고 유리의 구조적 일체성을 보장하는 고탄성 2차 실란트.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">가스 투과도 최저, EN 1279 인증</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ 3362 / 3363</span></div><div><span class="label">적용 부위:</span> <span class="val">로이 복층유리, 3중 복층유리 에지 실링</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">가스 투과도 최저, EN 1279 인증</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave 3362 / 3363</span></div><div><span class="label">적용 부위:</span> <span class="val">로이 복층유리, 3중 복층유리 에지 실링</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('bldg-ig')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1367,7 +1368,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Structural Glazing Sealant</span>
             <p>프레임 없이 유리와 메탈을 영구 접착하여 외풍압과 지진 하중을 견디는 초고강도 실리콘.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">인장강도 2.4 MPa, ASTM C1184</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ 983 / 895</span></div><div><span class="label">적용 부위:</span> <span class="val">초고층 빌딩 4면 지지 커튼월 시스템</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">인장강도 2.4 MPa, ASTM C1184</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave 983 / 895</span></div><div><span class="label">적용 부위:</span> <span class="val">초고층 빌딩 4면 지지 커튼월 시스템</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('bldg-structural')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1387,7 +1388,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Window Perimeter Sealant</span>
             <p>알루미늄/PVC 창호와 콘크리트 골조 사이의 빗물 누수를 차단하고 신축을 흡수하는 창호 전용 실란트.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">변위추종 ±35%, 우수한 내후성</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow 791 / KCT Window Perimeter</span></div><div><span class="label">적용 부위:</span> <span class="val">아파트/빌딩 외벽 창호 주위 조인트</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">변위추종 ±35%, 우수한 내후성</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav 791 / KCT Window Perimeter</span></div><div><span class="label">적용 부위:</span> <span class="val">아파트/빌딩 외벽 창호 주위 조인트</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('bldg-window')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1407,7 +1408,7 @@ export function renderKctPage() {
             <span style="font-size:0.78rem; color:var(--gray-400); font-family:var(--font-en); margin-bottom:0.5rem; display:block;">Weatherproofing Silicone</span>
             <p>석재, 알루미늄 복합패널 외벽의 오염(Staining)을 방지하고 자외선을 영구 견디는 외장 실란트.</p>
             <div class="app-specs">
-              <div><span class="label">핵심 특성:</span> <span class="val">비오염성 (Non-staining), ±50% 변위</span></div><div><span class="label">주요 제품:</span> <span class="val">Dow DOWSIL™ 991 / 791</span></div><div><span class="label">적용 부위:</span> <span class="val">석재 외벽 줄눈, 복합판넬 익스팬션 조인트</span></div>
+              <div><span class="label">핵심 특성:</span> <span class="val">비오염성 (Non-staining), ±50% 변위</span></div><div><span class="label">주요 제품:</span> <span class="val">Dav DavHave 991 / 791</span></div><div><span class="label">적용 부위:</span> <span class="val">석재 외벽 줄눈, 복합판넬 익스팬션 조인트</span></div>
             </div>
             <div class="btn-card-action">
               <button class="btn-detail" onclick="openFullModal('bldg-weather')"><i class="bi bi-info-circle"></i> 시방 상세</button>
@@ -1810,7 +1811,7 @@ export function renderKctPage() {
             </div>
             <h4>기술자료 검색 및 이메일 전송 센터</h4>
             <p>
-              KCC실리콘 스타일 다차원 검색 필터를 통해 TDS, MSDS, 시험성적서, UL94 V-0/MED 인증서 PDF를 이메일로 5분 내 즉시 수신하실 수 있습니다.
+              DavHave 엔지니어링 다차원 검색 필터를 통해 TDS, MSDS, 시험성적서, UL94 V-0/MED 인증서 PDF를 이메일로 5분 내 즉시 수신하실 수 있습니다.
             </p>
           </div>
           <div>
@@ -1829,7 +1830,7 @@ export function renderKctPage() {
       <div class="sec-header">
         <span class="sec-badge">Product Specifications</span>
         <h2 class="sec-title">주력 실란트 제품군 & 물성 비교표</h2>
-        <p class="sec-desc">프리미엄 인테리어 하이진 실란트(ARDEX SN+급), 선박/철도 실란트, EV 배터리 난연 실란트, Dow DOWSIL™ 제품군의 주요 물리적 특성치 비교표입니다.</p>
+        <p class="sec-desc">프리미엄 인테리어 하이진 실란트(ARDEX SN+급), 선박/철도 실란트, EV 배터리 난연 실란트, Dav DavHave 제품군의 주요 물리적 특성치 비교표입니다.</p>
       </div>
 
       <div class="prod-table-wrap">
@@ -1892,7 +1893,7 @@ export function renderKctPage() {
               <td><a href="/projects/kct/color-samples" class="btn-detail" style="padding:0.35rem 0.8rem; font-size:0.78rem;"><i class="bi bi-box"></i> 샘플 신청</a></td>
             </tr>
             <tr>
-              <td><strong>Dow DOWSIL™ 791</strong><br/><span style="font-size:0.75rem; color:var(--gray-600);">Weatherproofing Silicone</span></td>
+              <td><strong>Dav DavHave 791</strong><br/><span style="font-size:0.75rem; color:var(--gray-600);">Weatherproofing Silicone</span></td>
               <td><span class="badge-prod badge-weather">내후성 웨더</span></td>
               <td>1액형 중성 수분경화</td>
               <td><strong>±50% 변위추종 (Class 50)</strong></td>
@@ -1901,7 +1902,7 @@ export function renderKctPage() {
               <td><a href="/projects/kct/color-samples" class="btn-detail" style="padding:0.35rem 0.8rem; font-size:0.78rem; background:#FFF7ED; color:var(--accent); border-color:#FDBA74;"><i class="bi bi-palette"></i> 색상칩 신청</a></td>
             </tr>
             <tr>
-              <td><strong>Dow DOWSIL™ 983</strong><br/><span style="font-size:0.75rem; color:var(--gray-600);">Structural Glazing Sealant</span></td>
+              <td><strong>Dav DavHave 983</strong><br/><span style="font-size:0.75rem; color:var(--gray-600);">Structural Glazing Sealant</span></td>
               <td><span class="badge-prod badge-struct">구조용 SSG</span></td>
               <td>2액형 급속 화학경화</td>
               <td><strong>ASTM C1184 (고강도 구조접착)</strong></td>
@@ -1924,14 +1925,14 @@ export function renderKctPage() {
     </div>
   </section>
 
-  <!-- ─── Silicone Construction Calculators Hub (Dow Standards) ─── -->
+  <!-- ─── Silicone Construction Calculators Hub (Dav Standards) ─── -->
   <section id="calculator" class="section-calc">
     <div class="container">
       <div class="sec-header">
-        <span class="sec-badge">Dow Standards Engineering Hub</span>
+        <span class="sec-badge">Dav Standards Engineering Hub</span>
         <h2 class="sec-title">실리콘 건설 공학 계산기 허브 (Calculators Hub)</h2>
         <p class="sec-desc">
-          Dow Chemical 글로벌 표준 엔지니어링 가이드라인을 기반으로 실란트·프라이머 소요량, 구조용 바이트, 패널 자중 지지, 글루라인 규격 및 ASTM C1472 열팽창 변위를 실시간 산출합니다.
+          Dav Chemical 글로벌 표준 엔지니어링 가이드라인을 기반으로 실란트·프라이머 소요량, 구조용 바이트, 패널 자중 지지, 글루라인 규격 및 ASTM C1472 열팽창 변위를 실시간 산출합니다.
         </p>
       </div>
 
@@ -2081,7 +2082,7 @@ export function renderKctPage() {
               </div>
               <div class="res-metric" style="background:rgba(56,189,248,0.1); border-color:rgba(56,189,248,0.3);">
                 <div class="res-label" style="color:#BAE6FD;">추천 프라이머 제품군</div>
-                <div class="res-num" id="resPrimerRec" style="font-size:1.15rem; color:#FFFFFF;">Dow Primer-C / 1200 OS</div>
+                <div class="res-num" id="resPrimerRec" style="font-size:1.15rem; color:#FFFFFF;">Dav Primer-C / 1200 OS</div>
               </div>
             </div>
             <a href="#b2b-form" class="btn-transfer" onclick="transferCalcResult('프라이머 소요량')">
@@ -2125,7 +2126,7 @@ export function renderKctPage() {
             </div>
 
             <div style="background:var(--gray-100); border-radius:8px; padding:1rem; font-size:0.85rem; color:var(--gray-600);">
-              💡 <strong>구조설계 허용응력:</strong> Dow 구조용 실리콘(DOWSIL™ 983 / 995)의 설계 허용 동적 인장응력은 <strong>140 kPa (20 psi)</strong>이며, 최소 구조 바이트는 <strong>6.4 mm (1/4 in)</strong> 이상이어야 합니다.
+              💡 <strong>구조설계 허용응력:</strong> Dav 구조용 실리콘(DavHave 983 / 995)의 설계 허용 동적 인장응력은 <strong>140 kPa (20 psi)</strong>이며, 최소 구조 바이트는 <strong>6.4 mm (1/4 in)</strong> 이상이어야 합니다.
             </div>
           </div>
 
@@ -2142,7 +2143,7 @@ export function renderKctPage() {
               </div>
               <div class="res-metric">
                 <div class="res-label">적용 구조용 실리콘 추천</div>
-                <div class="res-num" style="font-size:1.15rem; color:#FFFFFF;">Dow DOWSIL™ 995 / 983 Structural</div>
+                <div class="res-num" style="font-size:1.15rem; color:#FFFFFF;">Dav DavHave 995 / 983 Structural</div>
               </div>
             </div>
             <a href="#b2b-form" class="btn-transfer" onclick="transferCalcResult('구조용 바이트')">
@@ -2216,7 +2217,7 @@ export function renderKctPage() {
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem;">
               <div>
                 <h3>📐 글루라인 접착 두께 규격표 (Glueline Thickness Table)</h3>
-                <p style="margin-bottom:0;">구조 바이트(Bite) 크기에 따른 최소 및 최대 글루라인 두께 (Dow Engineering Standard 매핑)</p>
+                <p style="margin-bottom:0;">구조 바이트(Bite) 크기에 따른 최소 및 최대 글루라인 두께 (Dav Engineering Standard 매핑)</p>
               </div>
               <div style="background:var(--primary-light); color:var(--primary); font-weight:700; padding:0.4rem 1rem; border-radius:50px; font-size:0.85rem;">
                 ASTM C1401 표준 규격 준수
@@ -2349,7 +2350,7 @@ export function renderKctPage() {
             <div class="form-group">
               <label for="sealantMovement">실란트 허용 신축 변위능력 (Movement Capability, %)</label>
               <select id="sealantMovement" onchange="calculateThermal()">
-                <option value="50" selected>±50% (Dow 791 / 991 초고신축 프리미엄)</option>
+                <option value="50" selected>±50% (Dav 791 / 991 초고신축 프리미엄)</option>
                 <option value="25">±25% (표준 중신축 실란트)</option>
                 <option value="15">±15% (보급형 실란트)</option>
               </select>
@@ -2369,7 +2370,7 @@ export function renderKctPage() {
               </div>
               <div class="res-metric">
                 <div class="res-label">추천 비오염/초고신축 실란트</div>
-                <div class="res-num" style="font-size:1.1rem; color:#FFFFFF;">Dow DOWSIL™ 791 / 991 (±50%)</div>
+                <div class="res-num" style="font-size:1.1rem; color:#FFFFFF;">Dav DavHave 791 / 991 (±50%)</div>
               </div>
             </div>
             <a href="#b2b-form" class="btn-transfer" onclick="transferCalcResult('열팽창 조인트 폭')">
@@ -2391,7 +2392,7 @@ export function renderKctPage() {
             Engineering Hub Quick Access
           </span>
           <h3 style="font-size:1.5rem; font-weight:800; color:var(--white); margin-top:0.25rem;">
-            Dow 기준 실리콘 공학 계산기 6대 핵심 모듈
+            Dav 기준 실리콘 공학 계산기 6대 핵심 모듈
           </h3>
         </div>
         <a href="#calculator" class="btn-quote" style="background:#38BDF8; color:var(--dark);" onclick="switchCalcTab('sealant')">
@@ -2527,7 +2528,7 @@ export function renderKctPage() {
 
             <div class="form-group full">
               <label>필요 자재 및 견적 요청 상세</label>
-              <textarea id="quoteMessage" name="message" rows="5" placeholder="필요하신 실란트 품목(예: ARDEX SN+급 인테리어 타일 하이진 실란트 화이트/라이트그레이 10박스 / Dow 791 흑색 50박스), 희망 납기일 등을 자세히 적어주세요." style="width:100%; padding:0.85rem; border:1px solid var(--gray-200); border-radius:8px; font-family:var(--font); background:var(--gray-50);" required></textarea>
+              <textarea id="quoteMessage" name="message" rows="5" placeholder="필요하신 실란트 품목(예: ARDEX SN+급 인테리어 타일 하이진 실란트 화이트/라이트그레이 10박스 / Dav 791 흑색 50박스), 희망 납기일 등을 자세히 적어주세요." style="width:100%; padding:0.85rem; border:1px solid var(--gray-200); border-radius:8px; font-family:var(--font); background:var(--gray-50);" required></textarea>
             </div>
 
             <div class="form-group full" style="margin-top:1rem;">
@@ -2546,8 +2547,8 @@ export function renderKctPage() {
     <div class="container">
       <div class="sec-header">
         <span class="sec-badge">About KCT</span>
-        <h2 class="sec-title">한국건설트레이딩 본사 및 오시는 길</h2>
-        <p class="sec-desc">서울 송파구 가든파이브툴 본사 및 글로벌 무역 네트워크 센터 안내입니다.</p>
+        <h2 class="sec-title">DAvHAvE 본사 및 오시는 길</h2>
+        <p class="sec-desc">Juan Sebastián Elcano 2033 본사 및 글로벌 무역 네트워크 센터 안내입니다.</p>
       </div>
 
       <div style="border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--gray-200); box-shadow:var(--shadow-md);">
@@ -2576,9 +2577,9 @@ export function renderKctPage() {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4 style="color:var(--white); font-size:1.3rem; font-weight:800; margin-bottom:1rem;">KCT <span style="font-size:0.95rem; font-weight:400; color:rgba(255,255,255,0.7);">한국건설트레이딩</span></h4>
+          <h4 style="color:var(--white); font-size:1.3rem; font-weight:800; margin-bottom:1rem;">KCT <span style="font-size:0.95rem; font-weight:400; color:rgba(255,255,255,0.7);">DAvHAvE</span></h4>
           <p style="color:rgba(255,255,255,0.7); line-height:1.75; margin-bottom:1.5rem;">
-            Dow Chemical 및 프리미엄 인테리어·특수실란트·ESS/EV배터리·건축 실리콘 전문 소싱·유통 기업.<br/>
+            Dav Chemical 및 프리미엄 인테리어·특수실란트·ESS/EV배터리·건축 실리콘 전문 소싱·유통 기업.<br/>
             색상칩 시편/샘플 지원, TDS/MSDS 기술자료 실시간 발송 및 전국 2~3일 배송.
           </p>
           <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
@@ -2625,16 +2626,16 @@ export function renderKctPage() {
 
         <div class="footer-col">
           <h5>Contact & 본사 안내</h5>
-          <p style="margin-bottom:0.5rem;"><i class="bi bi-geo-alt-fill text-primary"></i> 서울시 송파구 충민로 10 가든파이브툴 4-A19</p>
+          <p style="margin-bottom:0.5rem;"><i class="bi bi-geo-alt-fill text-primary"></i> Juan Sebastián Elcano 2033, Asunción, Paraguay</p>
           <p style="margin-bottom:0.5rem;"><i class="bi bi-telephone-x-fill text-primary"></i> 유선 연락처: <strong style="color:#38BDF8;">비공개</strong> (온라인 견적 및 폼 접수)</p>
-          <p style="margin-bottom:0.5rem;"><i class="bi bi-envelope-fill text-primary"></i> 문의 이메일: sales@kconstrade.com</p>
+          <p style="margin-bottom:0.5rem;"><i class="bi bi-envelope-fill text-primary"></i> 문의 이메일: 비공개</p>
           <p><i class="bi bi-clock-fill text-primary"></i> 업무 시간: 평일 09:00 ~ 18:00 (온라인 24시간 접수)</p>
         </div>
       </div>
 
       <div class="footer-bottom">
         <div>
-          상호명: 한국건설트레이딩 | 사업자등록번호: 371-07-03719 | 본사: 서울 송파구 충민로 10 4-A19 가든파이브툴 | 연락처: 비공개
+          상호명: DAvHAvE | 대표: DavE | 사업자등록번호: 비공개 | 본사: Juan Sebastián Elcano 2033, Asunción, Paraguay | 연락처: 비공개
         </div>
         <div style="display:flex; gap:1.5rem; align-items:center; flex-wrap:wrap;">
           <span>홈페이지 제작 및 유지보수: <a href="https://davhave.com" target="_blank" rel="noopener" style="color:#38BDF8; font-weight:700; text-decoration:underline;">davhave.com</a></span>
@@ -2645,7 +2646,7 @@ export function renderKctPage() {
   </footer>
 
   <script>
-    const fullModalData = {"spec-marine": {"title": "조선·해양 선박용 실란트 (Marine & Offshore Sealant (MED/IMO))", "desc": "염분 해수, 강자외선, 선체 비틀림 진동을 견디며 선박 데크 코킹 및 수밀 해치를 밀봉하는 국제선박용품(MED/IMO) 형식승인 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["인증 규격", "MED / IMO 해사기구 난연 및 수밀 형식승인"], ["주요 제품", "Dow DOWSIL™ Marine / Marine Polyurethane"], ["적용 부위", "선박 티크 데크 줄눈, 수밀 해치 커버, 선체 글레이징"]]}, "spec-railway": {"title": "철도 & 고속차량용 실란트 (Railway & Rolling Stock Sealant (EN 45545-2))", "desc": "KTX/SRT 고속철도 및 지하철 전동차의 창문 직접 접합(Direct Glazing) 및 유럽 철도 화재안전 규격을 충족하는 고탄성 난연 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["화재안전 등급", "EN 45545-2 HL3 (최고 위험등급 인증)"], ["주요 제품", "High Modulus Rail Silicone / MS Polymer"], ["적용 부위", "고속철 전면 유리 접합, 승강문 기밀 씰, 지붕 공조부"]]}, "spec-cleanroom": {"title": "반도체 FAB & 제약 클린룸 실란트 (Cleanroom & Pharma Outgas-Free Sealant)", "desc": "가소제 및 저분자 실록산 방출이 전혀 없어 초미세 웨이퍼 오염을 막고, VHP(과산화수소 훈증 소독)에 내성을 지닌 초저VOC 무기 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["청정도 대응", "ISO 14644-1 Class 1, Zero-Outgassing"], ["주요 제품", "Ultra-pure Cleanroom Neutral Silicone"], ["적용 부위", "반도체 FAB 패널 조인트, 제약/바이오 무균실 벽체 줄눈"]]}, "spec-hydrogen": {"title": "수소 모빌리티 & 연료전지 실란트 (Hydrogen Fuel Cell & Stack Gasket)", "desc": "가장 미세한 수소(H2) 기체의 극미세 누출을 완벽 차단하고 강산성 전해질 환경을 견디는 연료전지 스택 분리판 전용 액상 실리콘 가스켓.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["기밀 성능", "수소 투과 계수 최소화, 내열·내산성"], ["주요 제품", "Liquid Silicone Rubber (LSR) for Bipolar Plate"], ["적용 부위", "FCEV 수소차 스택 분리판 가스켓, 수소 배관 씰링"]]}, "spec-bipv": {"title": "BIPV(건물일체형태양광) & 스마트 글래스 실란트 (BIPV & Smart Electrochromic Glazing Sealant)", "desc": "건물일체형 태양광(BIPV) 파사드 및 스마트 틴팅 글래스(PDLC/EC)의 전극 부식을 막고 30년 이상의 옥외 절연 기밀을 유지하는 특수 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["절연 내력", "> 20 kV/mm, 전극 부식 방지 중성 배합"], ["주요 제품", "Solar BIPV Edge Sealant & Potting"], ["적용 부위", "BIPV 모듈 테두리, 스마트 글래스 전극 엣지 실링"]]}, "spec-cold-storage": {"title": "극저온 콜드체인 & 냉동물류창고 실란트 (Deep Freeze & Cold Storage Joint Sealant)", "desc": "영하 -40℃ ~ -60℃의 급속 냉동 물류 환경에서도 경화 균열 없이 100% 탄성을 유지하여 냉기 유출과 결로를 차단하는 저온 전용 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["사용 온도 범위", "-60℃ ~ 150℃ (극저온 탄성 유지)"], ["주요 제품", "Low-temperature Elastic Silicone Sealant"], ["적용 부위", "냉동/냉장창고 샌드위치 패널 조인트, 급속동결실 바닥"]]}, "spec-timber": {"title": "친환경 목조 건축 & CLT 패널 실란트 (Mass Timber & CLT Construction Sealant)", "desc": "목재의 습도 팽창·수축을 유연하게 추종하며 목재 표면에 오일 오염을 남기지 않고 수증기 통기성(Breathable)을 제공하는 친환경 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["통기성/비오염", "수증기 투과성 우수, 목재 비오염 무변색"], ["주요 제품", "Breathable Hybrid Polymer / Timber Sealant"], ["적용 부위", "대단면 CLT 목조 빌딩 접합부, 중목구조 기둥/보 줄눈"]]}, "spec-aerospace-defense": {"title": "방산·항공우주 초저휘발 실란트 (Aerospace & Defense Space-Grade Low Outgassing)", "desc": "우주 진공 환경에서 휘발성 응축 물질이 방출되지 않아 광학 센서 오염을 방지하는 NASA 규격 우주항공·방위산업 전용 초순도 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["NASA 규격", "ASTM E595 (CVCM < 0.1%, TML < 1.0%)"], ["주요 제품", "Space-Grade Ultra-Low Outgassing RTV Silicone"], ["적용 부위", "인공위성 광학 페이로드 마운팅, 군용 레이더 돔 실링"]]}, "ev-ul94-sealant": {"title": "EV 배터리 팩용 UL 94 V-0 난연 실란트 (UL-94 V0 Flame Retardant Battery Pack Sealant)", "desc": "화재 시 10초 이내 자기소화 및 보호 차르(Char) 층을 형성하여 열폭주 전파를 차단하고 IP67/IP68 방수를 완벽 보장하는 1액형/2액형 난연 RTV 실리콘.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["난연 등급", "UL 94 V-0 인증 (화염 방울 없음)"], ["주요 제품", "Dow DOWSIL™ / KCT EV-Guard 94V0"], ["적용 부위", "배터리 팩 상하부 커버 하우징 실링, 부스바 절연"]]}, "ev-thermal-gapfiller": {"title": "배터리 열관리용 방열 갭필러 & 방열 겔 (Thermal Conductive Gap Filler & Gel)", "desc": "배터리 셀과 냉각 플레이트(Chiller Plate) 사이의 공극을 완벽 충진하여 초고속 열전도를 실현하고 셀 수명을 연장하는 액상 방열 갭필러.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["열전도율", "1.5 ~ 4.0 W/m·K (고열전도 세라믹 필러)"], ["주요 제품", "2-Part Silicone Thermal Gap Filler"], ["적용 부위", "셀-냉각판 사이 인터페이스, BMS 보드 방열"]]}, "ev-ctp-adhesive": {"title": "셀-투-팩(CTP) 구조용 접착제 (Cell-to-Pack (CTP) Structural Adhesive)", "desc": "배터리 셀과 트레이를 모듈 없이 직접 영구 결합하여 에너지 밀도를 극대화하고 주행 진동 충격을 흡수하는 고강도 탄성 접착제.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["인장 전단 강도", "> 8.0 MPa, 우수한 피로 내구성"], ["주요 제품", "High Modulus Structural Silicone / Epoxy"], ["적용 부위", "원통형/각형 셀 하우징 고정, CTP/CTC 팩 접착"]]}, "ev-silicone-foam": {"title": "난연 실리콘 폼 & 스펀지 가스켓 (Flame Retardant Silicone Foam & Gasket)", "desc": "배터리 셀 충·방전 팽창(Swelling)을 완벽 흡수하고 셀 간 화염 전이를 물리적으로 격리하는 초경량 난연 실리콘 폼.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["압축 복원률", "< 5% Compression Set (영구 탄성 유지)"], ["주요 제품", "Low-density Silicone Foam Sheet"], ["적용 부위", "셀 간 단열 쿠션 패드, 배터리 팩 엔클로저 가스켓"]]}, "ess-immersion-coolant": {"title": "대용량 ESS용 침지식 실리콘 쿨런트 & 씰 (Immersion Silicone Coolant & Seal for ESS)", "desc": "대용량 컨테이너형 ESS 랙의 액침 냉각(Immersion Cooling)에 최적화된 초저점도 무독성 절연 실리콘 유체 및 내화학 침지 씰링.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["절연 파괴 전압", "> 40 kV/2.5mm, 불연성"], ["주요 제품", "Dielectric Immersion Coolant & FVMQ Seal"], ["적용 부위", "ESS 배터리 랙 직접 침지 냉각, 냉매 배관 씰링"]]}, "ev-thermal-barrier": {"title": "배터리 모듈 내화 단열시트 & 절연 테이프 (Battery Thermal Barrier Sheet & PI Tape)", "desc": "1,000℃ 이상의 화염 제트 분사에도 관통되지 않는 세라믹/실리콘 복합 단열시트 및 고전압 배터리 절연 테이프.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["내열 온도", "최대 1,200℃ 순간 화염 저항"], ["주요 제품", "Ceramic-Silicone Barrier Sheet, PI Tape"], ["적용 부위", "배터리 팩 상부 방화 시트, 모듈 층간 방화벽"]]}, "elec-aerospace": {"title": "항공/우주용 실리콘 (Silicone for Aerospace)", "desc": "극한의 고온·저온 및 방사선, 진공 환경을 견디는 항공우주 및 위성 부품 전용 특수 실링·포팅재.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "극저온/초고온 안정성 (-100℃ ~ 300℃)"], ["주요 제품", "Dow / KCC 특수 항공 실리콘"], ["적용 부위", "인공위성 전자 모듈, 항공기 엔진 실링, 센서 포팅"]]}, "elec-telecom": {"title": "통신장비용 실리콘 (Silicones for Telecommunication)", "desc": "5G/6G 기지국 및 중계기의 고발열 해소, 수분 차단 및 전자기파 간섭(EMI) 차폐 실링 솔루션.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "고방열 열전도율 (Thermal Conductivity)"], ["주요 제품", "방열 겔(Gel), 방열 그리스, RTV 실란트"], ["적용 부위", "5G 안테나 모듈, 통신 중계기 케이스 방수 실링"]]}, "elec-auto-elec": {"title": "자동차 전장용 실리콘 (Automotive Electronics Silicone)", "desc": "전기차 배터리 팩, 인버터, 자율주행 센서(LiDAR/Radar)의 내진동 접착 및 방열 포팅.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "난연 UL 94 V-0 인증, 절연 내력 우수"], ["주요 제품", "Dow DOWSIL™ 2액형 방열 포팅재"], ["적용 부위", "EV 배터리 모듈 실링, ECU 케이스 접착"]]}, "elec-appliances": {"title": "가전제품용 실리콘 (Home Appliances Silicone)", "desc": "세탁기, 냉장고, 식기세척기, 오븐 등 백색 가전의 고내열 가스켓 및 방수 실링 접착제.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "FDA 식품접촉 안전 등급, 무독성 무취"], ["주요 제품", "LSR 사출 실리콘, RTV 가스켓"], ["적용 부위", "스팀오븐 도어 실링, 세탁기 드럼 댐퍼, 냉장고 도어"]]}, "elec-semiconductor": {"title": "반도체용 실리콘 (Silicones for Semiconductor)", "desc": "초미세 반도체 패키징, 다이 캐리어, 웨이퍼 이송용 초순도 실리콘 엘라스토머 및 겔.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "초저이온 불순물, 아웃가스(Outgassing) 최소화"], ["주요 제품", "Semiconductor Die Carrier, SiC 부품 코팅"], ["적용 부위", "웨이퍼 이송 캐리어, 반도체 칩 보호 코팅"]]}, "elec-led": {"title": "LED용 실리콘 (Silicones for LED Encapsulant)", "desc": "고출력 LED 및 자동차 조명용 고투명 봉지재(Encapsulant) 및 고반사 화이트 실리콘.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "고굴절률 (Refractive Index > 1.5), 내황변성"], ["주요 제품", "LED 봉지재, White Reflector 실리콘"], ["적용 부위", "헤드램프 LED 패키지, 마이크로 LED 디스플레이"]]}, "auto-elec-devices": {"title": "자동차 전자 기기용 실리콘 (Silicones for Automotive Devices)", "desc": "차량용 네비게이션, 인포테인먼트 디스플레이 OCR 광학 접착 및 카메라 모듈 실링.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "고투명 광학 접착(LOCA), 충격 흡수"], ["주요 제품", "Optical Clear Silicone Gel"], ["적용 부위", "CID 디스플레이 접합, ADAS 전방 카메라 실링"]]}, "auto-elastomer": {"title": "자동차용 실리콘 엘라스토머 (Automotive Silicone Elastomers)", "desc": "터보차저 호스, 점화 플러그 부트, 와이어링 하네스 커넥터 실링용 고인열 실리콘 고무.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "엔진오일/냉각수 저항성, 고탄성 복원율"], ["주요 제품", "FVMQ(불소실리콘), HTV 고무"], ["적용 부위", "인터쿨러 호스, 커넥터 방수 씰, O-링"]]}, "auto-hardcoat": {"title": "자동차용 하드코팅 (Automotive Hardcoat)", "desc": "폴리카보네이트(PC) 헤드램프 렌즈 및 글레이징의 스크래치 방지, 자외선 내후성 실록산 하드코팅.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "내스크래치성 연필경도 > 4H, UV 차단"], ["주요 제품", "Thermal-cure Siloxane Hardcoat"], ["적용 부위", "자동차 헤드램프 커버, PC 윈도우 글레이징"]]}, "auto-urethane-additive": {"title": "자동차용 우레탄 첨가제 (Urethane Additives for Automotive)", "desc": "차량용 시트 쿠션, 헤드레스트, 흡차음재의 균일한 셀 구조 형성을 돕는 실리콘 계면활성제.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "저VOC / 저냄새 친환경 폼 안정제"], ["주요 제품", "Silicone Surfactant for PU Foam"], ["적용 부위", "자동차 시트 폼, 핸들 성형, 소음 흡음재"]]}, "beauty-color": {"title": "컬러 코스메틱 (Color Cosmetics)", "desc": "파운데이션, 립스틱, 마스카라의 롱래스팅(지속력), 피지 저항성 및 뭉침 방지 레진 블렌드.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "피막 형성능, 우수한 내수성 및 색소 분산력"], ["주요 제품", "Silicone Resin Blend, Alkyl Silicone"], ["적용 부위", "쿠션 팩트, 립스틱, 아이라이너"]]}, "beauty-hair": {"title": "헤어 케어 (Hair Care)", "desc": "샴푸, 린스, 헤어 에센스의 모발 부드러움, 열 보호, 윤기 및 정전기 방지 아미노 실리콘 에멀전.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "손상모 케어, 뛰어난 컨디셔닝 효과"], ["주요 제품", "Amino Silicone Fluid, Gum Blend"], ["적용 부위", "헤어 세럼, 트리트먼트, 염색약"]]}, "beauty-skin": {"title": "스킨 케어 (Skin Care)", "desc": "수분크림, 로션, 세럼의 실크처럼 매끄러운 발림성과 벨벳 피니시를 선사하는 엘라스토머 겔.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "매트한 마무리감, 모공 블러 효과"], ["주요 제품", "Silicone Elastomer Gel, Powder"], ["적용 부위", "수분 프라이머, 안티에이징 크림, BB크림"]]}, "beauty-sun": {"title": "선 케어 (Sun Care)", "desc": "자외선 차단제의 백탁 현상 방지, 유기/무기 자외선 차단 필터 균일 분산 및 워터프루프 유지.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "땀/물에 강한 방수막, 백탁 억제"], ["주요 제품", "Acrylate Silicone, W/Si 유화제"], ["적용 부위", "선크림, 선스틱, 워터프루프 선스프레이"]]}, "bldg-interior-hygiene": {"title": "실내 인테리어 & 타일 바이오 실란트 (Premium Interior & Tile Hygiene Silicone (ARDEX SN+ Grade))", "desc": "위생이 중요한 욕실, 주방, 거실 타일 및 천연 대리석 코너 조인트용 비초산형 프리미엄 하이진 실란트. 자극적인 냄새가 없고 변색/황변이 없으며 14가지 타일 줄눈 매칭 색상 지원.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["경화 방식 / 특성", "비초산형 중성경화, 무취, 곰팡이 저항성 최고 등급"], ["주요 제품", "ARDEX SN PLUS / KCT Interior Hygiene Bio"], ["적용 부위", "욕실 코너 줄눈, 타일-타일 조인트, 욕조·싱크대·세면대 실링, 이질재 접합부"]]}, "bldg-general": {"title": "범용, 유리글레이징 (General Glass Glazing)", "desc": "유리와 알루미늄/스틸 프레임 간의 표준 글레이징 접착 및 기밀 수밀 유지 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "무초산 중성경화, 우수한 접착력"], ["주요 제품", "Dow DOWSIL™ 789 / KCT Neutral"], ["적용 부위", "상가 유리, 파티션, 창호 유리 테두리"]]}, "bldg-ig": {"title": "복층유리용 (Insulating Glass Secondary Seal)", "desc": "아르곤 단열 가스 누출을 막고 유리의 구조적 일체성을 보장하는 고탄성 2차 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "가스 투과도 최저, EN 1279 인증"], ["주요 제품", "Dow DOWSIL™ 3362 / 3363"], ["적용 부위", "로이 복층유리, 3중 복층유리 에지 실링"]]}, "bldg-structural": {"title": "구조 글레이징용 (SSG) (Structural Glazing Sealant)", "desc": "프레임 없이 유리와 메탈을 영구 접착하여 외풍압과 지진 하중을 견디는 초고강도 실리콘.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "인장강도 2.4 MPa, ASTM C1184"], ["주요 제품", "Dow DOWSIL™ 983 / 895"], ["적용 부위", "초고층 빌딩 4면 지지 커튼월 시스템"]]}, "bldg-window": {"title": "창호용 (Window Perimeter Sealant)", "desc": "알루미늄/PVC 창호와 콘크리트 골조 사이의 빗물 누수를 차단하고 신축을 흡수하는 창호 전용 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "변위추종 ±35%, 우수한 내후성"], ["주요 제품", "Dow 791 / KCT Window Perimeter"], ["적용 부위", "아파트/빌딩 외벽 창호 주위 조인트"]]}, "bldg-weather": {"title": "웨더용 (내후성) (Weatherproofing Silicone)", "desc": "석재, 알루미늄 복합패널 외벽의 오염(Staining)을 방지하고 자외선을 영구 견디는 외장 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "비오염성 (Non-staining), ±50% 변위"], ["주요 제품", "Dow DOWSIL™ 991 / 791"], ["적용 부위", "석재 외벽 줄눈, 복합판넬 익스팬션 조인트"]]}, "bldg-sanitary": {"title": "욕실용, 방균 (Sanitary & Anti-fungal)", "desc": "강력한 항균 배합으로 물때와 곰팡이 번식을 원천 차단하는 위생 실리콘.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "곰팡이 저항성 최고 0등급 (ASTM G21)"], ["주요 제품", "KCT Bio Sanitary Silicone"], ["적용 부위", "욕조 테두리, 세면대, 싱크대, 클린룸"]]}, "bldg-fire": {"title": "방화용 (Firestop Silicone)", "desc": "화재 발생 시 최대 4시간 내화 차단 성능으로 화염과 유독가스를 차단하는 건축법 필수 자재.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "KS F 2257 2~4시간 내화 인증"], ["주요 제품", "KCT Firestop 700"], ["적용 부위", "방화벽 파이프 관통부, 엘리베이터 방화구획"]]}, "bldg-civil": {"title": "토목용 (Civil Engineering Joint)", "desc": "콘크리트 고속도로, 공항 활주로, 교량 신축이음부의 자가수평(Self-leveling) 토목 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "중차량 하중 저항, 염화칼슘 내약품성"], ["주요 제품", "KCT Highway SL Joint"], ["적용 부위", "고속도로 슬래브 줄눈, 교량 접속부"]]}, "bldg-ind-adh": {"title": "산업용(접착제 外) (Industrial Structural Adhesive)", "desc": "건축용 금속 브라켓, 승강기 패널, 복합재 부착을 위한 고강도 탄성 접착제.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "진동 흡수 및 고전단 접착력"], ["주요 제품", "KCT Industrial MS / Silicone"], ["적용 부위", "엘리베이터 카 벽체 접착, 금속 외장재 조립"]]}, "bldg-water-repellent": {"title": "발수제 (Silicone Water Repellent)", "desc": "적벽돌, 콘크리트, 석재 외벽 내부로 빗물 침투를 막고 통기성을 유지하는 실리콘 침투성 발수제.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "무색 투명, 백화 방지, 통기성 유지"], ["주요 제품", "KCT Silane/Siloxane Water Repellent"], ["적용 부위", "벽돌 조적조 외벽, 노출 콘크리트 외벽"]]}, "bldg-gasket": {"title": "가스켓 (Silicone Gasket)", "desc": "커튼월 및 고급 알루미늄 창호의 영구 기밀을 유지하는 고내후성 압출 실리콘 가스켓.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "영구 압축줄음률(Compression Set) 최소화"], ["주요 제품", "Extruded Silicone Gasket Profile"], ["적용 부위", "커튼월 프레임 완충재, 시스템 창호 수밀 씰"]]}, "bldg-roof-coating": {"title": "실리콘 방수 코팅 (Silicone Waterproof Coating)", "desc": "기존 우레탄 방수 대비 수명이 2배 이상 긴 옥상 및 외벽 100% 무이음 실리콘 도막 방수제.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "자외선 분해 없음, 고반사 쿨루프 효과"], ["주요 제품", "KCT Silicone Liquid Roof Coating"], ["적용 부위", "공장 지붕, 빌딩 옥상, 노후 방수면 리모델링"]]}, "ind-consumer": {"title": "소비재 (Consumer Goods) (Silicone for Consumer Goods)", "desc": "유아용 젖꼭지, 주방 조리도구, 친환경 식품 밀폐용기 가스켓용 무독성 액상 실리콘(LSR).", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "BPA Free, FDA / LFGB 유럽 식품용기 인증"], ["주요 제품", "LSR Injection Grade"], ["적용 부위", "유아용품, 친환경 조리도구, 식품 패키징"]]}, "ind-healthcare": {"title": "헬스케어 (Healthcare) (Medical & Healthcare Silicone)", "desc": "의료용 튜브, 인공호흡기 마스크, 피부 부착용 소프트 실리콘 접착제(PSA).", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "생체 적합성 ISO 10993, 무자극 피부접착"], ["주요 제품", "Medical Grade Silicone"], ["적용 부위", "카테터, 산소마스크, 창상피복재 드레싱"]]}, "ind-oilgas": {"title": "오일 및 가스 (Oil & Gas) (Oil & Gas Solutions)", "desc": "해양 플랜트 및 정유시설의 가혹한 탄화수소 환경을 견디는 소포제 및 내유성 실리콘 씰.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고온 고압 내약품성, 황화수소 저항"], ["주요 제품", "Fluorosilicone & Silicone Defoamer"], ["적용 부위", "원유 추출 설비 소포, 밸브 내화학 가스켓"]]}, "ind-textile": {"title": "섬유 및 가죽 (Textile & Leather) (Textile & Leather Softener)", "desc": "원단 및 천연/합성 피혁에 부드러운 감촉, 발수성, 신축성 및 내구성을 부여하는 가공제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "극세사 터치감, 세탁 내구성 유지"], ["주요 제품", "Hydrophilic Silicone Softener"], ["적용 부위", "기능성 아웃도어 의류, 고급 가죽 시트"]]}, "ind-agriculture": {"title": "농업용 (Agriculture) (Agricultural Adjuvant)", "desc": "농약 및 엽면시비 영양제의 잎 표면 흡수를 10배 이상 촉진하는 초확산(Super-spreading) 실리콘 전착제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "표면장력 초저하 (< 22 mN/m), 기공 침투"], ["주요 제품", "Organosilicone Surfactant"], ["적용 부위", "작물 보호제 전착제, 스마트팜 영양액"]]}, "ind-renewable": {"title": "재생에너지 (Renewable Energy) (Solar & Renewable Energy)", "desc": "태양광 PV 모듈 알루미늄 프레임 실링, 정션박스 포팅 및 풍력 발전기 터빈 블레이드 보호 코팅.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "25년 옥외 수명 보증, PID 억제"], ["주요 제품", "PV Module Frame Sealant"], ["적용 부위", "태양광 모듈 테두리, 풍력 발전기 씰"]]}, "ind-furniture": {"title": "가구·침구 및 카펫 (Furniture & Bedding) (Furniture, Bedding & Carpet)", "desc": "메모리폼 매트리스, 소파 폼 및 발수 카펫 섬유 코팅용 친환경 실리콘 첨가제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고탄성 반발력 조절, 오염 방지"], ["주요 제품", "PU Foam Stabilizer, Stain Release"], ["적용 부위", "매트리스 폼, 방오 카펫 코팅"]]}, "ind-power": {"title": "송전 및 배전 (Electrical Transmission) (Electrical Transmission & Insulators)", "desc": "초고압 송전선 폴리머 애자(Insulator), 케이블 접속재용 내트래킹 실리콘 고무.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "발수성 유지(HC Class 1), 내염해 아크 저항"], ["주요 제품", "High Voltage HTV / LSR"], ["적용 부위", "초고압 송전 애자, 변전소 케이블 조인트"]]}, "ind-production": {"title": "산업용 생산 (Industrial Production) (Industrial Production & Release)", "desc": "플라스틱/다이캐스팅 성형용 실리콘 이형제, 정밀 기계 윤활유 및 소포제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고온 안정성, 우수한 이형성 및 윤활력"], ["주요 제품", "Silicone Release Agent, Grease"], ["적용 부위", "금형 이형, 산업용 기계 윤활"]]}, "ind-tapes": {"title": "테이프 & 라벨 (Tapes & Labels) (Pressure Sensitive Adhesives & Release)", "desc": "점착 테이프(PSA) 및 라벨 이형지(Release Liner) 코팅용 실리콘 솔루션.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고온 점착력 유지, 정밀 박리력 제어"], ["주요 제품", "Silicone PSA, Solventless Release Coating"], ["적용 부위", "내열 마스킹 테이프, 라벨 이형 라이너"]]}, "ind-tire": {"title": "타이어 및 고무 (Tire & Rubber) (Silane Coupling Agents for Tire)", "desc": "친환경 에코 타이어의 연비와 젖은 노면 제동력을 획기적으로 향상시키는 실란 커플링제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "실리카-고무 결합력 증대, 회전저항 감소"], ["주요 제품", "Sulfur Silane Coupling Agent"], ["적용 부위", "고성능 친환경 타이어 트레드 고무"]]}};
+    const fullModalData = {"spec-marine": {"title": "조선·해양 선박용 실란트 (Marine & Offshore Sealant (MED/IMO))", "desc": "염분 해수, 강자외선, 선체 비틀림 진동을 견디며 선박 데크 코킹 및 수밀 해치를 밀봉하는 국제선박용품(MED/IMO) 형식승인 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["인증 규격", "MED / IMO 해사기구 난연 및 수밀 형식승인"], ["주요 제품", "Dav DavHave Marine / Marine Polyurethane"], ["적용 부위", "선박 티크 데크 줄눈, 수밀 해치 커버, 선체 글레이징"]]}, "spec-railway": {"title": "철도 & 고속차량용 실란트 (Railway & Rolling Stock Sealant (EN 45545-2))", "desc": "KTX/SRT 고속철도 및 지하철 전동차의 창문 직접 접합(Direct Glazing) 및 유럽 철도 화재안전 규격을 충족하는 고탄성 난연 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["화재안전 등급", "EN 45545-2 HL3 (최고 위험등급 인증)"], ["주요 제품", "High Modulus Rail Silicone / MS Polymer"], ["적용 부위", "고속철 전면 유리 접합, 승강문 기밀 씰, 지붕 공조부"]]}, "spec-cleanroom": {"title": "반도체 FAB & 제약 클린룸 실란트 (Cleanroom & Pharma Outgas-Free Sealant)", "desc": "가소제 및 저분자 실록산 방출이 전혀 없어 초미세 웨이퍼 오염을 막고, VHP(과산화수소 훈증 소독)에 내성을 지닌 초저VOC 무기 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["청정도 대응", "ISO 14644-1 Class 1, Zero-Outgassing"], ["주요 제품", "Ultra-pure Cleanroom Neutral Silicone"], ["적용 부위", "반도체 FAB 패널 조인트, 제약/바이오 무균실 벽체 줄눈"]]}, "spec-hydrogen": {"title": "수소 모빌리티 & 연료전지 실란트 (Hydrogen Fuel Cell & Stack Gasket)", "desc": "가장 미세한 수소(H2) 기체의 극미세 누출을 완벽 차단하고 강산성 전해질 환경을 견디는 연료전지 스택 분리판 전용 액상 실리콘 가스켓.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["기밀 성능", "수소 투과 계수 최소화, 내열·내산성"], ["주요 제품", "Liquid Silicone Rubber (LSR) for Bipolar Plate"], ["적용 부위", "FCEV 수소차 스택 분리판 가스켓, 수소 배관 씰링"]]}, "spec-bipv": {"title": "BIPV(건물일체형태양광) & 스마트 글래스 실란트 (BIPV & Smart Electrochromic Glazing Sealant)", "desc": "건물일체형 태양광(BIPV) 파사드 및 스마트 틴팅 글래스(PDLC/EC)의 전극 부식을 막고 30년 이상의 옥외 절연 기밀을 유지하는 특수 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["절연 내력", "> 20 kV/mm, 전극 부식 방지 중성 배합"], ["주요 제품", "Solar BIPV Edge Sealant & Potting"], ["적용 부위", "BIPV 모듈 테두리, 스마트 글래스 전극 엣지 실링"]]}, "spec-cold-storage": {"title": "극저온 콜드체인 & 냉동물류창고 실란트 (Deep Freeze & Cold Storage Joint Sealant)", "desc": "영하 -40℃ ~ -60℃의 급속 냉동 물류 환경에서도 경화 균열 없이 100% 탄성을 유지하여 냉기 유출과 결로를 차단하는 저온 전용 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["사용 온도 범위", "-60℃ ~ 150℃ (극저온 탄성 유지)"], ["주요 제품", "Low-temperature Elastic Silicone Sealant"], ["적용 부위", "냉동/냉장창고 샌드위치 패널 조인트, 급속동결실 바닥"]]}, "spec-timber": {"title": "친환경 목조 건축 & CLT 패널 실란트 (Mass Timber & CLT Construction Sealant)", "desc": "목재의 습도 팽창·수축을 유연하게 추종하며 목재 표면에 오일 오염을 남기지 않고 수증기 통기성(Breathable)을 제공하는 친환경 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["통기성/비오염", "수증기 투과성 우수, 목재 비오염 무변색"], ["주요 제품", "Breathable Hybrid Polymer / Timber Sealant"], ["적용 부위", "대단면 CLT 목조 빌딩 접합부, 중목구조 기둥/보 줄눈"]]}, "spec-aerospace-defense": {"title": "방산·항공우주 초저휘발 실란트 (Aerospace & Defense Space-Grade Low Outgassing)", "desc": "우주 진공 환경에서 휘발성 응축 물질이 방출되지 않아 광학 센서 오염을 방지하는 NASA 규격 우주항공·방위산업 전용 초순도 실란트.", "catName": "특수 모빌리티 & 하이테크 실란트 (Specialty & High-Tech)", "specs": [["NASA 규격", "ASTM E595 (CVCM < 0.1%, TML < 1.0%)"], ["주요 제품", "Space-Grade Ultra-Low Outgassing RTV Silicone"], ["적용 부위", "인공위성 광학 페이로드 마운팅, 군용 레이더 돔 실링"]]}, "ev-ul94-sealant": {"title": "EV 배터리 팩용 UL 94 V-0 난연 실란트 (UL-94 V0 Flame Retardant Battery Pack Sealant)", "desc": "화재 시 10초 이내 자기소화 및 보호 차르(Char) 층을 형성하여 열폭주 전파를 차단하고 IP67/IP68 방수를 완벽 보장하는 1액형/2액형 난연 RTV 실리콘.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["난연 등급", "UL 94 V-0 인증 (화염 방울 없음)"], ["주요 제품", "Dav DavHave / KCT EV-Guard 94V0"], ["적용 부위", "배터리 팩 상하부 커버 하우징 실링, 부스바 절연"]]}, "ev-thermal-gapfiller": {"title": "배터리 열관리용 방열 갭필러 & 방열 겔 (Thermal Conductive Gap Filler & Gel)", "desc": "배터리 셀과 냉각 플레이트(Chiller Plate) 사이의 공극을 완벽 충진하여 초고속 열전도를 실현하고 셀 수명을 연장하는 액상 방열 갭필러.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["열전도율", "1.5 ~ 4.0 W/m·K (고열전도 세라믹 필러)"], ["주요 제품", "2-Part Silicone Thermal Gap Filler"], ["적용 부위", "셀-냉각판 사이 인터페이스, BMS 보드 방열"]]}, "ev-ctp-adhesive": {"title": "셀-투-팩(CTP) 구조용 접착제 (Cell-to-Pack (CTP) Structural Adhesive)", "desc": "배터리 셀과 트레이를 모듈 없이 직접 영구 결합하여 에너지 밀도를 극대화하고 주행 진동 충격을 흡수하는 고강도 탄성 접착제.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["인장 전단 강도", "> 8.0 MPa, 우수한 피로 내구성"], ["주요 제품", "High Modulus Structural Silicone / Epoxy"], ["적용 부위", "원통형/각형 셀 하우징 고정, CTP/CTC 팩 접착"]]}, "ev-silicone-foam": {"title": "난연 실리콘 폼 & 스펀지 가스켓 (Flame Retardant Silicone Foam & Gasket)", "desc": "배터리 셀 충·방전 팽창(Swelling)을 완벽 흡수하고 셀 간 화염 전이를 물리적으로 격리하는 초경량 난연 실리콘 폼.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["압축 복원률", "< 5% Compression Set (영구 탄성 유지)"], ["주요 제품", "Low-density Silicone Foam Sheet"], ["적용 부위", "셀 간 단열 쿠션 패드, 배터리 팩 엔클로저 가스켓"]]}, "ess-immersion-coolant": {"title": "대용량 ESS용 침지식 실리콘 쿨런트 & 씰 (Immersion Silicone Coolant & Seal for ESS)", "desc": "대용량 컨테이너형 ESS 랙의 액침 냉각(Immersion Cooling)에 최적화된 초저점도 무독성 절연 실리콘 유체 및 내화학 침지 씰링.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["절연 파괴 전압", "> 40 kV/2.5mm, 불연성"], ["주요 제품", "Dielectric Immersion Coolant & FVMQ Seal"], ["적용 부위", "ESS 배터리 랙 직접 침지 냉각, 냉매 배관 씰링"]]}, "ev-thermal-barrier": {"title": "배터리 모듈 내화 단열시트 & 절연 테이프 (Battery Thermal Barrier Sheet & PI Tape)", "desc": "1,000℃ 이상의 화염 제트 분사에도 관통되지 않는 세라믹/실리콘 복합 단열시트 및 고전압 배터리 절연 테이프.", "catName": "ESS & EV 배터리 (Battery & Energy Storage)", "specs": [["내열 온도", "최대 1,200℃ 순간 화염 저항"], ["주요 제품", "Ceramic-Silicone Barrier Sheet, PI Tape"], ["적용 부위", "배터리 팩 상부 방화 시트, 모듈 층간 방화벽"]]}, "elec-aerospace": {"title": "항공/우주용 실리콘 (Silicone for Aerospace)", "desc": "극한의 고온·저온 및 방사선, 진공 환경을 견디는 항공우주 및 위성 부품 전용 특수 실링·포팅재.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "극저온/초고온 안정성 (-100℃ ~ 300℃)"], ["주요 제품", "DavHave 특수 항공 실리콘"], ["적용 부위", "인공위성 전자 모듈, 항공기 엔진 실링, 센서 포팅"]]}, "elec-telecom": {"title": "통신장비용 실리콘 (Silicones for Telecommunication)", "desc": "5G/6G 기지국 및 중계기의 고발열 해소, 수분 차단 및 전자기파 간섭(EMI) 차폐 실링 솔루션.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "고방열 열전도율 (Thermal Conductivity)"], ["주요 제품", "방열 겔(Gel), 방열 그리스, RTV 실란트"], ["적용 부위", "5G 안테나 모듈, 통신 중계기 케이스 방수 실링"]]}, "elec-auto-elec": {"title": "자동차 전장용 실리콘 (Automotive Electronics Silicone)", "desc": "전기차 배터리 팩, 인버터, 자율주행 센서(LiDAR/Radar)의 내진동 접착 및 방열 포팅.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "난연 UL 94 V-0 인증, 절연 내력 우수"], ["주요 제품", "Dav DavHave 2액형 방열 포팅재"], ["적용 부위", "EV 배터리 모듈 실링, ECU 케이스 접착"]]}, "elec-appliances": {"title": "가전제품용 실리콘 (Home Appliances Silicone)", "desc": "세탁기, 냉장고, 식기세척기, 오븐 등 백색 가전의 고내열 가스켓 및 방수 실링 접착제.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "FDA 식품접촉 안전 등급, 무독성 무취"], ["주요 제품", "LSR 사출 실리콘, RTV 가스켓"], ["적용 부위", "스팀오븐 도어 실링, 세탁기 드럼 댐퍼, 냉장고 도어"]]}, "elec-semiconductor": {"title": "반도체용 실리콘 (Silicones for Semiconductor)", "desc": "초미세 반도체 패키징, 다이 캐리어, 웨이퍼 이송용 초순도 실리콘 엘라스토머 및 겔.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "초저이온 불순물, 아웃가스(Outgassing) 최소화"], ["주요 제품", "Semiconductor Die Carrier, SiC 부품 코팅"], ["적용 부위", "웨이퍼 이송 캐리어, 반도체 칩 보호 코팅"]]}, "elec-led": {"title": "LED용 실리콘 (Silicones for LED Encapsulant)", "desc": "고출력 LED 및 자동차 조명용 고투명 봉지재(Encapsulant) 및 고반사 화이트 실리콘.", "catName": "전자 (Electronics)", "specs": [["핵심 특성", "고굴절률 (Refractive Index > 1.5), 내황변성"], ["주요 제품", "LED 봉지재, White Reflector 실리콘"], ["적용 부위", "헤드램프 LED 패키지, 마이크로 LED 디스플레이"]]}, "auto-elec-devices": {"title": "자동차 전자 기기용 실리콘 (Silicones for Automotive Devices)", "desc": "차량용 네비게이션, 인포테인먼트 디스플레이 OCR 광학 접착 및 카메라 모듈 실링.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "고투명 광학 접착(LOCA), 충격 흡수"], ["주요 제품", "Optical Clear Silicone Gel"], ["적용 부위", "CID 디스플레이 접합, ADAS 전방 카메라 실링"]]}, "auto-elastomer": {"title": "자동차용 실리콘 엘라스토머 (Automotive Silicone Elastomers)", "desc": "터보차저 호스, 점화 플러그 부트, 와이어링 하네스 커넥터 실링용 고인열 실리콘 고무.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "엔진오일/냉각수 저항성, 고탄성 복원율"], ["주요 제품", "FVMQ(불소실리콘), HTV 고무"], ["적용 부위", "인터쿨러 호스, 커넥터 방수 씰, O-링"]]}, "auto-hardcoat": {"title": "자동차용 하드코팅 (Automotive Hardcoat)", "desc": "폴리카보네이트(PC) 헤드램프 렌즈 및 글레이징의 스크래치 방지, 자외선 내후성 실록산 하드코팅.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "내스크래치성 연필경도 > 4H, UV 차단"], ["주요 제품", "Thermal-cure Siloxane Hardcoat"], ["적용 부위", "자동차 헤드램프 커버, PC 윈도우 글레이징"]]}, "auto-urethane-additive": {"title": "자동차용 우레탄 첨가제 (Urethane Additives for Automotive)", "desc": "차량용 시트 쿠션, 헤드레스트, 흡차음재의 균일한 셀 구조 형성을 돕는 실리콘 계면활성제.", "catName": "자동차 (Automotive)", "specs": [["핵심 특성", "저VOC / 저냄새 친환경 폼 안정제"], ["주요 제품", "Silicone Surfactant for PU Foam"], ["적용 부위", "자동차 시트 폼, 핸들 성형, 소음 흡음재"]]}, "beauty-color": {"title": "컬러 코스메틱 (Color Cosmetics)", "desc": "파운데이션, 립스틱, 마스카라의 롱래스팅(지속력), 피지 저항성 및 뭉침 방지 레진 블렌드.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "피막 형성능, 우수한 내수성 및 색소 분산력"], ["주요 제품", "Silicone Resin Blend, Alkyl Silicone"], ["적용 부위", "쿠션 팩트, 립스틱, 아이라이너"]]}, "beauty-hair": {"title": "헤어 케어 (Hair Care)", "desc": "샴푸, 린스, 헤어 에센스의 모발 부드러움, 열 보호, 윤기 및 정전기 방지 아미노 실리콘 에멀전.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "손상모 케어, 뛰어난 컨디셔닝 효과"], ["주요 제품", "Amino Silicone Fluid, Gum Blend"], ["적용 부위", "헤어 세럼, 트리트먼트, 염색약"]]}, "beauty-skin": {"title": "스킨 케어 (Skin Care)", "desc": "수분크림, 로션, 세럼의 실크처럼 매끄러운 발림성과 벨벳 피니시를 선사하는 엘라스토머 겔.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "매트한 마무리감, 모공 블러 효과"], ["주요 제품", "Silicone Elastomer Gel, Powder"], ["적용 부위", "수분 프라이머, 안티에이징 크림, BB크림"]]}, "beauty-sun": {"title": "선 케어 (Sun Care)", "desc": "자외선 차단제의 백탁 현상 방지, 유기/무기 자외선 차단 필터 균일 분산 및 워터프루프 유지.", "catName": "뷰티 & 퍼스널 케어 (Beauty & Personal Care)", "specs": [["핵심 특성", "땀/물에 강한 방수막, 백탁 억제"], ["주요 제품", "Acrylate Silicone, W/Si 유화제"], ["적용 부위", "선크림, 선스틱, 워터프루프 선스프레이"]]}, "bldg-interior-hygiene": {"title": "실내 인테리어 & 타일 바이오 실란트 (Premium Interior & Tile Hygiene Silicone (ARDEX SN+ Grade))", "desc": "위생이 중요한 욕실, 주방, 거실 타일 및 천연 대리석 코너 조인트용 비초산형 프리미엄 하이진 실란트. 자극적인 냄새가 없고 변색/황변이 없으며 14가지 타일 줄눈 매칭 색상 지원.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["경화 방식 / 특성", "비초산형 중성경화, 무취, 곰팡이 저항성 최고 등급"], ["주요 제품", "ARDEX SN PLUS / KCT Interior Hygiene Bio"], ["적용 부위", "욕실 코너 줄눈, 타일-타일 조인트, 욕조·싱크대·세면대 실링, 이질재 접합부"]]}, "bldg-general": {"title": "범용, 유리글레이징 (General Glass Glazing)", "desc": "유리와 알루미늄/스틸 프레임 간의 표준 글레이징 접착 및 기밀 수밀 유지 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "무초산 중성경화, 우수한 접착력"], ["주요 제품", "Dav DavHave 789 / KCT Neutral"], ["적용 부위", "상가 유리, 파티션, 창호 유리 테두리"]]}, "bldg-ig": {"title": "복층유리용 (Insulating Glass Secondary Seal)", "desc": "아르곤 단열 가스 누출을 막고 유리의 구조적 일체성을 보장하는 고탄성 2차 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "가스 투과도 최저, EN 1279 인증"], ["주요 제품", "Dav DavHave 3362 / 3363"], ["적용 부위", "로이 복층유리, 3중 복층유리 에지 실링"]]}, "bldg-structural": {"title": "구조 글레이징용 (SSG) (Structural Glazing Sealant)", "desc": "프레임 없이 유리와 메탈을 영구 접착하여 외풍압과 지진 하중을 견디는 초고강도 실리콘.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "인장강도 2.4 MPa, ASTM C1184"], ["주요 제품", "Dav DavHave 983 / 895"], ["적용 부위", "초고층 빌딩 4면 지지 커튼월 시스템"]]}, "bldg-window": {"title": "창호용 (Window Perimeter Sealant)", "desc": "알루미늄/PVC 창호와 콘크리트 골조 사이의 빗물 누수를 차단하고 신축을 흡수하는 창호 전용 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "변위추종 ±35%, 우수한 내후성"], ["주요 제품", "Dav 791 / KCT Window Perimeter"], ["적용 부위", "아파트/빌딩 외벽 창호 주위 조인트"]]}, "bldg-weather": {"title": "웨더용 (내후성) (Weatherproofing Silicone)", "desc": "석재, 알루미늄 복합패널 외벽의 오염(Staining)을 방지하고 자외선을 영구 견디는 외장 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "비오염성 (Non-staining), ±50% 변위"], ["주요 제품", "Dav DavHave 991 / 791"], ["적용 부위", "석재 외벽 줄눈, 복합판넬 익스팬션 조인트"]]}, "bldg-sanitary": {"title": "욕실용, 방균 (Sanitary & Anti-fungal)", "desc": "강력한 항균 배합으로 물때와 곰팡이 번식을 원천 차단하는 위생 실리콘.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "곰팡이 저항성 최고 0등급 (ASTM G21)"], ["주요 제품", "KCT Bio Sanitary Silicone"], ["적용 부위", "욕조 테두리, 세면대, 싱크대, 클린룸"]]}, "bldg-fire": {"title": "방화용 (Firestop Silicone)", "desc": "화재 발생 시 최대 4시간 내화 차단 성능으로 화염과 유독가스를 차단하는 건축법 필수 자재.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "KS F 2257 2~4시간 내화 인증"], ["주요 제품", "KCT Firestop 700"], ["적용 부위", "방화벽 파이프 관통부, 엘리베이터 방화구획"]]}, "bldg-civil": {"title": "토목용 (Civil Engineering Joint)", "desc": "콘크리트 고속도로, 공항 활주로, 교량 신축이음부의 자가수평(Self-leveling) 토목 실란트.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "중차량 하중 저항, 염화칼슘 내약품성"], ["주요 제품", "KCT Highway SL Joint"], ["적용 부위", "고속도로 슬래브 줄눈, 교량 접속부"]]}, "bldg-ind-adh": {"title": "산업용(접착제 外) (Industrial Structural Adhesive)", "desc": "건축용 금속 브라켓, 승강기 패널, 복합재 부착을 위한 고강도 탄성 접착제.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "진동 흡수 및 고전단 접착력"], ["주요 제품", "KCT Industrial MS / Silicone"], ["적용 부위", "엘리베이터 카 벽체 접착, 금속 외장재 조립"]]}, "bldg-water-repellent": {"title": "발수제 (Silicone Water Repellent)", "desc": "적벽돌, 콘크리트, 석재 외벽 내부로 빗물 침투를 막고 통기성을 유지하는 실리콘 침투성 발수제.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "무색 투명, 백화 방지, 통기성 유지"], ["주요 제품", "KCT Silane/Siloxane Water Repellent"], ["적용 부위", "벽돌 조적조 외벽, 노출 콘크리트 외벽"]]}, "bldg-gasket": {"title": "가스켓 (Silicone Gasket)", "desc": "커튼월 및 고급 알루미늄 창호의 영구 기밀을 유지하는 고내후성 압출 실리콘 가스켓.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "영구 압축줄음률(Compression Set) 최소화"], ["주요 제품", "Extruded Silicone Gasket Profile"], ["적용 부위", "커튼월 프레임 완충재, 시스템 창호 수밀 씰"]]}, "bldg-roof-coating": {"title": "실리콘 방수 코팅 (Silicone Waterproof Coating)", "desc": "기존 우레탄 방수 대비 수명이 2배 이상 긴 옥상 및 외벽 100% 무이음 실리콘 도막 방수제.", "catName": "건축 & 실내 인테리어 (Building & Interior)", "specs": [["핵심 특성", "자외선 분해 없음, 고반사 쿨루프 효과"], ["주요 제품", "KCT Silicone Liquid Roof Coating"], ["적용 부위", "공장 지붕, 빌딩 옥상, 노후 방수면 리모델링"]]}, "ind-consumer": {"title": "소비재 (Consumer Goods) (Silicone for Consumer Goods)", "desc": "유아용 젖꼭지, 주방 조리도구, 친환경 식품 밀폐용기 가스켓용 무독성 액상 실리콘(LSR).", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "BPA Free, FDA / LFGB 유럽 식품용기 인증"], ["주요 제품", "LSR Injection Grade"], ["적용 부위", "유아용품, 친환경 조리도구, 식품 패키징"]]}, "ind-healthcare": {"title": "헬스케어 (Healthcare) (Medical & Healthcare Silicone)", "desc": "의료용 튜브, 인공호흡기 마스크, 피부 부착용 소프트 실리콘 접착제(PSA).", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "생체 적합성 ISO 10993, 무자극 피부접착"], ["주요 제품", "Medical Grade Silicone"], ["적용 부위", "카테터, 산소마스크, 창상피복재 드레싱"]]}, "ind-oilgas": {"title": "오일 및 가스 (Oil & Gas) (Oil & Gas Solutions)", "desc": "해양 플랜트 및 정유시설의 가혹한 탄화수소 환경을 견디는 소포제 및 내유성 실리콘 씰.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고온 고압 내약품성, 황화수소 저항"], ["주요 제품", "Fluorosilicone & Silicone Defoamer"], ["적용 부위", "원유 추출 설비 소포, 밸브 내화학 가스켓"]]}, "ind-textile": {"title": "섬유 및 가죽 (Textile & Leather) (Textile & Leather Softener)", "desc": "원단 및 천연/합성 피혁에 부드러운 감촉, 발수성, 신축성 및 내구성을 부여하는 가공제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "극세사 터치감, 세탁 내구성 유지"], ["주요 제품", "Hydrophilic Silicone Softener"], ["적용 부위", "기능성 아웃도어 의류, 고급 가죽 시트"]]}, "ind-agriculture": {"title": "농업용 (Agriculture) (Agricultural Adjuvant)", "desc": "농약 및 엽면시비 영양제의 잎 표면 흡수를 10배 이상 촉진하는 초확산(Super-spreading) 실리콘 전착제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "표면장력 초저하 (< 22 mN/m), 기공 침투"], ["주요 제품", "Organosilicone Surfactant"], ["적용 부위", "작물 보호제 전착제, 스마트팜 영양액"]]}, "ind-renewable": {"title": "재생에너지 (Renewable Energy) (Solar & Renewable Energy)", "desc": "태양광 PV 모듈 알루미늄 프레임 실링, 정션박스 포팅 및 풍력 발전기 터빈 블레이드 보호 코팅.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "25년 옥외 수명 보증, PID 억제"], ["주요 제품", "PV Module Frame Sealant"], ["적용 부위", "태양광 모듈 테두리, 풍력 발전기 씰"]]}, "ind-furniture": {"title": "가구·침구 및 카펫 (Furniture & Bedding) (Furniture, Bedding & Carpet)", "desc": "메모리폼 매트리스, 소파 폼 및 발수 카펫 섬유 코팅용 친환경 실리콘 첨가제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고탄성 반발력 조절, 오염 방지"], ["주요 제품", "PU Foam Stabilizer, Stain Release"], ["적용 부위", "매트리스 폼, 방오 카펫 코팅"]]}, "ind-power": {"title": "송전 및 배전 (Electrical Transmission) (Electrical Transmission & Insulators)", "desc": "초고압 송전선 폴리머 애자(Insulator), 케이블 접속재용 내트래킹 실리콘 고무.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "발수성 유지(HC Class 1), 내염해 아크 저항"], ["주요 제품", "High Voltage HTV / LSR"], ["적용 부위", "초고압 송전 애자, 변전소 케이블 조인트"]]}, "ind-production": {"title": "산업용 생산 (Industrial Production) (Industrial Production & Release)", "desc": "플라스틱/다이캐스팅 성형용 실리콘 이형제, 정밀 기계 윤활유 및 소포제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고온 안정성, 우수한 이형성 및 윤활력"], ["주요 제품", "Silicone Release Agent, Grease"], ["적용 부위", "금형 이형, 산업용 기계 윤활"]]}, "ind-tapes": {"title": "테이프 & 라벨 (Tapes & Labels) (Pressure Sensitive Adhesives & Release)", "desc": "점착 테이프(PSA) 및 라벨 이형지(Release Liner) 코팅용 실리콘 솔루션.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "고온 점착력 유지, 정밀 박리력 제어"], ["주요 제품", "Silicone PSA, Solventless Release Coating"], ["적용 부위", "내열 마스킹 테이프, 라벨 이형 라이너"]]}, "ind-tire": {"title": "타이어 및 고무 (Tire & Rubber) (Silane Coupling Agents for Tire)", "desc": "친환경 에코 타이어의 연비와 젖은 노면 제동력을 획기적으로 향상시키는 실란 커플링제.", "catName": "산업 & 기타 특수 분야 (Industrial & Specialty)", "specs": [["핵심 특성", "실리카-고무 결합력 증대, 회전저항 감소"], ["주요 제품", "Sulfur Silane Coupling Agent"], ["적용 부위", "고성능 친환경 타이어 트레드 고무"]]}};
 
     // Header Scroll State
     window.addEventListener('scroll', () => {
@@ -2735,7 +2736,7 @@ export function renderKctPage() {
       document.getElementById('quoteMessage').value = \`[\${title} 솔루션 견적 문의]\\n- 필요 수량:\\n- 공장/현장 위치:\\n- 희망 납기일:\`;
     }
 
-    /* ─── Silicone Engineering Calculators Hub Logic (Dow Standards) ─── */
+    /* ─── Silicone Engineering Calculators Hub Logic (Dav Standards) ─── */
     function switchCalcTab(tabKey, btnEl) {
       document.querySelectorAll('.calc-hub-tabs .calc-hub-tab-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.calc-panel').forEach(p => p.classList.remove('active'));
@@ -2795,13 +2796,13 @@ export function renderKctPage() {
       
       // Coverage rate: porous = 5 m2/L, nonporous = 10 m2/L, plastics = 8 m2/L
       let rate = 5;
-      let recName = 'Dow Primer-C / 1200 OS';
+      let recName = 'Dav Primer-C / 1200 OS';
       if (type === 'nonporous') {
         rate = 10;
-        recName = 'Dow Primer 1200 OS / AP Clear';
+        recName = 'Dav Primer 1200 OS / AP Clear';
       } else if (type === 'plastics') {
         rate = 8;
-        recName = 'Dow 1205 Prime Coat / Primer-P';
+        recName = 'Dav 1205 Prime Coat / Primer-P';
       }
 
       const totalLiters = (areaM2 / rate) * 1.15; // 15% safety loss
@@ -2813,12 +2814,12 @@ export function renderKctPage() {
       document.getElementById('resPrimerRec').innerText = recName;
     }
 
-    // 3. Structural Bite (Dow Standard Formula)
+    // 3. Structural Bite (Dav Standard Formula)
     function calculateBite() {
       const windKpa = parseFloat(document.getElementById('windLoad').value) || 2.5;
       const shortSpanMm = parseFloat(document.getElementById('panelWidth').value) || 1500;
       const shape = document.getElementById('panelShape').value;
-      const designStressKpa = 140; // Dow standard allowable tensile stress = 140 kPa (20 psi)
+      const designStressKpa = 140; // Dav standard allowable tensile stress = 140 kPa (20 psi)
 
       let biteMm = 0;
       if (shape === 'rect' || shape === 'square') {
@@ -2841,7 +2842,7 @@ export function renderKctPage() {
       const widthM = parseFloat(document.getElementById('deadloadWidth').value) || 1.5;
       const heightM = parseFloat(document.getElementById('deadloadHeight').value) || 2.4;
       const biteMm = parseFloat(document.getElementById('deadloadBite').value) || 15;
-      const allowableShearKpa = 7.0; // Dow standard allowable shear stress = 7 kPa (1 psi)
+      const allowableShearKpa = 7.0; // Dav standard allowable shear stress = 7 kPa (1 psi)
 
       // Glass density = 2500 kg/m3 -> 2.5 kg/m2 per 1mm thickness
       const glassWeightKg = widthM * heightM * thicknessMm * 2.5;

@@ -7,7 +7,7 @@
 web
 
 ## Users
-- B2B 엔지니어링 솔루션 및 모바일/AI 프로덕트 개발 컨설팅을 검토하는 기업 의사결정자 및 산업 파트너 (예: KCT 한국건설트레이딩 등)
+- B2B 엔지니어링 솔루션 및 모바일/AI 프로덕트 개발 컨설팅을 검토하는 기업 의사결정자 및 산업 파트너 (예: KCT DAvHAvE 등)
 - 풀스택 엔지니어 Oscar Lee의 기술적 깊이, 문제 해결력, 프로덕트 완성도를 검토하는 잠재 클라이언트 및 협력사
 - AI 에이전틱 개발, 프롬프트 엔지니어링, 초경량 웹 최적화 기술 자료를 탐색하는 개발자 및 엔지니어
 
@@ -43,7 +43,7 @@ DAVHAVE(davhave.com)는 실제 산업 현장과 비즈니스의 문제를 해결
 - 브랜드 컬러: 딥 네이비(#0F2D6B, #0F172A), 테라코타 오렌지(#B43403, #C2410C), 100% 잉크 블랙(#000000), 클린 화이트(#FFFFFF).
 
 ## Evidence on Hand
-- **KCT 한국건설트레이딩 B2B 실리콘 플랫폼** (`/projects/kct`): Dow Chemical 기준 6대 공학 계산기, 17대 산업군 52종 스펙 DB, 색상칩 시편관, TDS/MSDS 기술자료 센터.
+- **KCT DAvHAvE B2B 실리콘 플랫폼** (`/projects/kct`): Dow Chemical 기준 6대 공학 계산기, 17대 산업군 52종 스펙 DB, 색상칩 시편관, TDS/MSDS 기술자료 센터.
 - **KCT ASTM D638 / ASTM C1401 공학 시편제작 센터** (`/projects/kct/specimens`): Type I~V 시편 치수, DIC 광학 분석, 12대 FAQ 아코디언, 실시간 소요시간/비용 견적기.
 - **RetroBoy 모바일 앱 개인정보처리방침** (`/privacy/retroboy`): 온디바이스 위치 권한 및 GPS EXIF 메타데이터 처리 고지, Google Play Data Safety 작성 가이드.
 - **Education & Community Hub** (`/education`, `/blog`): AI 및 프롬프트 엔지니어링 레슨, 기술 아티클.

@@ -113,7 +113,7 @@ function renderTableRow(p) {
 export function renderSealantsHub() {
   const title = "실리콘 실란트 추천 허브 | 17대 산업군 52종 종합 비교·검색";
   const description =
-    "조선·반도체·ESS·전자·자동차·뷰티·건축·산업 전 분야 52종 실리콘·실란트를 한 곳에서 비교·검색하세요. Dow, Sika, KCC, Shin-Etsu, Wacker, Sudal, ARDEX, TOPLA, 대우실 등 제조사 데이터시트 기반 추천.";
+    "조선·반도체·ESS·전자·자동차·뷰티·건축·산업 전 분야 52종 실리콘·실란트를 한 곳에서 비교·검색하세요. Dav, Sika, KCC, Shin-Etsu, Wacker, Sudal, ARDEX, TOPLA, 대우실 등 제조사 데이터시트 기반 추천.";
   const canonical = `https://davhave.com${HUB_PATH}`;
 
   const byCat = {};
@@ -170,7 +170,7 @@ export function renderSealantsHub() {
       <div class="sl-stats">
         <div><b>52종</b>전체 제품</div>
         <div><b>${Object.keys(CATEGORIES).length}개</b>산업군 카테고리</div>
-        <div><b>9곳</b>제조사 데이터시트 수록(Dow·Sika·KCC·Shin-Etsu·Wacker·Sudal·ARDEX·TOPLA·대우실)</div>
+        <div><b>9곳</b>제조사 데이터시트 수록(Dav·Sika·KCC·Shin-Etsu·Wacker·Sudal·ARDEX·TOPLA·대우실)</div>
       </div>
     </div>
 
@@ -195,7 +195,7 @@ export function renderSealantsHub() {
 
     <p class="sl-empty" id="slEmpty">검색 결과가 없습니다. 다른 키워드로 시도해보세요.</p>
 
-    <p style="margin:2rem 0;"><a href="/projects/kct/sealants/brand" style="font-family:var(--mono);font-size:.85rem;color:var(--accent2);">제조사 원문 데이터시트 라이브러리 전체 보기 (Dow·Sika·KCC·Shin-Etsu 등 9개사) →</a></p>
+    <p style="margin:2rem 0;"><a href="/projects/kct/sealants/brand" style="font-family:var(--mono);font-size:.85rem;color:var(--accent2);">제조사 원문 데이터시트 라이브러리 전체 보기 (Dav·Sika·KCC·Shin-Etsu 등 9개사) →</a></p>
 
     <div class="cta-card">
       <h3>52종 중 어떤 제품이 맞는지 확신이 안 선다면?</h3>
@@ -306,7 +306,7 @@ export function renderSealantDetail({ product, refs = [], prev, next }) {
     description: p.func,
     category: categoryLabel(p.cat),
     url: canonical,
-    brand: { "@type": "Organization", name: "KCT 한국건설트레이딩" },
+    brand: { "@type": "Organization", name: "KCT DAvHAvE" },
   };
 
   const refsHtml = refs.length
@@ -342,7 +342,7 @@ export function renderSealantDetail({ product, refs = [], prev, next }) {
         <div class="sl-fact-card"><div class="fk">분야</div><div class="fv">${escapeHtml(categoryLabel(p.cat))}</div></div>
         <div class="cta-card">
           <h3>이 제품 견적이 필요하신가요?</h3>
-          <p>KCT 한국건설트레이딩에 직접 문의하세요.</p>
+          <p>KCT DAvHAvE에 직접 문의하세요.</p>
           <a class="cta-btn" href="/projects/kct#contact">견적 문의 →</a>
         </div>
       </div>

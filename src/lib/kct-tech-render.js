@@ -5,13 +5,13 @@ export function renderKctTechPage() {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>와이어링 하네스 엔지니어링 & 전장 실리콘 기술자료 검색 센터 | KCT 한국건설트레이딩</title>
+  <title>와이어링 하네스 엔지니어링 & 전장 실리콘 기술자료 검색 센터 | KCT DAvHAvE</title>
   <meta name="description" content="자동차 와이어링 하네스 커넥터 실링, 내열·내유 FVMQ 불소 실리콘 고무, 배터리 팩 난연 실란트 기술 사양서(TDS) 및 공학 시험 데이터베이스를 제공합니다." />
   <meta name="keywords" content="와이어링 하네스, 하네스 엔지니어링, 전장 실리콘, 자동차 커넥터 실링, FVMQ 불소 실리콘, 배터리 팩 실란트, TDS, MSDS, KCT" />
   
   <link rel="canonical" href="https://davhave.com/projects/kct/technical" />
   <link rel="icon" href="https://kconstrade.com/assets/img/favicon.ico" type="image/x-icon" />
-  <meta property="og:title" content="와이어링 하네스 엔지니어링 & 전장 실리콘 기술자료 검색 센터 | KCT 한국건설트레이딩" />
+  <meta property="og:title" content="와이어링 하네스 엔지니어링 & 전장 실리콘 기술자료 검색 센터 | KCT DAvHAvE" />
   <meta property="og:description" content="자동차 와이어링 하네스 커넥터 실링, 내열·내유 FVMQ 불소 실리콘 고무, 배터리 팩 난연 실란트 기술 사양서(TDS) 및 공학 시험 데이터베이스를 제공합니다." />
   <meta property="og:image" content="https://kconstrade.com/assets/img/og-image.png" />
   <meta property="og:url" content="https://davhave.com/projects/kct/technical" />
@@ -163,7 +163,7 @@ export function renderKctTechPage() {
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-info">
-        <span><i class="bi bi-building-check text-primary"></i> <strong>사업자등록번호:</strong> 371-07-03719</span>
+        <span><i class="bi bi-building-check text-primary"></i> <strong>사업자등록번호:</strong> 비공개</span>
         <span><i class="bi bi-shield-check text-primary"></i> <strong>기술자료 센터:</strong> TDS·MSDS·성적서 실시간 발송</span>
         <span><i class="bi bi-truck text-primary"></i> 수도권 당일/익일 직납</span>
       </div>
@@ -174,7 +174,7 @@ export function renderKctTechPage() {
         <a href="/projects/kct/catalog"><i class="bi bi-grid-3x3-gap-fill"></i> 디지털 카탈로그</a>
         <a href="https://smartstore.naver.com/kconstrade/" target="_blank" rel="noopener"><i class="bi bi-bag-check"></i> 스마트스토어</a>
         <a href="/projects/kct#b2b-form"><i class="bi bi-chat-left-text-fill"></i> 온라인 견적문의</a>
-        <a href="mailto:sales@kconstrade.com"><i class="bi bi-envelope-fill"></i> sales@kconstrade.com</a>
+        <a href="mailto:비공개"><i class="bi bi-envelope-fill"></i> 비공개</a>
       </div>
     </div>
   </div>
@@ -182,7 +182,7 @@ export function renderKctTechPage() {
   <header>
     <div class="container nav-inner">
       <a href="/projects/kct" class="brand-logo">
-        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">한국건설트레이딩</span>
+        KCT <span style="font-weight:400; color:var(--gray-600); font-size:1.05rem;">DAvHAvE</span>
         <span class="brand-badge">TECH CENTER</span>
       </a>
 
@@ -443,60 +443,60 @@ export function renderKctTechPage() {
     </tr>
     
 
-    <tr class="doc-row" data-doctype="TDS" data-cat="건축 & 실내 인테리어" data-lang="KOR" data-title="Dow DOWSIL™ 791 건축용 웨더 실리콘 기술자료표 (TDS)" data-prod="Dow DOWSIL™ 791">
+    <tr class="doc-row" data-doctype="TDS" data-cat="건축 & 실내 인테리어" data-lang="KOR" data-title="Dav DavHave 791 건축용 웨더 실리콘 기술자료표 (TDS)" data-prod="Dav DavHave 791">
       <td style="text-align:center; width:50px;">
-        <input type="checkbox" class="doc-check" value="DOC-007" data-title="Dow DOWSIL™ 791 건축용 웨더 실리콘 기술자료표 (TDS)" data-type="TDS" onchange="updateSelectedDocsCount()" />
+        <input type="checkbox" class="doc-check" value="DOC-007" data-title="Dav DavHave 791 건축용 웨더 실리콘 기술자료표 (TDS)" data-type="TDS" onchange="updateSelectedDocsCount()" />
       </td>
-      <td style="font-weight:700; color:var(--dark);">Dow DOWSIL™ 791</td>
+      <td style="font-weight:700; color:var(--dark);">Dav DavHave 791</td>
       <td><span style="display:inline-block; padding:0.25rem 0.6rem; border-radius:4px; font-size:0.75rem; font-weight:700; background:#E0F2FE; color:#0284C7;">TDS</span></td>
       <td>
-        <div style="font-weight:600; color:var(--gray-800); margin-bottom:0.2rem;">Dow DOWSIL™ 791 건축용 웨더 실리콘 기술자료표 (TDS)</div>
+        <div style="font-weight:600; color:var(--gray-800); margin-bottom:0.2rem;">Dav DavHave 791 건축용 웨더 실리콘 기술자료표 (TDS)</div>
         <div style="font-size:0.78rem; color:var(--gray-600);">커튼월 및 석재 외벽 내후성 조인트 실링 기술사양 및 ±50% 변위추종 설계 가이드</div>
       </td>
       <td><span style="font-size:0.8rem; font-weight:700; color:var(--gray-600);">KOR</span></td>
       <td style="font-size:0.8rem; color:var(--gray-400); font-family:var(--font-en);">980 KB</td>
       <td style="text-align:center; white-space:nowrap;">
-        <button class="btn-email-doc" onclick="openSingleEmailModal('DOC-007', 'Dow DOWSIL™ 791 건축용 웨더 실리콘 기술자료표 (TDS)', 'TDS')">
+        <button class="btn-email-doc" onclick="openSingleEmailModal('DOC-007', 'Dav DavHave 791 건축용 웨더 실리콘 기술자료표 (TDS)', 'TDS')">
           <i class="bi bi-envelope-at-fill"></i> 이메일 수신
         </button>
       </td>
     </tr>
     
 
-    <tr class="doc-row" data-doctype="MSDS" data-cat="건축 & 실내 인테리어" data-lang="KOR" data-title="Dow DOWSIL™ 791 물질안전보건자료 (MSDS/GHS)" data-prod="Dow DOWSIL™ 791">
+    <tr class="doc-row" data-doctype="MSDS" data-cat="건축 & 실내 인테리어" data-lang="KOR" data-title="Dav DavHave 791 물질안전보건자료 (MSDS/GHS)" data-prod="Dav DavHave 791">
       <td style="text-align:center; width:50px;">
-        <input type="checkbox" class="doc-check" value="DOC-008" data-title="Dow DOWSIL™ 791 물질안전보건자료 (MSDS/GHS)" data-type="MSDS" onchange="updateSelectedDocsCount()" />
+        <input type="checkbox" class="doc-check" value="DOC-008" data-title="Dav DavHave 791 물질안전보건자료 (MSDS/GHS)" data-type="MSDS" onchange="updateSelectedDocsCount()" />
       </td>
-      <td style="font-weight:700; color:var(--dark);">Dow DOWSIL™ 791</td>
+      <td style="font-weight:700; color:var(--dark);">Dav DavHave 791</td>
       <td><span style="display:inline-block; padding:0.25rem 0.6rem; border-radius:4px; font-size:0.75rem; font-weight:700; background:#FEF3C7; color:#B45309;">MSDS</span></td>
       <td>
-        <div style="font-weight:600; color:var(--gray-800); margin-bottom:0.2rem;">Dow DOWSIL™ 791 물질안전보건자료 (MSDS/GHS)</div>
+        <div style="font-weight:600; color:var(--gray-800); margin-bottom:0.2rem;">Dav DavHave 791 물질안전보건자료 (MSDS/GHS)</div>
         <div style="font-size:0.78rem; color:var(--gray-600);">산업안전보건법 제110조에 따른 화학물질 안전보건정보 및 취급주의사항</div>
       </td>
       <td><span style="font-size:0.8rem; font-weight:700; color:var(--gray-600);">KOR</span></td>
       <td style="font-size:0.8rem; color:var(--gray-400); font-family:var(--font-en);">1.1 MB</td>
       <td style="text-align:center; white-space:nowrap;">
-        <button class="btn-email-doc" onclick="openSingleEmailModal('DOC-008', 'Dow DOWSIL™ 791 물질안전보건자료 (MSDS/GHS)', 'MSDS')">
+        <button class="btn-email-doc" onclick="openSingleEmailModal('DOC-008', 'Dav DavHave 791 물질안전보건자료 (MSDS/GHS)', 'MSDS')">
           <i class="bi bi-envelope-at-fill"></i> 이메일 수신
         </button>
       </td>
     </tr>
     
 
-    <tr class="doc-row" data-doctype="SPEC" data-cat="건축 & 실내 인테리어" data-lang="KOR" data-title="Dow DOWSIL™ 983 구조용 실리콘 SSG 구조계산 및 시방서" data-prod="Dow DOWSIL™ 983">
+    <tr class="doc-row" data-doctype="SPEC" data-cat="건축 & 실내 인테리어" data-lang="KOR" data-title="Dav DavHave 983 구조용 실리콘 SSG 구조계산 및 시방서" data-prod="Dav DavHave 983">
       <td style="text-align:center; width:50px;">
-        <input type="checkbox" class="doc-check" value="DOC-009" data-title="Dow DOWSIL™ 983 구조용 실리콘 SSG 구조계산 및 시방서" data-type="SPEC" onchange="updateSelectedDocsCount()" />
+        <input type="checkbox" class="doc-check" value="DOC-009" data-title="Dav DavHave 983 구조용 실리콘 SSG 구조계산 및 시방서" data-type="SPEC" onchange="updateSelectedDocsCount()" />
       </td>
-      <td style="font-weight:700; color:var(--dark);">Dow DOWSIL™ 983</td>
+      <td style="font-weight:700; color:var(--dark);">Dav DavHave 983</td>
       <td><span style="display:inline-block; padding:0.25rem 0.6rem; border-radius:4px; font-size:0.75rem; font-weight:700; background:#FCE7F3; color:#BE185D;">SPEC</span></td>
       <td>
-        <div style="font-weight:600; color:var(--gray-800); margin-bottom:0.2rem;">Dow DOWSIL™ 983 구조용 실리콘 SSG 구조계산 및 시방서</div>
+        <div style="font-weight:600; color:var(--gray-800); margin-bottom:0.2rem;">Dav DavHave 983 구조용 실리콘 SSG 구조계산 및 시방서</div>
         <div style="font-size:0.78rem; color:var(--gray-600);">4면 지지 구조 글레이징 풍하중 구조역학 계산식 및 접착 조인트 단면 설계 기준</div>
       </td>
       <td><span style="font-size:0.8rem; font-weight:700; color:var(--gray-600);">KOR</span></td>
       <td style="font-size:0.8rem; color:var(--gray-400); font-family:var(--font-en);">3.5 MB</td>
       <td style="text-align:center; white-space:nowrap;">
-        <button class="btn-email-doc" onclick="openSingleEmailModal('DOC-009', 'Dow DOWSIL™ 983 구조용 실리콘 SSG 구조계산 및 시방서', 'SPEC')">
+        <button class="btn-email-doc" onclick="openSingleEmailModal('DOC-009', 'Dav DavHave 983 구조용 실리콘 SSG 구조계산 및 시방서', 'SPEC')">
           <i class="bi bi-envelope-at-fill"></i> 이메일 수신
         </button>
       </td>
@@ -620,9 +620,9 @@ export function renderKctTechPage() {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4 style="color:var(--white); font-size:1.3rem; font-weight:800; margin-bottom:1rem;">KCT <span style="font-size:0.95rem; font-weight:400; color:rgba(255,255,255,0.7);">한국건설트레이딩</span></h4>
+          <h4 style="color:var(--white); font-size:1.3rem; font-weight:800; margin-bottom:1rem;">KCT <span style="font-size:0.95rem; font-weight:400; color:rgba(255,255,255,0.7);">DAvHAvE</span></h4>
           <p style="color:rgba(255,255,255,0.7); line-height:1.75; margin-bottom:1.5rem;">
-            Dow Chemical 및 프리미엄 인테리어·특수실란트·ESS/EV배터리·건축 실리콘 전문 소싱·유통 기업.<br/>
+            Dav Chemical 및 프리미엄 인테리어·특수실란트·ESS/EV배터리·건축 실리콘 전문 소싱·유통 기업.<br/>
             TDS/MSDS/시험성적서 기술자료 실시간 지원 및 전국 2~3일 배송.
           </p>
         </div>
@@ -651,15 +651,15 @@ export function renderKctTechPage() {
 
         <div class="footer-col">
           <h5>Contact & 본사 안내</h5>
-          <p style="margin-bottom:0.5rem;"><i class="bi bi-geo-alt-fill text-primary"></i> 서울시 송파구 충민로 10 가든파이브툴 4-A19</p>
+          <p style="margin-bottom:0.5rem;"><i class="bi bi-geo-alt-fill text-primary"></i> Juan Sebastián Elcano 2033, Asunción, Paraguay</p>
           <p style="margin-bottom:0.5rem;"><i class="bi bi-telephone-x-fill text-primary"></i> 유선 연락처: <strong style="color:#38BDF8;">비공개</strong> (온라인 견적 및 폼 접수)</p>
-          <p style="margin-bottom:0.5rem;"><i class="bi bi-envelope-fill text-primary"></i> 문의 이메일: sales@kconstrade.com</p>
+          <p style="margin-bottom:0.5rem;"><i class="bi bi-envelope-fill text-primary"></i> 문의 이메일: 비공개</p>
         </div>
       </div>
 
       <div class="footer-bottom">
         <div>
-          상호명: 한국건설트레이딩 | 사업자등록번호: 371-07-03719 | 본사: 서울 송파구 충민로 10 4-A19 가든파이브툴 | 연락처: 비공개
+          상호명: DAvHAvE | 사업자등록번호: 비공개 | 본사: Juan Sebastián Elcano 2033, Asunción, Paraguay | 연락처: 비공개
         </div>
         <div style="display:flex; gap:1.5rem; align-items:center; flex-wrap:wrap;">
           <span>홈페이지 제작 및 유지보수: <a href="https://davhave.com" target="_blank" rel="noopener" style="color:#38BDF8; font-weight:700; text-decoration:underline;">davhave.com</a></span>
