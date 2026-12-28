@@ -1,3 +1,6 @@
+import { renderGuide } from "./guide-render.js";
+import { renderHome } from "./home-render.js";
+import { EDU_HUB_GUIDE, CATEGORY_GUIDES, AI_SUB_GUIDES } from "./guide-pages.js";
 import { escapeHtml, head, navBar, renderFooter, formatDate, localNav } from "./render.js";
 
 export const CATEGORIES = {
@@ -8,9 +11,9 @@ export const CATEGORIES = {
   "software-engineering": { label: "소프트웨어 공학", desc: "요구사항 분석부터 설계·테스트·프로젝트 관리까지, SE 핵심 이론" },
   algorithm: { label: "알고리즘", desc: "자료구조 기초부터 정렬·탐색·DP·탐욕법·백트래킹까지, 핵심 알고리즘 및 문제 해결 기법" },
   "data-structure": { label: "자료구조", desc: "선형 자료구조(리스트·스택·큐)부터 트리의 균형(AVL)·해시 테이블·그래프 알고리즘까지, 파이썬 기반 핵심 자료구조의 이론과 실전 코드" },
-  "c-basics": { label: "C 언어 기초", desc: "프로그래밍 입문부터 변수·연산자·제어문·함수·포인터·구조체·파일 입출력·동적 메모리 할당까지, 초보자 눈높이에 맞춘 완벽 C 프로그래밍 가이드" },
+  "c-basics": { label: "C 언어 기초", desc: "프로그래밍 입문부터 변수·연산자·제어문·함수·포인터·구조체·파일 입출력·동적 메모리 할당까지, 초보자 눈높이에 맞춘 C 프로그래밍 가이드" },
   "html5-web": { label: "HTML5 웹 프로그래밍", desc: "웹의 기초부터 HTML5 시맨틱 태그·CSS3 스타일링·자바스크립트 DOM 제어·반응형 웹·HTML5 API까지, 웹 개발 입문자를 위한 실전 가이드" },
-  arduino: { label: "아두이노", desc: "마이크로컨트롤러 입문부터 전기전자 기본, 센서·모터 제어, 시리얼/무선 통신, 인터럽트 및 실전 프로젝트까지 아두이노 임베디드 완벽 가이드" },
+  arduino: { label: "아두이노", desc: "마이크로컨트롤러 입문부터 전기전자 기본, 센서·모터 제어, 시리얼/무선 통신, 인터럽트 및 실전 프로젝트까지 아두이노 임베디드 가이드" },
   database: { label: "데이터베이스", desc: "관계형 모델, SQL 쿼리, ERD 설계, 정규화, 인덱스 아키텍처 및 트랜잭션/동시성 제어" },
   marketing: { label: "디지털 마케팅", desc: "검색엔진 최적화(SEO), 콘텐츠 마케팅, AI 프롬프트 마케팅, 퍼포먼스 광고 및 데이터 분석 실전 가이드" },
 };
@@ -60,7 +63,7 @@ const EDU_STYLE = `
   .stage{margin-top:48px;scroll-margin-top:112px;}
   .stage h2{font-size:28px;letter-spacing:-.015em;}
   .board-sub{display:block;font-size:14px;font-weight:400;color:var(--muted);line-height:1.5;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-  /* 홈·교육 허브: 전폭 타일 구성 */
+  /* 교육 허브: 전폭 타일 구성 */
   .hub{padding-top:48px;}
   .tile{background:var(--surface);text-align:center;padding:clamp(56px,8vw,104px) 22px;}
   .tile h1{font-size:clamp(36px,6.4vw,64px);max-width:14em;margin:0 auto 18px;}
@@ -79,7 +82,6 @@ const EDU_STYLE = `
   .shade{background:var(--surface);padding-bottom:88px;scroll-margin-top:100px;}
   .shade .cat-card{background:#fff;}
   .band{max-width:1068px;margin:0 auto;padding:72px 22px 0;}
-  .contact{padding-bottom:88px;}
   .band-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px 24px;}
   .band h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;line-height:1.2;}
   .band-head span,.band-head p{font-size:15px;color:var(--muted);}
@@ -87,7 +89,6 @@ const EDU_STYLE = `
   .search-box input{flex:1;min-width:0;width:100%;font:inherit;font-size:17px;padding:12px 20px;border:1px solid var(--border-strong);border-radius:var(--pill);background:#fff;color:var(--text);}
   .search-box button{font:inherit;font-size:15px;flex:none;padding:12px 22px;border:0;border-radius:var(--pill);background:var(--accent-fill);color:#fff;cursor:pointer;}
   .search-box form{display:flex;gap:8px;width:100%;}
-  .contact .cat-count{overflow-wrap:anywhere;}
   .post-meta{margin:4px 0 24px;font-size:14px;color:var(--muted);}
   @media(max-width:734px){.promo{grid-template-columns:1fr;gap:8px;padding:8px 0;}}
 `;
@@ -96,12 +97,10 @@ const EDU_STYLE = `
 const isoDate = (s) => String(s).slice(0, 10);
 
 export function renderEducationHub(counts, options = {}) {
-  const isMainPage = options.isMainPage || false;
-  const title = isMainPage ? "DAVHAVE — 실전 AI · 소프트웨어 공학 프로그래밍 교육 플랫폼" : "교육 | DAVHAVE";
+  if (options.isMainPage) return renderHome({ counts, categories: CATEGORIES, aiSubcategories: AI_SUBCATEGORIES });
+  const title = "교육 | DAVHAVE";
   const description = "AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 12개 전문 분야의 실전 개발자 학습 콘텐츠.";
-  const canonical = isMainPage ? "https://davhave.com/" : "https://davhave.com/education";
-
-  const totalLessons = Object.values(counts || {}).reduce((acc, c) => acc + (Number(c) || 0), 0);
+  const canonical = "https://davhave.com/education";
 
   const cards = Object.entries(CATEGORIES)
     .map(
@@ -123,36 +122,19 @@ export function renderEducationHub(counts, options = {}) {
 
   const heroSection = `
     <header class="tile">
-      ${isMainPage ? `
-      <h1>실전 소프트웨어 공학 &amp; AI 프로그래밍 아카데미</h1>
-      <p class="lead">현업 실무에서 바로 활용할 수 있는 <strong>12대 개발 도메인 전문 커리큘럼</strong>과 <strong>${totalLessons || 350}개 실전 레슨</strong>을 체계적으로 제공합니다.</p>` : `
       <h1>교육</h1>
-      <p class="lead">${escapeHtml(description)}</p>`}
+      <p class="lead">${escapeHtml(description)}</p>
       <div class="pills">
         <a class="pill fill" href="#curriculum">커리큘럼 보기</a>
         <a class="pill" href="/education/ai">AI 전체 레슨</a>
       </div>
     </header>`;
 
-  const contacts = [
-    ["dev@davhave.com", "소프트웨어 &amp; AI 개발 문의", "웹·모바일 플랫폼 구축, 엣지 인프라, B2B 엔지니어링 계산기, AI 에이전트 외주 개발 및 협업"],
-    ["edu@davhave.com", "기업·대학·개인 코딩 교육 문의", "AI 프롬프트 실무, Python, Java, C언어, CS 전산 이론, 맞춤형 사내 임직원 부트캠프 출강"],
-    ["contact@davhave.com", "일반 문의 &amp; 비즈니스 제휴", "DAVHAVE 플랫폼 서비스 이용, 파트너십 제안, 기고 및 기타 일반 문의"],
-  ].map(([mail, label, text]) => `
-        <a class="cat-card" href="mailto:${mail}">
-          <h3>${label}</h3>
-          <p>${text}</p>
-          <span class="cat-count">${mail}</span>
-        </a>`).join("");
-
   return `<!DOCTYPE html>
 <html lang="ko">
-<head>${head({ title, description: isMainPage ? description : "DAVHAVE 교육 커리큘럼 — 12개 과목의 레슨을 입문·핵심·실전 3단계 순서로 학습합니다.", canonical, ogType: "website", extraJsonLd: isMainPage ? { "@context": "https://schema.org", "@graph": [
-  { "@type": "Organization", "@id": "https://davhave.com/#org", name: "DAVHAVE", url: "https://davhave.com/", logo: "https://davhave.com/apple-touch-icon.png" },
-  { "@type": "WebSite", "@id": "https://davhave.com/#website", name: "DAVHAVE", url: "https://davhave.com/", inLanguage: "ko", publisher: { "@id": "https://davhave.com/#org" } },
-] } : undefined })}<style>${EDU_STYLE}</style></head>
+<head>${head({ title, description: "DAVHAVE 교육 커리큘럼 — 12개 과목의 레슨을 입문·핵심·실전 3단계 순서로 학습합니다.", canonical, ogType: "website" })}<style>${EDU_STYLE}</style></head>
 <body>
-  ${navBar(isMainPage ? "/education" : "/", isMainPage ? "전체 커리큘럼" : "← 홈")}
+  ${navBar("/", "← 홈")}
   ${eduNav("")}
   <main class="hub">
     ${heroSection}
@@ -172,15 +154,7 @@ export function renderEducationHub(counts, options = {}) {
       <div class="cat-grid" id="edu-cards-grid">${cards}</div>
     </div></section>
 
-    ${isMainPage ? `
-    <section class="band contact">
-      <div class="band-head">
-        <h2>프로젝트 개발 및 교육 문의</h2>
-        <p>수신된 메일은 전담 엔지니어에게 실시간 전달되어 신속히 검토 및 회신드립니다.</p>
-      </div>
-      <div class="cat-grid">${contacts}
-      </div>
-    </section>` : `<div class="band"></div>`}
+    ${renderGuide(EDU_HUB_GUIDE)}<div class="band"></div>
   </main>
   ${renderFooter()}
   <script>
@@ -307,6 +281,7 @@ export function renderEducationCategory({ category, subcat = null, posts }) {
       <button id="searchBtn">검색</button>
     </div>
     <div id="lessonList">${items}</div>
+    ${renderGuide(category === "ai" ? AI_SUB_GUIDES[subcat] : CATEGORY_GUIDES[category])}
     <script>
       const searchInput = document.getElementById('searchInput');
       const searchBtn = document.getElementById('searchBtn');
@@ -435,7 +410,7 @@ export function renderLesson({ post, prev, next }) {
         <a class="related-card" href="/services">
           <span class="related-badge">전문 서비스</span>
           <h4>시스템 아키텍처 & 기술 컨설팅</h4>
-          <p>고성능 웹/앱 설계 및 엣지 클라우드 엔지니어링 문의.</p>
+          <p>웹/앱 설계 및 엣지 클라우드 엔지니어링 문의.</p>
         </a>
       </div>
     </section>

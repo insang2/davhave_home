@@ -28,11 +28,16 @@ export function renderLlms({ blogPosts = [], educationPosts = [], projects = [] 
   });
 
   const portfolioLines = [
-    `- **RetroBoy (레트로보이) 모바일 앱** (https://davhave.com/privacy/retroboy) — 레트로 감성 카메라 & 필터 앱, 위치 권한(도시명 스탬프 합성 및 사진 JPEG EXIF GPS 태그 저장)의 100% 온디바이스 처리 및 Google Play Data Safety 정책 준수 개인정보처리방침`,
+    `- **RetroBoy (레트로보이) 모바일 앱** (https://davhave.com/privacy/retroboy) — 레트로 감성 카메라 & 필터 앱, 위치 권한(도시명 스탬프 합성 및 사진 JPEG EXIF GPS 태그 저장)의 온디바이스 처리 및 Google Play Data Safety 정책 준수 개인정보처리방침`,
     `- **DAVHAVE Projects 허브** (https://davhave.com/projects) — B2B 솔루션, 모바일 앱, AI 플랫폼, 에듀테크 통합 포트폴리오 쇼케이스`,
-    ...projects.map(
-      (p) => `- **${p.clientName}** (${p.siteUrl}) — ${p.summary} 상세: https://davhave.com/portfolio/${p.slug}`
-    )
+    `- **DAVHAVE 콘텐츠 링크 허브** (https://davhave.com/content) — 제작 클라이언트 사이트(상속증여센터, 법인세무센터, 일공삼택스) 핵심 페이지·도구 모음`,
+    ...projects.flatMap((p) => {
+      const headLine = `- **${p.clientName}** (${p.siteUrl}) — ${p.summary} | 개발 상세: https://davhave.com/portfolio/${p.slug}`;
+      const subLinks = Array.isArray(p.quickLinks)
+        ? p.quickLinks.map((q) => `  - [${q.title}](${q.url})`)
+        : [];
+      return [headLine, ...subLinks];
+    })
   ];
 
   const stackLines = Object.entries(STACK_DATA).map(([slug, s]) => 
@@ -44,7 +49,7 @@ export function renderLlms({ blogPosts = [], educationPosts = [], projects = [] 
 > 모바일 앱·모바일 웹·AI 프로그래밍 & B2B 엔지니어링 플랫폼 개발 스튜디오
 
 DAVHAVE는 풀스택 엔지니어 Oscar Lee가 운영하는 소프트웨어 개발 스튜디오입니다.
-실제 사용자의 문제를 해결하고, 비즈니스 가치를 극대화하는 고성능 모바일 앱(iOS/Android), 클라우드 엣지 기반 웹 플랫폼, LLM·AI 연동 인텔리전트 소프트웨어를 전문으로 설계 및 개발합니다.
+실제 사용자의 문제를 해결하고, 비즈니스 가치를 높이는 모바일 앱(iOS/Android), 클라우드 엣지 기반 웹 플랫폼, LLM·AI 연동 인텔리전트 소프트웨어를 전문으로 설계 및 개발합니다.
 
 - **대표 엔지니어**: Oscar Lee (useapp.davhave@gmail.com)
 - **공식 웹사이트**: https://davhave.com/
@@ -61,8 +66,8 @@ DAVHAVE는 풀스택 엔지니어 Oscar Lee가 운영하는 소프트웨어 개�
 - 인앱결제(IAP), 소셜로그인, 푸시알림, 실시간 데이터 동기화
 - 상세: https://davhave.com/services/mobile-app
 
-### 2. 고성능 모바일 웹 & 플랫폼 개발 (Web Platform Development)
-- Cloudflare Workers 엣지 서버리스 기반 초저지연(TTFB < 50ms) 웹 애플리케이션
+### 2. 모바일 웹 & 플랫폼 개발 (Web Platform Development)
+- Cloudflare Workers 엣지 서버리스 기반 웹 애플리케이션
 - 반응형 Bento Grid UI, PWA(프로그레시브 웹앱), SEO/AEO 시맨틱 최적화
 - 상세: https://davhave.com/services/mobile-web
 
@@ -91,11 +96,11 @@ ${section("기술 블로그 (Blog Posts)", blogLines.length ? blogLines : ["http
 ## 자주 묻는 질문 (FAQ)
 
 - **Q: 프로젝트 의뢰 및 개발 기간은 어떻게 되나요?**
-  - A: 요구사항 분석 후 24시간 내 기술 명세 및 견적서를 회신하며, MVP 기준 통상 2~4주 내 엣지 서버리스 또는 앱스토어 배포가 완료됩니다.
+  - A: 요구사항을 확인한 뒤 범위에 따라 기술 명세, 견적, 일정을 안내합니다.
 - **Q: Cloudflare 엣지 아키텍처의 장점은 무엇인가요?**
-  - A: 글로벌 300+개 도시 엣지 네트워크를 통해 서버 비용을 90% 이상 절감하면서도 50ms 미만의 글로벌 초저지연 응답을 제공합니다.
+  - A: 전 세계 Cloudflare 네트워크에서 코드가 실행되어 서버를 직접 운영·증설할 필요가 줄어듭니다.
 - **Q: 문의 및 기술 상담 채널은 어디인가요?**
-  - A: 이메일 \`useapp.davhave@gmail.com\` 또는 웹사이트 견적 폼을 통해 연중무휴 24시간 접수 가능합니다.
+  - A: 이메일 \`useapp.davhave@gmail.com\` 또는 웹사이트 견적 폼을 통해 접수할 수 있습니다.
 `;
 }
 

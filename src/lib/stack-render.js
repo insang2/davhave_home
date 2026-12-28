@@ -1,3 +1,6 @@
+import { renderGuide } from "./guide-render.js";
+import { STACK_GUIDES } from "./guide-stack.js";
+import { STACK_HUB_GUIDE } from "./guide-pages.js";
 import { head, navBar, escapeHtml, renderFooter, localNav, STUDIO_NAV } from "./render.js";
 import { STACK_DATA } from "./stack-data.js";
 
@@ -77,6 +80,7 @@ export function renderStackHub() {
     <div class="stack-hub-grid">
       ${items}
     </div>
+    ${renderGuide(STACK_HUB_GUIDE)}
   </main>
   ${renderFooter()}
 </body>
@@ -141,9 +145,11 @@ export function renderStackDetail(item) {
         <p>${escapeHtml(item.useCases)}</p>
       </div>
 
+      ${renderGuide(STACK_GUIDES[item.slug])}
+
       <div class="cta-card" style="margin-top:3rem;">
         <h3>🚀 ${escapeHtml(item.name)} 기반 프로덕트 구축 문의</h3>
-        <p>DAVHAVE는 ${escapeHtml(item.name)}을(를) 비롯한 최신 모바일, 웹 및 AI 기술 스택으로 고성능 디지털 프로덕트를 제작합니다.</p>
+        <p>DAVHAVE는 ${escapeHtml(item.name)}을(를) 비롯한 최신 모바일, 웹 및 AI 기술 스택으로 디지털 프로덕트를 제작합니다.</p>
         <a class="cta-btn" href="mailto:useapp.davhave@gmail.com">기술 상담 & 프로젝트 문의 →</a>
       </div>
     </article>

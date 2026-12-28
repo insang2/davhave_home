@@ -1,3 +1,6 @@
+import { renderGuide } from "./guide-render.js";
+import { PHILOSOPHY_GUIDES } from "./guide-philosophy.js";
+import { PHILOSOPHY_HUB_GUIDE } from "./guide-pages.js";
 import { head, navBar, escapeHtml, renderFooter, localNav, STUDIO_NAV } from "./render.js";
 import { PHILOSOPHY_DATA } from "./philosophy-data.js";
 
@@ -69,6 +72,7 @@ export function renderPhilosophyHub() {
     <div class="phil-grid">
       ${cards}
     </div>
+    ${renderGuide(PHILOSOPHY_HUB_GUIDE)}
   </main>
   ${renderFooter()}
 </body>
@@ -118,6 +122,8 @@ export function renderPhilosophyDetail(item) {
           ${item.principles.map(p => `<li>${escapeHtml(p)}</li>`).join("")}
         </ul>
       </div>
+
+      ${renderGuide(PHILOSOPHY_GUIDES[item.slug])}
 
       <div class="cta-card" style="margin-top:3.5rem;">
         <h3>🚀 철학과 가치관에 공감하신다면</h3>

@@ -247,37 +247,51 @@ export function renderProjectsHub() {
           {
             "@type": "ListItem",
             "position": 2,
+            "name": "상속증여센터 (sangsokbest.com)",
+            "url": "https://davhave.com/portfolio/sangsokbest",
+            "description": "Astro SSG·Cloudflare Edge 기반 상속세·증여세 간이 계산기, 272선 사례, 상증세법 조문 검색 및 llms.txt GEO 플랫폼"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "법인세무센터 (biznbest.com)",
+            "url": "https://davhave.com/portfolio/biznbest",
+            "description": "Edge SSR 기반 9,773건의 법인세법 예규·판례·세제지원 원문 자료실, 36개 업종별 가이드, 사업용 계산기 4종 및 고객사 업무 포털"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
             "name": "일공삼택스 (TAX103)",
             "url": "https://tax103.com",
             "description": "개인·법인·창업 절세 및 원터치 세무 상담 플랫폼"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 5,
             "name": "Daily Positive (데일리 포지티브)",
             "url": "https://davhave.com/portfolio/daily-positive",
             "description": "AI 맞춤 긍정 메시지 & 멘탈 루틴 모바일 앱"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 6,
             "name": "Smart Assistant (스마트 어시스턴트)",
             "url": "https://davhave.com/portfolio/smart-assistant",
             "description": "지능형 음성 인식 및 비서 모바일 애플리케이션"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 7,
             "name": "Tech Education Platform (테크 에듀)",
             "url": "https://davhave.com/education",
-            "description": "AI, 파이썬, 자바 등 283개 이상의 무료 코딩 레슨을 제공하는 에듀테크 허브"
+            "description": "AI, 파이썬, 자바 등 무료 코딩 레슨을 제공하는 에듀테크 허브"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 8,
             "name": "Community Hub (커뮤니티 허브)",
             "url": "https://davhave.com/portfolio/community-hub",
-            "description": "엣지 기반 고성능 반응형 모바일 웹 커뮤니티"
+            "description": "엣지 기반 반응형 모바일 웹 커뮤니티"
           }
         ]
       },
@@ -401,33 +415,149 @@ export function renderProjectsHub() {
         </div>
       </article>
 
-      <!-- 2. TAX103 -->
+      <!-- 2. SANGSOKBEST -->
       <article class="pjt-card" data-cat="b2b">
-        <div class="pjt-banner" style="background: #000;">
+        <div class="pjt-banner" style="background: #0A1B3A;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
-            <div style="font-family:var(--font); font-size: 2rem; font-weight: 800;">TAX103</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">일공삼택스 · 권지현 세무사</div>
+            <div style="font-family:var(--font); font-size: 1.9rem; font-weight: 800;">상속증여센터</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #93C5FD; margin-top: .3rem;">sangsokbest.com · 세무법인 BHL 강남지점</div>
           </div>
           <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
         </div>
         <div class="pjt-body">
-          <div class="pjt-title">일공삼택스 (TAX103)</div>
-          <div class="pjt-tagline">개인·법인·창업 절세 및 원터치 상담 플랫폼</div>
+          <div class="pjt-title">상속증여센터 (sangsokbest.com)</div>
+          <div class="pjt-tagline">Astro SSG · 272선 사례 · 상속·증여 계산기 &amp; 법령 검색 플랫폼</div>
           <p class="pjt-desc">
-            세무 전문가의 신뢰도를 극대화하는 반응형 웹사이트. 카카오톡 실시간 상담 연동, 세금 계산기 및 고객 맞춤형 절세 진단 시스템을 탑재했습니다.
+            366개 이상의 정적 최적화 페이지, 현행 세법 반영 상속세·증여세 간이 계산기, 272선 상황별 상속 사례, 상증세법 조문 검색 및 AI 검색(llms.txt) 최적화를 결합한 전문 세무 플랫폼입니다.
           </p>
 
+          <div class="pjt-sublinks">
+            <span class="pjt-sublinks-title">주요 내부 페이지 바로가기</span>
+            <a href="https://sangsokbest.com/library/tax-calculator/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-calculator-fill"></i> 상속세·증여세 간이 계산기 ↗
+            </a>
+            <a href="https://sangsokbest.com/cases/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-folder2-open"></i> 상속 사례 272선 검색·분류 DB ↗
+            </a>
+            <a href="https://sangsokbest.com/law/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-book-half"></i> 상속세 및 증여세법 조문 검색·해설 ↗
+            </a>
+            <a href="https://sangsokbest.com/blog/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-journal-text"></i> 세무사 전문 칼럼 (35편+) ↗
+            </a>
+          </div>
+
           <div class="pjt-tags">
-            <span class="pjt-tag">Client Web</span>
-            <span class="pjt-tag">Kakao API</span>
+            <span class="pjt-tag">Astro SSG</span>
+            <span class="pjt-tag">Cloudflare Edge</span>
             <span class="pjt-tag">Tax Calculator</span>
+            <span class="pjt-tag">llms.txt GEO</span>
+            <span class="pjt-tag">Opt-in Analytics</span>
           </div>
 
           <div class="pjt-actions">
-            <a href="https://tax103.com" target="_blank" rel="noopener" class="btn-pjt-main">
+            <a href="https://sangsokbest.com/" target="_blank" rel="noopener" class="btn-pjt-main">
               <span>웹사이트 방문</span> <span>↗</span>
             </a>
-            <a href="/portfolio/tax103" class="btn-pjt-sub">사례 상세</a>
+            <a href="/portfolio/sangsokbest" class="btn-pjt-sub">기술·사례 상세</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. BIZNBEST -->
+      <article class="pjt-card" data-cat="b2b">
+        <div class="pjt-banner" style="background: #0B162C;">
+          <div style="text-align:center; padding: 2rem; color: #fff;">
+            <div style="font-family:var(--font); font-size: 1.9rem; font-weight: 800;">법인세무센터</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #38BDF8; margin-top: .3rem;">biznbest.com · 세무법인 BHL 강남지점</div>
+          </div>
+          <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
+        </div>
+        <div class="pjt-body">
+          <div class="pjt-title">법인세무센터 (biznbest.com)</div>
+          <div class="pjt-tagline">Edge SSR · 9,773건 예규·판례 원문 DB &amp; 고객사 업무 포털</div>
+          <p class="pjt-desc">
+            법인 설립·전환·월 기장·세무조정 전문 B2B 플랫폼. 9,773건의 법인세법 예규·판례·세제지원 원문 자료실, 12대·36개 세부 업종별 가이드, 사업용 계산기 4종 및 고객사 전용 업무 포털을 통합 구축했습니다.
+          </p>
+
+          <div class="pjt-sublinks">
+            <span class="pjt-sublinks-title">주요 내부 페이지 바로가기</span>
+            <a href="https://biznbest.com/library" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-archive-fill"></i> 법인세법 예규·판례 원문 자료실 (9,773건+) ↗
+            </a>
+            <a href="https://biznbest.com/tools" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-calculator-fill"></i> 사업용 세무 계산기 4종 (창업·부가·소득·차량) ↗
+            </a>
+            <a href="https://biznbest.com/industries" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-buildings-fill"></i> 12대·36개 세부 업종별 법인 세무 가이드 ↗
+            </a>
+            <a href="https://biznbest.com/login" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-shield-lock-fill"></i> 기장 고객사 전용 업무 포털 ↗
+            </a>
+          </div>
+
+          <div class="pjt-tags">
+            <span class="pjt-tag">Edge SSR</span>
+            <span class="pjt-tag">ES Modules</span>
+            <span class="pjt-tag">9,773+ Legal DB</span>
+            <span class="pjt-tag">Client Portal</span>
+            <span class="pjt-tag">Sharded Sitemap</span>
+          </div>
+
+          <div class="pjt-actions">
+            <a href="https://biznbest.com/" target="_blank" rel="noopener" class="btn-pjt-main">
+              <span>웹사이트 방문</span> <span>↗</span>
+            </a>
+            <a href="/portfolio/biznbest" class="btn-pjt-sub">기술·사례 상세</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. TAX103 -->
+      <article class="pjt-card" data-cat="b2b">
+        <div class="pjt-banner" style="background: #111827;">
+          <div style="text-align:center; padding: 2rem; color: #fff;">
+            <div style="font-family:var(--font); font-size: 2rem; font-weight: 800;">TAX103</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #FCD34D; margin-top: .3rem;">tax103.com · 일공삼택스 권지현 세무사</div>
+          </div>
+          <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
+        </div>
+        <div class="pjt-body">
+          <div class="pjt-title">일공삼택스 (tax103.com)</div>
+          <div class="pjt-tagline">Cloudflare Edge · Supabase · 1,817+ 페이지 · 12종 계산기 · 4개 국어 i18n</div>
+          <p class="pjt-desc">
+            개인·법인·창업·외국인 세무 전문 플랫폼. 12종 세무 계산기·진단 도구, 450종 업종별 경비율 DB, 237개 세부 업종별 가이드, 10대 세법 전문 및 4개 국어(한·영·일·중) 다국어를 구축했습니다.
+          </p>
+
+          <div class="pjt-sublinks">
+            <span class="pjt-sublinks-title">주요 내부 페이지 바로가기</span>
+            <a href="https://tax103.com/tools/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-calculator-fill"></i> 세무 계산기·진단 도구 허브 (12종) ↗
+            </a>
+            <a href="https://tax103.com/expense-rate/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-table"></i> 업종별 단순·기준경비율 450종 DB ↗
+            </a>
+            <a href="https://tax103.com/tax-law/" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-book-half"></i> 10대 주요 세법 전문 아카이브 ↗
+            </a>
+            <a href="https://tax103.com/reservation" target="_blank" rel="noopener" class="sublink-item">
+              <i class="bi bi-calendar-check-fill"></i> 초회 무료 온라인 상담 예약 ↗
+            </a>
+          </div>
+
+          <div class="pjt-tags">
+            <span class="pjt-tag">Cloudflare Edge</span>
+            <span class="pjt-tag">Supabase</span>
+            <span class="pjt-tag">12 Tax Tools</span>
+            <span class="pjt-tag">4-Lang i18n</span>
+            <span class="pjt-tag">9-Shard Sitemap</span>
+          </div>
+
+          <div class="pjt-actions">
+            <a href="https://tax103.com/" target="_blank" rel="noopener" class="btn-pjt-main">
+              <span>웹사이트 방문</span> <span>↗</span>
+            </a>
+            <a href="/portfolio/tax103" class="btn-pjt-sub">기술·사례 상세</a>
           </div>
         </div>
       </article>
@@ -445,7 +575,7 @@ export function renderProjectsHub() {
           <div class="pjt-title">Daily Positive (데일리 포지티브)</div>
           <div class="pjt-tagline">AI 맞춤 긍정 메시지 & 멘탈 루틴 앱</div>
           <p class="pjt-desc">
-            사용자의 일상 패턴과 감정 상태에 맞춰 최적의 마인드셋 루틴을 제공하는 모바일 앱. AI 기반 개인화 피드와 오프라인 로컬 데이터 동기화를 지원합니다.
+            사용자의 일상 패턴과 감정 상태에 맞춰 맞춤 마인드셋 루틴을 제공하는 모바일 앱. AI 기반 개인화 피드와 오프라인 로컬 데이터 동기화를 지원합니다.
           </p>
 
           <div class="pjt-tags">
@@ -498,22 +628,22 @@ export function renderProjectsHub() {
         <div class="pjt-banner" style="background: #000;">
           <div style="text-align:center; padding: 2rem; color: #fff;">
             <div style="font-family:var(--font); font-size: 2rem; font-weight: 800;">Education Hub</div>
-            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">283+ FREE DEV LESSONS</div>
+            <div style="font-family:var(--mono); font-size: .78rem; color: #a1a1a6; margin-top: .3rem;">FREE DEV LESSONS</div>
           </div>
           <span class="pjt-badge-live"><span class="live-dot"></span> LIVE SERVICE</span>
         </div>
         <div class="pjt-body">
           <div class="pjt-title">DAVHAVE Education Hub</div>
-          <div class="pjt-tagline">283개+ 전문 프로그래밍 무료 교육 허브</div>
+          <div class="pjt-tagline">전문 프로그래밍 무료 교육 허브</div>
           <p class="pjt-desc">
-            AI 모델링, Python, 자료구조, 알고리즘, 데이터베이스 등 11대 카테고리의 283개 이상 고품질 개발 레슨을 100% 무료로 제공하는 교육 플랫폼입니다.
+            AI 모델링, Python, 자료구조, 알고리즘, 데이터베이스 등 12개 카테고리의 개발 레슨을 무료로 제공하는 교육 플랫폼입니다.
           </p>
 
           <div class="pjt-tags">
             <span class="pjt-tag">EduTech</span>
-            <span class="pjt-tag">283+ Lessons</span>
+            <span class="pjt-tag">Lessons</span>
             <span class="pjt-tag">D1 DB</span>
-            <span class="pjt-tag">SEO 100%</span>
+            <span class="pjt-tag">SEO</span>
           </div>
 
           <div class="pjt-actions">
@@ -536,9 +666,9 @@ export function renderProjectsHub() {
         </div>
         <div class="pjt-body">
           <div class="pjt-title">Community Hub (커뮤니티 허브)</div>
-          <div class="pjt-tagline">엣지 기반 고성능 반응형 모바일 웹 커뮤니티</div>
+          <div class="pjt-tagline">엣지 기반 반응형 모바일 웹 커뮤니티</div>
           <p class="pjt-desc">
-            Cloudflare Workers 엣지 서버사이드 렌더링으로 0ms에 가깝게 동작하는 고성능 지식 공유 및 커뮤니케이션 플랫폼입니다.
+            Cloudflare Workers 엣지 서버사이드 렌더링으로 동작하는 지식 공유 및 커뮤니케이션 플랫폼입니다.
           </p>
 
           <div class="pjt-tags">

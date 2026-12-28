@@ -37,7 +37,7 @@ export function renderSitemap({ blogPosts = [], projects = [], educationPosts = 
   const stackSlugs = Object.keys(STACK_DATA);
   const philSlugs = Object.keys(PHILOSOPHY_DATA);
   const svcSlugs = Object.keys(SERVICES_DATA);
-  const today = "2026-09-20";
+  const today = "2026-12-28";
 
   const entries = [
     urlEntry("https://davhave.com/", { lastmod: today, changefreq: "monthly", priority: "1.0" }),
@@ -54,7 +54,8 @@ export function renderSitemap({ blogPosts = [], projects = [], educationPosts = 
     ...SEALANT_PRODUCTS.map((p) => urlEntry(`https://davhave.com${sealantPath(p)}`, { lastmod: today, changefreq: "monthly", priority: "0.7" })),
     urlEntry("https://davhave.com/projects/kct/sealants/brand", { lastmod: today, changefreq: "weekly", priority: "0.8" }),
     ...brandSlugs().map((s) => urlEntry(`https://davhave.com${brandPath(s)}`, { lastmod: today, changefreq: "monthly", priority: "0.7" })),
-    urlEntry("https://davhave.com/portfolio", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
+    urlEntry("https://davhave.com/portfolio", { lastmod: today, changefreq: "weekly", priority: "0.9" }),
+    urlEntry("https://davhave.com/content", { lastmod: today, changefreq: "weekly", priority: "0.9" }),
     urlEntry("https://davhave.com/services", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
     urlEntry("https://davhave.com/stack", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
     urlEntry("https://davhave.com/philosophy", { lastmod: today, changefreq: "monthly", priority: "0.9" }),
@@ -70,7 +71,7 @@ export function renderSitemap({ blogPosts = [], projects = [], educationPosts = 
     ...stackSlugs.map((s) => urlEntry(`https://davhave.com/stack/${s}`, { lastmod: today, changefreq: "monthly", priority: "0.8" })),
     ...philSlugs.map((s) => urlEntry(`https://davhave.com/philosophy/${s}`, { lastmod: today, changefreq: "monthly", priority: "0.8" })),
     ...eduCategories.map((c) => urlEntry(`https://davhave.com/education/${c}`, { lastmod: today, changefreq: "weekly", priority: "0.8" })),
-    ...projects.filter((p) => p.slug !== "kconstrade" && p.slug !== "kct").map((p) => urlEntry(`https://davhave.com/portfolio/${p.slug}`, { lastmod: today, changefreq: "monthly", priority: "0.8" })),
+    ...projects.filter((p) => p.slug !== "kconstrade" && p.slug !== "kct").map((p) => urlEntry(`https://davhave.com/portfolio/${p.slug}`, { lastmod: today, changefreq: "weekly", priority: "0.9" })),
     ...blogPosts.map((p) =>
       urlEntry(`https://davhave.com/blog/${p.slug}`, {
         lastmod: p.updated_at ? p.updated_at.slice(0, 10) : today,

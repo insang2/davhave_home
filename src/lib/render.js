@@ -1,3 +1,5 @@
+import { renderGuide } from "./guide-render.js";
+import { BLOG_GUIDE } from "./guide-pages.js";
 export function escapeHtml(str = "") {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -131,7 +133,7 @@ const BASE_STYLE = `
   .related-card p{font-size:14px;color:var(--muted);line-height:1.5;margin:0;}
   .related-card:hover h4{color:var(--accent);}
   footer{background:var(--surface);padding:32px max(22px,calc((100% - 1024px)/2)) 36px;font-size:12px;line-height:1.7;color:var(--muted);}
-  .footer-dir{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 16px;padding-bottom:20px;margin-bottom:14px;border-bottom:1px solid var(--border-strong);}
+  .footer-dir{display:grid;grid-template-columns:repeat(5,1fr);gap:24px 16px;padding-bottom:20px;margin-bottom:14px;border-bottom:1px solid var(--border-strong);}
   .footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:8px;}
   .footer-col strong{color:var(--text);font-weight:600;}
   footer a{color:#424245;}
@@ -155,6 +157,7 @@ const BASE_STYLE = `
   body h1 span{color:inherit!important;-webkit-text-fill-color:currentColor!important;background:none!important;}
   body article h2{color:var(--text);}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
+  @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto;}}
 `;
 
 
@@ -229,6 +232,7 @@ export function localNav(title, items, current = "") {
 export const STUDIO_NAV = [
   ["/projects", "Projects"],
   ["/portfolio", "포트폴리오"],
+  ["/content", "콘텐츠 허브"],
   ["/services", "서비스"],
   ["/stack", "스택"],
   ["/philosophy", "철학"],
@@ -236,11 +240,19 @@ export const STUDIO_NAV = [
 
 export function renderFooter() {
   const col = (title, links) =>
-    `<nav class="footer-col" aria-label="${title}"><strong>${title}</strong>${links.map(([h, l]) => `<a href="${h}">${l}</a>`).join("")}</nav>`;
+    `<nav class="footer-col" aria-label="${title}"><strong>${title}</strong>${links
+      .map(([h, l, ext]) => `<a href="${h}"${ext ? ' target="_blank" rel="noopener"' : ""}>${l}</a>`)
+      .join("")}</nav>`;
   return `<footer>
     <div class="footer-dir">
-      ${col("둘러보기", [["/", "홈"], ["/education", "교육"], ["/blog", "커뮤니티"], ["/rss.xml", "RSS"]])}
+      ${col("둘러보기", [["/", "홈"], ["/education", "교육"], ["/blog", "커뮤니티"], ["/content", "콘텐츠 허브"], ["/rss.xml", "RSS"]])}
       ${col("스튜디오", STUDIO_NAV)}
+      ${col("파트너 사이트", [
+        ["https://sangsokbest.com/", "상속세·증여세 상담 — 상속증여센터", true],
+        ["https://biznbest.com/", "법인 기장·세무조정 — 법인세무센터", true],
+        ["https://tax103.com/", "개인·법인 세무 — 일공삼택스", true],
+        ["/portfolio", "전체 구축 사례 보기", false],
+      ])}
       ${col("문의", [["mailto:dev@davhave.com", "개발문의"], ["mailto:edu@davhave.com", "교육문의"], ["mailto:contact@davhave.com", "제휴문의"]])}
       ${col("정책", [["/terms", "서비스 이용약관"], ["/privacy", "개인정보 처리방침"]])}
     </div>
@@ -308,6 +320,7 @@ export function renderBlogList({ posts, page, pageSize, total, tag, basePath = "
     <p class="desc">${escapeHtml(description)}</p>
     ${items}
     ${pagination}
+    ${!tag && page === 1 && basePath === "/blog" ? renderGuide(BLOG_GUIDE) : ""}
   </main>
   ${renderFooter()}
 </body>
@@ -393,7 +406,7 @@ export function renderBlogPost(post) {
         <a class="related-card" href="/services">
           <span class="related-badge">전문 서비스</span>
           <h4>시스템 아키텍처 & 프로덕트 엔지니어링</h4>
-          <p>고성능 웹/앱 설계 및 엣지 클라우드 도입 기술 컨설팅.</p>
+          <p>웹/앱 설계 및 엣지 클라우드 도입 기술 컨설팅.</p>
         </a>
       </div>
     </section>

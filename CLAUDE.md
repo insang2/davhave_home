@@ -18,7 +18,10 @@ Oscar Lee(DAVHAVE)의 개발 스튜디오 사이트. Cloudflare Workers 위에�
   - `/media/*` — R2 이미지 서빙
   - `/blog`, `/blog/:slug`, `/blog/tag/:tag` — 블로그 SSR 페이지
   - `/education`, `/education/:category`, `/education/:category/:slug` — 교육 허브/카테고리/레슨 (블로그와 같은 `posts` 테이블 재사용, `kind=education`)
-  - `/portfolio`, `/portfolio/:slug` — 포트폴리오 사례 (정적 데이터, `src/lib/projects.js`)
+  - `/portfolio`, `/portfolio/:slug` — 포트폴리오 사례 (정적 데이터 `src/lib/projects.js`, DoFollow 문맥형 백링크·기술상세·내부페이지·FAQ·`@graph` JSON-LD 포함)
+  - `/content` — 클라이언트 사이트 핵심 페이지 링크 허브 (`src/lib/content-links.js`, `src/lib/content-render.js`)
+  - `/` — 홈 메인 페이지 (`src/lib/education-render.js` `isMainPage: true`로 동적 렌더링; `public/index.html`과 동기화 유지)
+  - `/api/lookup/*` — 국세청 사업자조회 & OPEN DART 통합 API (`src/lib/kct-partner/business-lookup.js`)
   - `/admin` — 관리자 CRUD UI (noindex)
   - `/sitemap.xml` — 동적 생성 (블로그·교육·포트폴리오 발행 콘텐츠 자동 반영, `src/lib/sitemap.js`)
   - `/rss.xml` — 발행된 블로그 글 RSS 2.0 피드 (`src/lib/rss.js`)

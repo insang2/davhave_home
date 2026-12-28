@@ -1,3 +1,6 @@
+import { renderGuide } from "./guide-render.js";
+import { SERVICES_GUIDES } from "./guide-services.js";
+import { SERVICES_HUB_GUIDE } from "./guide-pages.js";
 import { head, navBar, escapeHtml, renderFooter, localNav, STUDIO_NAV } from "./render.js";
 import { SERVICES_DATA } from "./services-data.js";
 
@@ -37,7 +40,7 @@ const SERVICES_STYLE = `
 
 export function renderServicesHub() {
   const title = "서비스 & 교육 영역 (SERVICES & EDUCATION) | DAVHAVE";
-  const description = "DAVHAVE가 제작하는 모바일 앱, 반응형 웹, AI 솔루션, 엣지 백엔드 서비스 및 283개+ 무료 교육 리소스 영역입니다.";
+  const description = "DAVHAVE가 제작하는 모바일 앱, 반응형 웹, AI 솔루션, 엣지 백엔드 서비스 및 무료 교육 리소스 영역입니다.";
   const canonical = "https://davhave.com/services";
 
   const cards = Object.values(SERVICES_DATA).map((item) => {
@@ -78,6 +81,7 @@ export function renderServicesHub() {
     <div class="svc-grid">
       ${cards}
     </div>
+    ${renderGuide(SERVICES_HUB_GUIDE)}
   </main>
   ${renderFooter()}
 </body>
@@ -142,9 +146,11 @@ export function renderServicesDetail(item) {
         </ul>
       </div>` : ""}
 
+      ${renderGuide(SERVICES_GUIDES[item.slug])}
+
       <div class="cta-card" style="margin-top:3.5rem;">
         <h3>🚀 ${escapeHtml(item.title)} 관련 프로젝트 & 협업 문의</h3>
-        <p>DAVHAVE는 맞춤형 모바일 앱, 반응형 웹, AI 연동 구축 문의에 대해 신속하게 상담 및 아키텍처 가이드를 제공해드립니다.</p>
+        <p>DAVHAVE는 맞춤형 모바일 앱, 반응형 웹, AI 연동 구축 문의에 대해 상담 및 아키텍처 가이드를 제공해드립니다.</p>
         <a class="cta-btn" href="mailto:useapp.davhave@gmail.com">프로젝트 상담 & 견적 문의하기 →</a>
       </div>
     </article>

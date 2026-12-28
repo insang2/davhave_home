@@ -240,7 +240,7 @@ export function renderRetroBoyPrivacyPage() {
                 1. 사진 내 <strong>도시명 스탬프(워터마크)</strong> 텍스트 인쇄<br>
                 2. 저장되는 사진 파일의 <strong>EXIF GPS 메타데이터</strong> 기록
               </td>
-              <td><span class="badge-check badge-ondevice">100% 온디바이스 처리</span><br><span class="badge-check badge-noserver" style="margin-top:.2rem;">외부 서버 전송 없음</span></td>
+              <td><span class="badge-check badge-ondevice">온디바이스 처리</span><br><span class="badge-check badge-noserver" style="margin-top:.2rem;">외부 서버 전송 없음</span></td>
               <td><span class="badge-check badge-noshare">제3자 공유 없음</span></td>
               <td><span class="badge-check badge-opt">선택 권한 (Optional)</span></td>
             </tr>

@@ -1,3 +1,5 @@
+import { renderGuide } from "./guide-render.js";
+import { MACOS_GUIDE } from "./guide-pages.js";
 /**
  * DAVHAVE macOS 27 Edition (High-Fidelity macOS Web Experience)
  * Highly faithful to native macOS Ventura/Sonoma/Sequoia GUI,
@@ -1313,6 +1315,16 @@ export function renderMacOsPage() {
       #desktop-widgets { display: none; }
       .app-window { width: 95vw !important; left: 2.5vw !important; }
     }
+    #demo-guide { position: fixed; left: 12px; bottom: 96px; width: min(520px, calc(100vw - 24px)); z-index: 20; border-radius: 12px; background: rgba(28,28,30,0.92); color: #f5f5f7; border: 1px solid rgba(255,255,255,0.18); font-size: 13px; }
+    #demo-guide * { -webkit-user-select: text; user-select: text; }
+    #demo-guide summary { padding: 8px 14px; cursor: pointer; font-weight: 600; }
+    #demo-guide .demo-guide-body { max-height: 52vh; overflow-y: auto; padding: 4px 18px 16px; }
+    #demo-guide h1 { font-size: 17px; margin: 6px 0; }
+    #demo-guide .guide { margin: 0; }
+    #demo-guide .guide h2 { font-size: 14px; margin: 16px 0 6px; color: #fff; }
+    #demo-guide .guide p, #demo-guide .guide li { font-size: 13px; line-height: 1.7; color: #d1d1d6; }
+    #demo-guide .guide p { margin-bottom: 8px; }
+    #demo-guide .guide ul { padding-left: 18px; margin-bottom: 8px; }
   </style>
 </head>
 <body oncontextmenu="handleDesktopContextMenu(event)">
@@ -1359,7 +1371,7 @@ export function renderMacOsPage() {
       <div class="status-icon" id="sound-indicator-btn" onclick="toggleSoundMute()" title="사운드">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
       </div>
-      <div class="status-icon" title="Wi-Fi: Cloudflare 0ms Edge">
+      <div class="status-icon" title="Wi-Fi: Cloudflare Edge">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
       </div>
       <div class="status-icon" title="배터리: 100% (Edge Power)">
@@ -1400,7 +1412,7 @@ export function renderMacOsPage() {
           <div class="cc-icon-bubble">📶</div>
           <div>
             <div style="font-weight:600; font-size:12px;">Wi-Fi</div>
-            <div style="font-size:10px; opacity:0.8;">DAVHAVE 0ms</div>
+            <div style="font-size:10px; opacity:0.8;">DAVHAVE Edge</div>
           </div>
         </div>
       </div>
@@ -1535,6 +1547,13 @@ export function renderMacOsPage() {
       <div class="desktop-icon-img"><div class="app-squircle sq-kct"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg></div></div>
       <div class="desktop-icon-label">KCT 실리콘 연산기</div>
     </div>
+    <details id="demo-guide">
+      <summary>이 웹 데스크톱 데모 안내</summary>
+      <div class="demo-guide-body">
+        <h1>macOS 스타일 웹 데스크톱 데모</h1>
+        ${renderGuide(MACOS_GUIDE)}
+      </div>
+    </details>
   </main>
 
   <!-- ─── Desktop Widgets Suite ─── -->
@@ -1752,7 +1771,7 @@ export function renderMacOsPage() {
           <div class="vscode-tabs">
             <div class="vscode-tab" id="vscode-active-tab">📄 worker.js</div>
           </div>
-          <div class="vscode-code-area" id="vscode-code-content">// Cloudflare Workers 0ms Edge Architecture
+          <div class="vscode-code-area" id="vscode-code-content">// Cloudflare Workers Edge Architecture
 import { renderMacOsPage } from "./lib/macos-render.js";
 import { renderKctPage } from "./lib/kct-render.js";
 
@@ -2201,9 +2220,9 @@ Type "help" for a list of commands.
     const DEFAULT_NOTES = [
       {
         id: 'note-1',
-        title: "Cloudflare 0ms 엣지 아키텍처의 비밀",
+        title: "Cloudflare 엣지 아키텍처",
         date: "2026.09.28",
-        content: "단 1ms도 허비하지 않는 글로벌 엣지 컴퓨팅\\\\n\\\\n기존 컨테이너나 가상머신 기반의 백엔드는 콜드 스타트 지연시간(100ms~1s)이 발생하지만, Cloudflare Workers는 V8 Isolate 기반으로 전 세계 300+ 엣지 데이터센터에서 0ms 콜드스타트로 즉시 실행됩니다."
+        content: "단 1ms도 허비하지 않는 글로벌 엣지 컴퓨팅\\\\n\\\\n기존 컨테이너나 가상머신 기반의 백엔드는 콜드 스타트 지연시간(100ms~1s)이 발생하지만, Cloudflare Workers는 V8 Isolate 기반으로 전 세계 300+ 엣지 데이터센터에서 짧은 콜드 스타트로 실행됩니다."
       },
       {
         id: 'note-2',
@@ -2890,7 +2909,7 @@ Type "help" for a list of commands.
 
     // ─── VS Code Tab Switcher ───
     const CODE_SNIPPETS = {
-      'worker.js': \`// Cloudflare Workers 0ms Edge Architecture
+      'worker.js': \`// Cloudflare Workers Edge Architecture
 import { renderMacOsPage } from "./lib/macos-render.js";
 import { renderKctPage } from "./lib/kct-render.js";
 
@@ -2931,7 +2950,7 @@ class ASTMSpecimen:
         return cls.W * thickness_mm\`,
       'README.md': \`# DAVHAVE Precision Engineering Studio
 High-Performance Edge Systems & Industrial Computing.
-- 0ms Cold Start Edge Workers
+- Edge Workers
 - Dav Chemical Structural Silicone Computing
 - ASTM D638 / C1401 Physical Specimen Lab\`
     };
