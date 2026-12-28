@@ -7,8 +7,8 @@ import { projects } from "./projects.js";
 import { SERVICES_DATA } from "./services-data.js";
 import { STACK_DATA } from "./stack-data.js";
 
-const TITLE = "DAVHAVE — 실전 AI · 소프트웨어 공학 프로그래밍 교육 플랫폼";
-const DESCRIPTION = "AI(Claude·OpenAI·Gemini), Python, Java, C언어, 소프트웨어 공학, 알고리즘, 자료구조, 데이터베이스 등 12개 전문 분야의 실전 개발자 학습 콘텐츠.";
+const TITLE = "DAVHAVE — 모바일 앱·웹 서비스·AI 기능 개발 스튜디오";
+const DESCRIPTION = "DAVHAVE는 Oscar Lee가 운영하는 개발 스튜디오입니다. 모바일 앱, 웹 서비스, AI 기능을 설계해 구축·운영하고, 그 과정에서 쌓은 지식을 교육 레슨과 블로그로 공개합니다.";
 
 const JSON_LD = { "@context": "https://schema.org", "@graph": [
   { "@type": "Organization", "@id": "https://davhave.com/#org", name: "DAVHAVE", url: "https://davhave.com/", logo: "https://davhave.com/apple-touch-icon.png" },
@@ -178,7 +178,7 @@ function caseCard(c) {
   const [w, h] = c.slug === "tax103" ? [1376, 868] : [1200, 630];
   return `
         <article class="case"><div class="case-in">
-          <a class="case-shot" href="/portfolio/${c.slug}" tabindex="-1" aria-hidden="true"><img src="${cover}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async"></a>
+          <a class="case-shot" href="/portfolio/${c.slug}" tabindex="-1"><img src="${cover}" alt="${c.name} 개발 사례 화면" width="${w}" height="${h}" loading="lazy" decoding="async"></a>
           <div class="case-body">
             <h3>${ext(c.url, `${c.name} (${c.domain}) ↗`)}</h3>
             <p>${c.body}</p>
@@ -226,7 +226,7 @@ export function renderHome({ counts = {}, categories, aiSubcategories }) {
       </div>
       <ul class="others">
         <li>다른 작업</li>
-        ${others.map((p) => `<li><a href="/portfolio/${p.slug}">${escapeHtml(p.clientName.split(" — ")[0])}</a></li>`).join("")}
+        ${others.map((p) => `<li><a href="${p.slug === "kconstrade" ? "/projects" : `/portfolio/${p.slug}`}">${escapeHtml(p.clientName.split(" — ")[0])}</a></li>`).join("")}
       </ul>
     </div></section>
 

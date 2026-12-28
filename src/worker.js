@@ -373,7 +373,7 @@ async function handleBlog(request, env, parts, url, ctx) {
     const admin = await isAdminRequest(request, env);
     const post = await getPostBySlug(env.DB, decodeURIComponent(parts[1]));
     if (!post || post.kind !== "blog" || (post.status !== "published" && !admin)) {
-      return Response.redirect("https://davhave.com/blog", 301);
+      return notFound();
     }
     if (post.status === "published") ctx?.waitUntil?.(incrementViews(env.DB, post.id));
     return withSecurityHeaders(new Response(renderBlogPost(post), {
@@ -381,7 +381,7 @@ async function handleBlog(request, env, parts, url, ctx) {
     }));
   }
 
-  return Response.redirect("https://davhave.com/blog", 301);
+  return notFound();
 }
 
 async function handleEducation(env, parts, ctx) {
@@ -395,7 +395,7 @@ async function handleEducation(env, parts, ctx) {
 
   const category = decodeURIComponent(parts[1]);
   if (!CATEGORIES[category]) {
-    return Response.redirect("https://davhave.com/education", 301);
+    return notFound();
   }
 
   // /education/[category] (e.g. /education/ai, /education/python)
@@ -425,7 +425,7 @@ async function handleEducation(env, parts, ctx) {
     // Direct lesson slug: /education/[category]/[slug]
     const post = await getPostBySlug(env.DB, target);
     if (!post || post.kind !== "education" || post.status !== "published") {
-      return Response.redirect(`https://davhave.com/education/${category}`, 301);
+      return notFound();
     }
 
     // 301 Redirect legacy /education/ai/[slug] to canonical /education/ai/[subcat]/[slug]
@@ -449,7 +449,7 @@ async function handleEducation(env, parts, ctx) {
     }
     const post = await getPostBySlug(env.DB, slug);
     if (!post || post.kind !== "education" || post.status !== "published") {
-      return Response.redirect(`https://davhave.com/education/${category}`, 301);
+      return notFound();
     }
     const { prev, next } = await getAdjacentLessons(env.DB, post.category, post.order_index);
     ctx?.waitUntil?.(incrementViews(env.DB, post.id));
@@ -458,7 +458,7 @@ async function handleEducation(env, parts, ctx) {
     }));
   }
 
-  return Response.redirect("https://davhave.com/education", 301);
+  return notFound();
 }
 
 async function handlePortfolio(parts) {
@@ -474,12 +474,12 @@ async function handlePortfolio(parts) {
         return Response.redirect("https://davhave.com/projects", 302);
     }
     const project = getProject(slug);
-    if (!project) return Response.redirect("https://davhave.com/portfolio", 301);
+    if (!project) return notFound();
     return withSecurityHeaders(new Response(renderPortfolioDetail(project), {
       headers: { "content-type": "text/html; charset=utf-8" },
     }));
   }
-  return Response.redirect("https://davhave.com/portfolio", 301);
+  return notFound();
 }
 
 

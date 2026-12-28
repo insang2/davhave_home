@@ -11,7 +11,7 @@ function section(title, lines) {
 export function renderLlms({ blogPosts = [], educationPosts = [], projects = [] }) {
   const blogLines = blogPosts
     .slice(0, 30)
-    .map((p) => `- [${p.title}](https://davhave.com/blog/${p.slug}) — ${p.excerpt || ""}`.trim());
+    .map((p) => `- [${p.title}](https://davhave.com/blog/${p.slug})${p.excerpt ? `: ${p.excerpt}` : ""}`);
 
   const eduByCategory = {};
   for (const p of educationPosts) {
@@ -22,17 +22,17 @@ export function renderLlms({ blogPosts = [], educationPosts = [], projects = [] 
     const lessons = (eduByCategory[key] || []).sort((a, b) => a.order_index - b.order_index);
     if (!lessons.length) return [];
     return [
-      `- **${cat.label}** (${lessons.length}개 레슨): https://davhave.com/education/${key}`,
+      `- [${cat.label}](https://davhave.com/education/${key}): ${lessons.length}개 레슨`,
       ...lessons.map((l) => `  - [${l.title}](https://davhave.com${eduLessonPath(l)})`),
     ];
   });
 
   const portfolioLines = [
-    `- **RetroBoy (레트로보이) 모바일 앱** (https://davhave.com/privacy/retroboy) — 레트로 감성 카메라 & 필터 앱, 위치 권한(도시명 스탬프 합성 및 사진 JPEG EXIF GPS 태그 저장)의 온디바이스 처리 및 Google Play Data Safety 정책 준수 개인정보처리방침`,
-    `- **DAVHAVE Projects 허브** (https://davhave.com/projects) — B2B 솔루션, 모바일 앱, AI 플랫폼, 에듀테크 통합 포트폴리오 쇼케이스`,
-    `- **DAVHAVE 콘텐츠 링크 허브** (https://davhave.com/content) — 제작 클라이언트 사이트(상속증여센터, 법인세무센터, 일공삼택스) 핵심 페이지·도구 모음`,
+    `- [RetroBoy (레트로보이) 모바일 앱](https://davhave.com/privacy/retroboy): 레트로 감성 카메라 & 필터 앱, 위치 권한(도시명 스탬프 합성 및 사진 JPEG EXIF GPS 태그 저장)의 온디바이스 처리 및 Google Play Data Safety 정책 준수 개인정보처리방침`,
+    `- [DAVHAVE Projects 허브](https://davhave.com/projects): B2B 솔루션, 모바일 앱, AI 플랫폼, 에듀테크 통합 포트폴리오 쇼케이스`,
+    `- [DAVHAVE 콘텐츠 링크 허브](https://davhave.com/content): 제작 클라이언트 사이트(상속증여센터, 법인세무센터, 일공삼택스) 핵심 페이지·도구 모음`,
     ...projects.flatMap((p) => {
-      const headLine = `- **${p.clientName}** (${p.siteUrl}) — ${p.summary} | 개발 상세: https://davhave.com/portfolio/${p.slug}`;
+      const headLine = `- [${p.clientName}](${p.siteUrl}): ${p.summary}${p.slug === "kconstrade" ? "" : ` 개발 상세: https://davhave.com/portfolio/${p.slug}`}`;
       const subLinks = Array.isArray(p.quickLinks)
         ? p.quickLinks.map((q) => `  - [${q.title}](${q.url})`)
         : [];
@@ -41,7 +41,7 @@ export function renderLlms({ blogPosts = [], educationPosts = [], projects = [] 
   ];
 
   const stackLines = Object.entries(STACK_DATA).map(([slug, s]) => 
-    `- **${s.name}** (${s.category}): ${s.summary} — https://davhave.com/stack/${slug}`
+    `- [${s.name}](https://davhave.com/stack/${slug}): (${s.category}) ${s.summary}`
   );
 
   return `# DAVHAVE (davhave.com) — Oscar Lee
@@ -69,12 +69,12 @@ DAVHAVE는 풀스택 엔지니어 Oscar Lee가 운영하는 소프트웨어 개�
 ### 2. 모바일 웹 & 플랫폼 개발 (Web Platform Development)
 - Cloudflare Workers 엣지 서버리스 기반 웹 애플리케이션
 - 반응형 Bento Grid UI, PWA(프로그레시브 웹앱), SEO/AEO 시맨틱 최적화
-- 상세: https://davhave.com/services/mobile-web
+- 상세: https://davhave.com/services/responsive-web
 
 ### 3. AI 프로그래밍 & LLM 솔루션 (AI Engineering)
 - Claude API, OpenAI GPT, Google Gemini 기반 맞춤형 AI 에이전트 및 RAG 시스템 구축
 - 도메인 특화 지능형 챗봇, 자동화 워크플로우, 프롬프트 엔지니어링
-- 상세: https://davhave.com/services/ai-programming
+- 상세: https://davhave.com/services/ai-solution
 
 ### 4. B2B 엔지니어링 플랫폼 & 계산기 솔루션
 - 산업용 규격 데이터베이스, 실시간 공학 계산기 엔진(풍하중 구조해석, 소요량 산출 등) 개발

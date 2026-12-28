@@ -623,7 +623,7 @@ export const projects = [
         "Daily Positive는 DAVHAVE가 ",
         { label: "크로스플랫폼 모바일 앱 개발(Flutter)", url: "https://davhave.com/services/mobile-app" },
         " 역량과 ",
-        { label: "AI 프로그래밍·LLM 에이전트 기술", url: "https://davhave.com/services/ai-programming" },
+        { label: "AI 프로그래밍·LLM 에이전트 기술", url: "https://davhave.com/services/ai-solution" },
         "을 결합해 설계한 개인화 멘탈 웰빙 모바일 애플리케이션입니다."
       ],
       [
@@ -676,7 +676,7 @@ export const projects = [
         group: "관련 DAVHAVE 기술 스택 & 개발 서비스",
         links: [
           { title: "모바일 앱 개발 서비스 안내", url: "https://davhave.com/services/mobile-app", desc: "Flutter·React Native 기반 iOS/Android 크로스플랫폼 앱 설계 및 구축" },
-          { title: "AI 프로그래밍 & LLM 솔루션", url: "https://davhave.com/services/ai-programming", desc: "Claude·Gemini API 기반 맞춤형 AI 기능 및 프롬프트 파이프라인 구축" },
+          { title: "AI 프로그래밍 & LLM 솔루션", url: "https://davhave.com/services/ai-solution", desc: "Claude·Gemini API 기반 맞춤형 AI 기능 및 프롬프트 파이프라인 구축" },
           { title: "Flutter 기술 스택 상세", url: "https://davhave.com/stack/flutter", desc: "DAVHAVE가 Flutter로 60fps 네이티브급 UI를 구현하는 아키텍처 기준" },
           { title: "DAVHAVE 전체 프로젝트 허브", url: "https://davhave.com/projects", desc: "모바일 앱·웹 플랫폼·B2B 솔루션 통합 쇼케이스" },
         ],
@@ -714,7 +714,7 @@ export const projects = [
     editorialParagraphs: [
       [
         "Smart Assistant는 반복적인 일정 조율, 긴 이메일·회의록 정리, 우선순위 재배치 업무를 자동화하기 위해 설계한 ",
-        { label: "에이전틱 AI 워크플로우 솔루션", url: "https://davhave.com/services/ai-programming" },
+        { label: "에이전틱 AI 워크플로우 솔루션", url: "https://davhave.com/services/ai-solution" },
         "입니다."
       ],
       [
@@ -768,7 +768,7 @@ export const projects = [
       {
         group: "관련 DAVHAVE 기술 스택 & 교육 커리큘럼",
         links: [
-          { title: "AI 프로그래밍 & 에이전트 개발 서비스", url: "https://davhave.com/services/ai-programming", desc: "LLM Tool-Use, RAG 및 사내 업무 자동화 에이전트 맞춤 구축" },
+          { title: "AI 프로그래밍 & 에이전트 개발 서비스", url: "https://davhave.com/services/ai-solution", desc: "LLM Tool-Use, RAG 및 사내 업무 자동화 에이전트 맞춤 구축" },
           { title: "AI 프롬프트·에이전트 교육 허브", url: "https://davhave.com/education/ai", desc: "Claude·OpenAI·Gemini 기반 실전 AI 엔지니어링 커리큘럼" },
           { title: "Python 실전 교육 과정", url: "https://davhave.com/education/python", desc: "비동기 백엔드 및 자동화 파이프라인 설계를 위한 파이썬 가이드" },
           { title: "DAVHAVE 전체 프로젝트 허브", url: "https://davhave.com/projects", desc: "AI 솔루션·웹 플랫폼·모바일 앱 통합 쇼케이스" },
@@ -803,7 +803,7 @@ export const projects = [
     editorialParagraphs: [
       [
         "Community Hub는 DAVHAVE의 ",
-        { label: "모바일 웹 & 엣지 플랫폼 아키텍처", url: "https://davhave.com/services/mobile-web" },
+        { label: "모바일 웹 & 엣지 플랫폼 아키텍처", url: "https://davhave.com/services/responsive-web" },
         "를 기반으로 설계한 지식 공유형 커뮤니티 웹 플랫폼입니다. 실제 운영 중인 ",
         { label: "DAVHAVE 커뮤니티 게시판(/blog)", url: "https://davhave.com/blog" },
         "과 동일한 Cloudflare Workers + D1 서버리스 엔진 철학을 적용했습니다."
@@ -855,7 +855,7 @@ export const projects = [
         group: "라이브 엣지 엔진 & 관련 서비스",
         links: [
           { title: "DAVHAVE 라이브 커뮤니티(/blog)", url: "https://davhave.com/blog", desc: "동일한 Cloudflare Workers + D1 Edge SSR 아키텍처로 운영 중인 기술 커뮤니티" },
-          { title: "모바일 웹 플랫폼 개발 서비스", url: "https://davhave.com/services/mobile-web", desc: "엣지 SSR 기반 반응형 웹·커뮤니티 구축 안내" },
+          { title: "모바일 웹 플랫폼 개발 서비스", url: "https://davhave.com/services/responsive-web", desc: "엣지 SSR 기반 반응형 웹·커뮤니티 구축 안내" },
           { title: "Cloudflare Workers 스택 상세", url: "https://davhave.com/stack/cloudflare-workers", desc: "DAVHAVE가 Cloudflare 엣지 인프라를 표준 채택한 기술 근거" },
           { title: "데이터베이스 설계 교육 과정", url: "https://davhave.com/education/database", desc: "관계형 모델링·정규화·인덱스 최적화 실전 커리큘럼" },
         ],

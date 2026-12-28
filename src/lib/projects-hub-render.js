@@ -410,7 +410,6 @@ export function renderProjectsHub() {
             <a href="/projects/kct" class="btn-pjt-main">
               <span>KCT 플랫폼 입장</span> <span>→</span>
             </a>
-            <a href="/portfolio/kconstrade" class="btn-pjt-sub">개발사례</a>
           </div>
         </div>
       </article>
